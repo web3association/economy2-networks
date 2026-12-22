@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1260" height="312" viewBox="0 0 1260 312" role="img" aria-labelledby="title desc">
+<title id="title">One payment, three decisions</title><desc id="desc">The operator records a transfer, the issuer redeems the claim and a separate budget pays for the network.</desc>
+<rect width="1260" height="312" rx="22" fill="#102e34"/>
+<g font-family="Helvetica Neue,Arial,sans-serif">
+<g stroke="#6fafa0" stroke-width="3" fill="none"><path d="M273 158 H345 M345 65 V248 M345 65 H402 M345 158 H402 M345 248 H402"/></g>
+<g fill="#adedd5"><circle cx="345" cy="158" r="7"/><circle cx="402" cy="65" r="6"/><circle cx="402" cy="158" r="6"/><circle cx="402" cy="248" r="6"/></g>
+<g fill="#eafbf6"><text x="56" y="147" font-size="87" font-weight="650">£2</text><text x="58" y="195" font-size="29">One sale</text></g>
+<g font-size="27" fill="#9ddec4" font-weight="600"><text x="431" y="74">Operators</text><text x="431" y="167">Issuer</text><text x="431" y="258">Funding</text></g>
+<g font-size="30" fill="#f7fffe"><text x="630" y="75">Who records the transfer?</text><text x="630" y="168">Who owes the baker £2?</text><text x="630" y="259">Who keeps the service running?</text></g></g></svg>
