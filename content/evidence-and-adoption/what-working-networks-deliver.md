@@ -68,7 +68,11 @@ A [wider evaluation of UNHCR's cash programmes](https://www.unhcr.org/sites/defa
 
 ## Does an open network guarantee prompt service?
 
-One way to test the value of independent operators is to look at instructions some operators decline to process. In [a study of Ethereum](https://arxiv.org/pdf/2305.18545), researchers compared transactions linked to Tornado Cash with others in the same blocks offering similar prices for processing. For November 2022 they estimated an average wait for inclusion of 29.3 seconds for the first group and 8.7 seconds for the comparison group.
+One way to test the value of independent operators is to look at instructions some operators decline to process. Tornado Cash is a service that mixes payments so that others cannot easily trace them. In August 2022 the US Treasury [imposed sanctions on it](https://home.treasury.gov/news/press-releases/jy0916), saying it had been used to launder more than 7 billion dollars, including funds stolen by a group sponsored by North Korea. Many of the firms helping to build Ethereum's record then left out transactions connected with it.
+
+In [a study of the effect](https://arxiv.org/pdf/2305.18545), researchers compared those transactions with others in the same blocks offering similar prices for processing. For November 2022 they estimated an average wait for inclusion of 29.3 seconds for the first group and 8.7 seconds for the comparison group. The refusals slowed the transactions without stopping them. The Treasury [lifted the sanctions in March 2025](https://home.treasury.gov/news/press-releases/sb0057), citing the new legal and policy questions they raised.
+
+The same protection served everyone using the service. Someone keeping a lawful donation private benefited. So did a thief. An open network that no single operator can close will do both, and the study cannot say which transactions were which. [Decide where a lawful refusal should take place](../choosing-a-network/can-people-still-trade-when-a-provider-fails.md#when-is-a-refusal-legitimate) before relying on that openness.
 
 This is a useful distinction between eventually reaching the record and reaching it in time. The researchers observed when instructions appeared on the network. They could not see everything that happened before submission. Comparing instructions in the same block necessarily leaves out those that never reached a block. The comparison alone cannot establish the reason for each delay or whether any particular refusal was justified.
 

@@ -51,6 +51,8 @@ A pool lets people combine small holdings, share the cost of equipment and earn 
 
 [Grandjean, Heimbach and Wattenhofer](https://arxiv.org/pdf/2306.10777) analysed Ethereum through 15 May 2023. They looked at the operators behind the validators. At the end of the sample, 30 companies operated validators for the Lido staking service. When the researchers counted operators separately, it took seven of the largest groups to exceed a third of the stake. Treat each staking service as one group instead and two suffice. Lido's operators combined accounted for 32.75% and Coinbase alone operated 81,165 of 572,497 validators, about 14% (figures 6 and 7). Neither count establishes which firms would act together today.
 
+The shares have changed since. [Lido's report for the first half of 2026](https://lido.fi/ldo-hub/reports/h1-2026) puts its share of all staked ether at 21.18% on 30 June 2026. It lists Bitmine at 11.5%, Coinbase at 10.9% and Binance at 7.9%. The two largest services now hold about 32.7%, just short of a third, and it takes three to pass it. Lido compiled the table and counted whole services, so compare it only with the second of the earlier counts. Bitmine alone added about ten percentage points in six months. A measure of independence can go out of date quickly, so set a date to repeat it.
+
 Repeat the calculation for the decision that matters. For an outage, group operators using the same indispensable infrastructure. For an exclusion, group those bound by the same instruction. For a change in terms, trace who can replace suppliers and how long a customer needs to move. Where control is unknown, publish the range under both assumptions.
 
 ## Who can change the rules?

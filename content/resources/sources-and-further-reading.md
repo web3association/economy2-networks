@@ -38,7 +38,7 @@ Sections 6 and 7 examine prices and the explanations for changes in fees. Compar
 
 The regulator's decision explains why a charge for a shared service can be hard to assess. Compare [the UK fee findings](../evidence-and-adoption/what-working-networks-deliver.md#can-a-widely-accepted-service-still-face-too-little-competition) with the schemes' case for allocating some costs across the whole network.
 
-[**Access to UK payment systems for non-bank payment service providers**](https://www.bankofengland.co.uk/payment-and-settlement/access-to-uk-payment-systems-for-non-bank-payment-service-providers), Bank of England
+[**Access to UK payment systems for non-bank payment service providers**](https://www.bankofengland.co.uk/payments/access-to-uk-payment-systems-for-non-bank-payment-service-providers), Bank of England
 
 The conditions for direct participation help a smaller firm [compare joining in its own right with relying on a bank](../choosing-a-network/can-separate-providers-work-together.md). Permission to join leaves the cost of operating the service and committing funds to be assessed.
 
@@ -70,11 +70,11 @@ Specifies a base fee removed from circulation and a separate priority fee. The [
 
 [**Ethereum Proof-of-Stake Consensus Layer**](https://arxiv.org/pdf/2306.10777) **(2023), Dominic Grandjean, Lioba Heimbach and Roger Wattenhofer**
 
-Figures 6 and 7 compare the distribution of influence when operators are grouped differently. The [operator comparison](../web3-network-coins/responsibilities-goals-and-constraints.md#how-many-independent-operators-are-there) asks when independent names actually represent independent decisions.
+Figures 6 and 7 compare the distribution of influence when operators are grouped differently. [Lido's report for the first half of 2026](https://lido.fi/ldo-hub/reports/h1-2026) gives later shares by service. The [operator comparison](../web3-network-coins/responsibilities-goals-and-constraints.md#how-many-independent-operators-are-there) asks when independent names actually represent independent decisions.
 
 [**Blockchain Censorship**](https://arxiv.org/pdf/2305.18545) **(2023), Anton Wahrstätter and colleagues**
 
-Compares the time before transactions appeared in Ethereum blocks in 2022. [The inclusion comparison](../evidence-and-adoption/what-working-networks-deliver.md#does-an-open-network-guarantee-prompt-service) explains why an eventual success can conceal a delay and why a refused attempt may be missing altogether.
+Compares the time before transactions appeared in Ethereum blocks in 2022. [The inclusion comparison](../evidence-and-adoption/what-working-networks-deliver.md#does-an-open-network-guarantee-prompt-service) explains why an eventual success can conceal a delay and why a refused attempt may be missing altogether. The transactions involved a service under [US sanctions from August 2022](https://home.treasury.gov/news/press-releases/jy0916) until [March 2025](https://home.treasury.gov/news/press-releases/sb0057).
 
 ## Exposure across systems
 
@@ -89,6 +89,10 @@ Compare the number of payments completed after the operating day was extended wi
 [**USDC Terms**](https://www.circle.com/legal/usdc-terms) **(2026), Circle**
 
 The section on blocked addresses describes the issuer's powers for holders outside the European Economic Area. Use it to distinguish control over a token from control over the network carrying it. Terms can change. They do not measure the incidence of mistaken refusals.
+
+[**Sanctions against Russia: the role of SWIFT**](https://www.banque-france.fr/en/publications-and-statistics/publications/sanctions-against-russia-role-swift) **(2022), Banque de France**
+
+Explains why a cooperative owned by its member banks had to exclude some of them. Compare [what the exclusion changed](../evidence-and-adoption/what-real-networks-show.md#what-happens-when-a-shared-service-is-told-to-exclude-a-country) with [the signs of a legitimate refusal](../choosing-a-network/can-people-still-trade-when-a-provider-fails.md#when-is-a-refusal-legitimate). The author is a central bank within the European Union and describes the measures from that position.
 
 ## Evidence, privacy and delegation
 
@@ -150,7 +154,7 @@ Describes how operators restored service after block finalisation stopped. The [
 
 [**Reassessment of the CHESS replacement project**](https://announcements.asx.com.au/asxpdf/20221117/pdf/45hpl05h1dvvjn.pdf) **(2022), Australian Securities Exchange**
 
-ASX's account of the independent assessment and the decision to pause work. Its estimate of the software written off illustrates a cost of changing direction after considerable development.
+ASX's account of the independent assessment and the decision to pause work. Its estimate of the software written off illustrates a cost of changing direction after considerable development. Its [2026 roadmap](https://www.asx.com.au/content/dam/asx/markets/clearing-and-settlement-services/chess-public-roadmap-update-report.pdf) describes the replacement now under way in two stages, with clearing already moved and settlement planned for 2029.
 
 ## Charges and funding
 
