@@ -2,7 +2,7 @@
 description: "Follow a warehouse receipt through a purchase, a loan, a partial delivery and a change of provider."
 ---
 
-# Who can collect the flour?
+# Warehouse receipts and competing claims
 
 A baker can buy the right to collect £100 of flour from a warehouse. She has £20. A lender will advance the other £80 only if it can claim the flour first when she fails to pay. The seller wants £100 before giving up the right. The warehouse must know whose instructions it can honour.
 

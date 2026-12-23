@@ -2,7 +2,7 @@
 description: "Test whether the same people can keep trading, change the directory and pay compensation when a supplier withdraws support."
 ---
 
-# What if the largest operator leaves?
+# Replacing a major network operator
 
 The largest operator maintains the directory that connects a shop's address to its provider. It also pays for the telephone help desk. An independent reviewer orders it to repay excess fees and connect a rival. It disputes the decision, stops updating addresses and withdraws its support. A thousand businesses have five working days to move.
 

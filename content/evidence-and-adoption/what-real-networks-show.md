@@ -2,7 +2,7 @@
 description: "Trace cloud outages, lost access and interrupted payments to the decisions that could have limited the harm."
 ---
 
-# What happens when a network fails?
+# Network failures and recovery
 
 A network can keep running while someone loses the ability to use it. Trace one missing result back to the first decision or service that prevented it. A second supplier helps only when it can act without the missing part.
 

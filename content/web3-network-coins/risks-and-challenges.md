@@ -2,7 +2,7 @@
 description: "Follow a holding charge through withdrawals, conversions, contracts and treasury decisions to see where the cost or control can move."
 ---
 
-# How could a holding charge go wrong?
+# Risks of holding charges
 
 Suppose every payment on a network still goes through, yet merchants stop keeping its coin overnight. A wallet now buys exactly what each shop needs. The treasury collects the right number of coins, but only one dealer will buy them in quantity. The operator budget and the ability to switch providers can both deteriorate while transaction counts look healthy.
 

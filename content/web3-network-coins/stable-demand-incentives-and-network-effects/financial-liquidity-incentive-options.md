@@ -2,7 +2,7 @@
 description: "Which exchange, lending and collateral arrangements could justify a lower charge and how to measure the additional service."
 ---
 
-# Which liquidity incentives work?
+# Liquidity incentives and their costs
 
 Suppose an operator needs to sell 1,000 network coins every Friday to pay wages. A trading pool, a stock of assets users can exchange at prices set by a rule, advertises 20,000 coins. Can it deliver a better price for those sales, week after week, than a dealer paid directly to quote? What changes when the largest provider withdraws?
 

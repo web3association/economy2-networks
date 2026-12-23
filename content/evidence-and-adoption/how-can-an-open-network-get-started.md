@@ -2,7 +2,7 @@
 description: "Find the first group that would gain from joining together and work out whether it would stay once introductory support ends."
 ---
 
-# How can an open network get started?
+# Network adoption and early participation
 
 A new shopping app has a hundred interested buyers and a hundred willing shops. If the buyers all live in another town and none of the shops delivers, it has no trade. A bakery can start with a handful of regular customers who want to collect their bread before work.
 

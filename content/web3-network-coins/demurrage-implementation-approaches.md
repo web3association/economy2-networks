@@ -2,7 +2,7 @@
 description: "Compare expiry, rewards and a balance charge, then work out what the treasury can spend and what the holder can transfer."
 ---
 
-# How could a network collect a holding charge?
+# Methods of collecting holding charges
 
 A coin can expire, a balance can shrink gradually or the network can reward people who provide a service. Only some of these rules give the network funds to pay its operators. A fall in the number of coins in a wallet also leaves open how much each remaining coin will buy.
 

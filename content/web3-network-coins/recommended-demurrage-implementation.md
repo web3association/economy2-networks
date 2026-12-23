@@ -2,7 +2,7 @@
 description: "Set a predictable charge, protect payment claims and check what lenders, operators and passive holders receive."
 ---
 
-# How should a holding charge work?
+# Holding charge rates, discounts and safeguards
 
 Use the [lowest predictable rate](#set-the-rate-and-the-fees-together) that can fairly curb a persistent advantage from [withholding coins or acquiring more through ownership alone](../choosing-a-network/can-ownership-pay-for-more-ownership.md). Include balances used for staking, collateral and fees even if customers pay in other money. Remove unjustified rewards and guarantees first. Credit receipts to a treasury and count each balance once, including where an intermediary holds the coins. Keep issuance, the price of scarce processing time and payments for useful work separate. Start with a uniform rate so that anyone can check what an exception costs.
 

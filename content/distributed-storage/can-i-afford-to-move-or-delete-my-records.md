@@ -2,7 +2,7 @@
 description: "Price the full move, trace the obligations after a supplier leaves and decide what can safely be copied."
 ---
 
-# Can I afford to move or delete my records?
+# Data migration costs and limits on deletion
 
 A storage provider offers to cut the bakery's bill from £12 to £9 a month. Bob can take the files whenever he likes. To find out whether the offer is worth accepting, he needs the price of leaving, the time to make the new service work and a way to end the old provider's access.
 

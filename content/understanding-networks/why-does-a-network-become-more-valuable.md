@@ -2,7 +2,7 @@
 description: "Work out why a mill and its customers can all gain by switching payment services yet each prefer to wait."
 ---
 
-# Why does a network become more valuable?
+# Network effects and economies of scale
 
 A mill would like to join a cheaper payment service if enough bakeries use it. The bakeries would like to join if they can pay the mill. Each side has a reason to wait for the other.
 

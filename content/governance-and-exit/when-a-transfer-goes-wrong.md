@@ -2,7 +2,7 @@
 description: "Distinguish a recording error from a disputed purchase and decide how to pay for a remedy without exposing every transaction."
 ---
 
-# When a transfer goes wrong
+# Payment errors, disputes and redress
 
 A payment record says that Bob's bakery paid £200. The mill says it received nothing. Before sending a second payment, match the order number, intended recipient, asset and amount against the instruction Bob approved and the entry the mill can actually use.
 

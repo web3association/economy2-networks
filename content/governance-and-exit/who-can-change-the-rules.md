@@ -2,7 +2,7 @@
 description: "Work out who can set prices, admit a rival, choose a supplier or stop a transfer when the participants disagree."
 ---
 
-# Who can change the rules?
+# Who can change the network rules?
 
 The largest operator proposes to double the cost of joining. It says new members create extra work. It also owns a bakery whose nearest rival wants to join. Even if the estimate is right, letting that firm set the price and keep the fee gives it a reason to turn a cost into a barrier.
 

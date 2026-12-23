@@ -2,7 +2,7 @@
 description: "Let competing shops sell from the same stock, then follow the charges and the right to confirm the last order."
 ---
 
-# Can one listing reach many shopfronts?
+# Shared product listings and competing shopfronts
 
 Bob lists a loaf for £2. A neighbourhood shopping app displays it beside the collection times. A national shop shows a delivered price. A purchasing agent finds it while looking for bread for a school. All three can use the same offer if they agree how to identify the product, check availability and place a binding order. Each can decide independently whether to recommend it.
 

@@ -2,7 +2,7 @@
 description: "Test a £10,000 budget against falling prices, expiring subsidies and the cost of finishing work already promised."
 ---
 
-# Can a coin keep the service running?
+# Network budgets and coin price risk
 
 Suppose a network pays every operator on time in its own coin. The operators still need pounds for staff, equipment and electricity. How much work will those coins buy when several operators have to sell on the same day?
 

@@ -2,7 +2,7 @@
 description: "Calculate the mill's largest unpaid balance, test late payment and find out who replaces the fees saved by sending fewer payments."
 ---
 
-# When should the bakeries pay?
+# Payment schedules and the cost of credit
 
 Five bakeries can [pay for each order with a fallback](a-decision-for-the-bakeries.md#what-should-the-parties-buy-for-four-years) for £36,800 over four years. If they buy on credit and all pay on Friday the quote falls to £34,800. But why do they all have to pay on Friday?
 

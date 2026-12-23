@@ -2,7 +2,7 @@
 description: "Compare contact between readers, access to customers, usable payments, completed jobs and recovered files."
 ---
 
-# What do working networks deliver?
+# Evidence on access, costs and reliability
 
 The bakery gains little from a network with a million customers if none of its customers can reach it. To compare two arrangements, start with the same people trying to do the same thing. Count who gets through, on what terms and how the result changes when the provider changes.
 

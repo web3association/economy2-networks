@@ -2,7 +2,7 @@
 description: "Try recovering a year's invoices after the supplier that arranged the copies has closed."
 ---
 
-# Will the archive be there when I need it?
+# Data retention, availability and recovery
 
 Alice questions a second £2 charge. Bob can see the name of her invoice and a message saying three providers are storing it. The company that ran the search service closed last week. Can Bob open the right invoice, find the original order and check what Alice paid?
 

@@ -2,7 +2,7 @@
 description: "How to tell whether the coin keeps the service available, pays for useful work and leaves effective control open to challenge."
 ---
 
-# What should a network coin do?
+# Functions of a network coin
 
 Alice can have enough money to buy bread and still be unable to pay because her wallet lacks one hundredth of a network coin for the fee. A network can have a million coins and still be unable to pay the person who keeps it running. The design has to work for both people, including on a day when many others want to use it at once.
 

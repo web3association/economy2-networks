@@ -2,7 +2,7 @@
 description: "Follow rewards, loans and charges to see who can buy more of the network without doing more work or bearing more risk."
 ---
 
-# Can ownership pay for more ownership?
+# Ownership concentration and compounding returns
 
 Imagine a shop that runs the only directory through which other shops can reach the town's buyers. Keeping it running costs 1p an order including a reasonable return for the work, investment and risk. On 100,000 orders a year, a compulsory 5p access price leaves 4p × 100,000 = £4,000 above that cost. Could the owner use it to buy the next competing shop?
 

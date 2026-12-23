@@ -2,7 +2,7 @@
 description: "Why more transfers can coincide with smaller balances, who carries the remaining coins and when an incentive helps."
 ---
 
-# What sustains demand for a network coin?
+# Demand for network coins
 
 Bob's bakery can rely on a network every morning and keep none of its coin overnight. His wallet buys the exact fee when he submits a payment. Another firm has to be ready to sell. If every customer behaves like Bob, the cost of holding coins may appear in the dealer's price.
 

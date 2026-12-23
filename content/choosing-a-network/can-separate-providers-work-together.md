@@ -2,7 +2,7 @@
 description: "Test whether common rules and a way to settle differences give traders enough freedom to choose their provider."
 ---
 
-# Can separate providers work together?
+# Interoperability between providers
 
 A town has two trading cooperatives. Bob likes the one that pays him promptly. His mill likes the one that accepts instructions over the phone. Both could join the larger cooperative and settle every purchase in the same accounts. It would also give that cooperative the power to set the price of reaching almost every supplier.
 

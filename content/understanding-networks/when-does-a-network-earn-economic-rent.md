@@ -2,7 +2,7 @@
 description: "Distinguish what it costs to maintain a connection from what its owner can charge because other people depend on it."
 ---
 
-# When does a network earn economic rent?
+# Economic rents and control of access
 
 A mill can now use a rival payment service. Its old provider still connects four of its five customers and charges the rival 5p every time one of them pays. The mill can leave. It is harder to take its business away from the owner of the connection.
 

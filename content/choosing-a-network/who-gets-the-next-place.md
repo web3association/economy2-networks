@@ -2,7 +2,7 @@
 description: "Compare fees, queues, reservations, quotas and extra capacity when more people want to use the network than it can serve."
 ---
 
-# Who gets the next place?
+# Capacity constraints and priority rules
 
 A merchant has already paid the annual subscription. Can the operator still make the merchant wait? Yes, if several customers need the same scarce capacity at once. A service can be fully funded and still turn people away at the worst time.
 

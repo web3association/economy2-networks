@@ -2,7 +2,7 @@
 description: "Test whether a person can take their relationships, permissions and outstanding claims to a rival when the old service will not help."
 ---
 
-# Can users really switch providers?
+# Portability and the cost of switching providers
 
 Bob can download every sale he has made. His customers still send new payments to his old address, the mill still needs confirmation from the old operator and the bank will accept a refund instruction only through the old account. What has he managed to move?
 

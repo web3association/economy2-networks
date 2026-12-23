@@ -2,7 +2,7 @@
 description: "Test whether charging for time held can improve access to a network coin, finance the service and disperse control."
 ---
 
-# What could demurrage achieve?
+# The aims of demurrage
 
 A holder can let others run the service, collect a return and use it to acquire a growing share of the network. How much of that return pays for a genuine commitment? How much could the holder keep at little risk simply by continuing to own coins?
 

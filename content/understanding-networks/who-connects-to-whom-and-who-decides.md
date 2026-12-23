@@ -2,7 +2,7 @@
 description: "Trace one order through four ways of connecting buyers and sellers and find who can stop the sale in each."
 ---
 
-# Who connects to whom, and who decides?
+# Network structures and control
 
 Two neighbours can use different shopping apps to order from the same bakery. They may have a choice of two independently run markets. They may also have a choice of two ways to see the same market, run by one firm with the power to remove the bakery from both.
 

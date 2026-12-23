@@ -2,7 +2,7 @@
 description: "Follow a flour order through a refusal, an outage and a missed deadline to see when a refusal is fair and independent operators are worth their cost."
 ---
 
-# Can people still trade when a provider fails?
+# Payment refusals and service outages
 
 Bob runs a bakery. He needs flour by eight. The mill releases it as soon as it can use Bob's payment to pay the driver. At half past seven Bob's payment service refuses his instruction. A second service offers to take it. Can Bob still get his flour?
 

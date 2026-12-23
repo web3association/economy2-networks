@@ -2,7 +2,7 @@
 description: "Carry evidence of past orders to a new shop while protecting customers and exposing selective reviews."
 ---
 
-# Can buyers trust a seller who changes apps?
+# Seller reputation and portable reviews
 
 A bakery that loses ten years of customer confidence whenever it changes shopping app can afford to turn down very few of the app's demands. Give the bakery complete control over which reviews it takes, though, and its next customer may see only its successes.
 

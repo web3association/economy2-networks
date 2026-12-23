@@ -2,7 +2,7 @@
 description: "Separate the right to publish, the reader's choice of feed and the responsibility to deal with abuse."
 ---
 
-# Who decides what people see?
+# Content discovery, ranking and moderation
 
 The bakery pays for its post to be carried. Does that buy it a place at the top of Alice's feed? If every shop in town could buy that right, Alice could lose the ability to follow her friends.
 

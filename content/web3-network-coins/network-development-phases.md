@@ -2,7 +2,7 @@
 description: "Test whether a coin brings in independent operators, how they can stay after subsidies and what existing users can still claim."
 ---
 
-# How should a network with a coin develop?
+# Coin distribution as networks grow or shrink
 
 A network can distribute thousands of coins and still depend on the same supplier for every job. [Once a coin has earned its place](role-and-necessity-of-the-network-coin.md), judge its distribution by the service people can obtain after the first subsidy ends. If it takes two years to recruit and pay a replacement, a three-year grant leaves just one year to decide how the service will continue.
 

@@ -2,7 +2,7 @@
 description: "Which rules belong to the shared network, which promises belong to issuers and who bears a loss when one fails."
 ---
 
-# Who is responsible for each promise?
+# Responsibilities of Web3 networks and token issuers
 
 Bob pays a mill with a token redeemable for pounds. A wallet provider pays the network fee in a separate coin. The transfer settles on the ledger and the mill asks for pounds. Who owes the money?
 

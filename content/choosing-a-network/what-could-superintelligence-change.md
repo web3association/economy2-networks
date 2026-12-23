@@ -2,7 +2,7 @@
 description: "Find out which advantages of a large network fade when agents can compare, switch and trade at almost no cost, and which grow stronger."
 ---
 
-# What could superintelligence change?
+# Superintelligence and network competition
 
 The mill stays with an expensive provider because changing costs more than it saves. Suppose a software agent acting on the mill's behalf could handle the whole change overnight for almost nothing. Would the large provider lose its hold?
 

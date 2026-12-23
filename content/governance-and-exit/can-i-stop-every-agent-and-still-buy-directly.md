@@ -2,7 +2,7 @@
 description: "Set one limit across providers, count orders on credit and work out what remains safe to spend after revocation."
 ---
 
-# Can I stop every agent and still buy directly?
+# Delegating and revoking spending authority
 
 Bob allows two services to order flour for his bakery. One buys his usual flour each Sunday. A second can replace a missed delivery at short notice. Each can use a different provider. Bob wants to owe at most £200 in total at any time and to be able to buy flour himself.
 

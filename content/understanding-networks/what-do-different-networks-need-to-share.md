@@ -2,7 +2,7 @@
 description: "Distinguish the information people must exchange, the decisions they must agree on and the promises someone must honour."
 ---
 
-# What do different networks need to share?
+# Shared rules, information and commitments
 
 The bakery posts "one loaf left". A hundred people can read the message. Two may want to buy the loaf. Only one can take it home.
 

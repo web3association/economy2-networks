@@ -2,7 +2,7 @@
 description: "Separate the cost of serving each customer from the shared work and compare who pays for each."
 ---
 
-# Who pays and who gains control?
+# Network funding and control
 
 A bakery pays to keep its catalogue online. A shop charges a commission for each order. Both rely on a common way to describe goods and send orders. Who pays to change the rules when a new kind of delivery becomes possible, investigate complaints about blocked orders and keep the service running if a large shop leaves?
 

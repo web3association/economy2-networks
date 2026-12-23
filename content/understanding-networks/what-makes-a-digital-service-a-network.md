@@ -2,7 +2,7 @@
 description: "Follow one bakery from a private shopping list to a market that many people use through different apps."
 ---
 
-# What makes a digital service a network?
+# Digital networks and shared infrastructure
 
 A baker types "two sacks of flour" into a shopping list. The list is useful even if nobody else has the app. Now the baker presses a button that asks nearby mills for prices. The answer depends on which mills can receive the request, what they are allowed to offer and whether the baker can accept.
 

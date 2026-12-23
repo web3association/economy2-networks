@@ -2,7 +2,7 @@
 description: "Compare the ways digital signatures could stop being reliable, then follow a disputed payment through two successor networks."
 ---
 
-# Can an open network survive a loss of trust?
+# Network recovery after a loss of trust
 
 Alice says she never approved the [two tokens paid to Bob for a loaf](../how-transfers-work/when-can-the-baker-spend-the-money.md#what-did-bob-earn). The operators can no longer establish whose instructions to recognise. The network splits. One group keeps the latest record, where Bob has the tokens. The other returns to an earlier record, where Alice has them. Both groups can run the software. Which of them can collect £2 from the issuer?
 

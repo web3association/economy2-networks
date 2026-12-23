@@ -2,7 +2,7 @@
 description: "Work through a four-year supply agreement, then test whether the cheapest service can protect a bakery when its rival refuses to answer."
 ---
 
-# Should the bakeries change networks?
+# Comparing payment costs and guarantees of access
 
 Five bakeries and their mill have four years left on a supply agreement. Each year the bakeries place 10,000 orders between them. Each order supplies a separate batch of bread. They want flour before eight. They also agree that a rival must never be able to keep an eligible bakery out by refusing its payment. What should they buy?
 

@@ -2,7 +2,7 @@
 description: "Compare a managed service, a shared pool and competing suppliers when an overnight forecast is interrupted."
 ---
 
-# Can a different provider finish the job?
+# Computing capacity and provider replacement
 
 Bob needs a forecast by 5 am to decide how much bread to bake. At 1.30 am the machine doing the work stops. He can have his £12 back. Can he still have his forecast?
 

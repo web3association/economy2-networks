@@ -2,7 +2,7 @@
 description: "A transferable cinema ticket shows when a shared record helps, what happens offline and who should bear a mistake."
 ---
 
-# One ticket, five cinemas
+# Single-use rights and conflicting claims
 
 A festival sells tickets to a live performance shown at five cinemas. One ticket lets its holder attend once, at any cinema with a spare seat. Friends can give tickets to one another. The organiser wants to honour every valid booking without building a permanent record of who went where.
 

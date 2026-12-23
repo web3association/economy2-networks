@@ -2,7 +2,7 @@
 description: "Choose between paying for availability, time and results, then test what a network coin could improve."
 ---
 
-# What computing work should earn a payment?
+# Paying for computing capacity, time or results
 
 A bakery books a machine, cancels the job and receives a bill. On another night it receives a forecast after the ovens are full and the provider wants the same payment. Both bills could be justified under one contract and neither under another.
 

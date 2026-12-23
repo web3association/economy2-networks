@@ -2,7 +2,7 @@
 description: "Trace a refund after a customer switches providers, compare ways to check a payment without seeing it and test what each party can learn."
 ---
 
-# Who needs to see a payment?
+# Payment privacy and verification
 
 Bob charged Alice twice for one loaf. She notices a week later. She has changed payment provider, lost her phone and wants £2 back. Bob needs to find the extra payment. He has no reason to know where else she shopped.
 

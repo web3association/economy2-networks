@@ -2,7 +2,7 @@
 description: "Follow £2 from the till to the flour mill and distinguish approval, settlement, access and delivery."
 ---
 
-# When can the baker spend the money?
+# Payment authorisation, settlement and availability
 
 Alice has £2 to spend. Bob has a loaf. The flour mill will sell Bob another bag for £2 before eight. At 7.55 Alice pays. What must happen in the next five minutes for Bob to buy the flour?
 
