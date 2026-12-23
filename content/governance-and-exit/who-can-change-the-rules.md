@@ -63,6 +63,12 @@ Suppose members vote to replace the directory operator. The old operator hands o
 
 Agree who can recognise the result and carry out those steps before granting the contract. Separate payment for work already done from permission to decide future admissions. Where an independent body can enforce the handover in time, a single supplier may remain the cheapest arrangement. Otherwise keep the necessary records and power to recognise a successor outside that supplier's exclusive control.
 
+## What if the replacement needs the old operator's consent?
+
+A vote to replace a supplier has little force if that supplier alone can change the directory, pay the successful bidder or transfer the open complaints. Test the powers together. [Replace the largest operator](what-if-the-largest-operator-leaves.md) during a dispute over fees. Ask the rival that won the appeal to accept a payment from an existing customer on the first morning.
+
+A substitute that needs the same owner's credit or software licence may change little. Follow [what owners can acquire with recurring income](../choosing-a-network/can-ownership-pay-for-more-ownership.md) and disclose common interests among lenders, bidders and reviewers. Require a decision maker without an interest in the award and a means to carry out an adverse ruling.
+
 ## What if the rules themselves are disputed?
 
 In 2016 funds were diverted from an investment project called The DAO. An [Ethereum protocol change](https://blog.ethereum.org/en/2016/07/20/hard-fork-completed) moved ether from specified contracts into a recovery contract. Some participants continued to follow the previous rules. The resulting split, or **fork**, left two continuing networks, [Ethereum and Ethereum Classic](https://ethereum.org/ethereum-forks/). This gave dissenters a way to keep the original rules. It left them needing other people willing to use the same network.

@@ -4,15 +4,15 @@ A single sale can depend on a network, an issuer and an institution able to sett
 
 ## Economy2
 
-* [**Money**](https://money.economy2.org) examines who issues money, what it can buy and the case for charging holders over time. A network can apply [a common rule to its own currency](../web3-network-coins/the-case-for-demurrage.md) under existing national arrangements. It can also settle claims in another issuer's currency without issuing money itself.
-* **Intelligence** asks what people can safely delegate. [A limit across providers](../governance-and-exit/when-a-transfer-goes-wrong.md#what-changes-when-an-agent-acts) matters even for a simple standing order. Ask what is still owed when the customer withdraws permission and buys directly.
+* [**Money**](https://money.economy2.org) examines who issues money, what it can buy and the case for charging holders over time. A network can apply [a common rule to its own coin](../web3-network-coins/the-case-for-demurrage.md) under existing national arrangements. Even when customers pay in pounds, [staking and fully collateralised loans](../choosing-a-network/can-ownership-pay-for-more-ownership.md) can let owners acquire more of the network. It can also settle claims in another issuer's currency without issuing money itself.
+* **Intelligence** asks what people can safely delegate. [A limit across providers](../governance-and-exit/can-i-stop-every-agent-and-still-buy-directly.md) matters even for a simple standing order. Ask what is still owed when the customer withdraws permission and buys directly.
 * [**Tax**](https://tax.economy2.org/non-distortionary-taxes/web3-network-coin-taxes) examines network coin charges. Revenue paid to the network belongs in the network's budget. A government needs an explicit arrangement before it can count any of that income. A service can also run on subscriptions or fees under existing taxes.
 * [**Contributionism**](https://docs.contributionism.io/the-contributionist-framework/issuance-duration-expiry-and-transfer) asks how long a contribution should confer rights. A network can pay operators under ordinary contracts and review who wins them without changing the ownership rules for the suppliers.
 
 ## Politics2
 
-* [**Governance**](https://governance.politics2.org/delivery-accountability-and-review/challenging-a-decision-or-changing-a-rule) distinguishes an error, an appeal and a disputed rule. A consortium can appoint an independent reviewer and fund compensation through its existing contract.
-* [**Law**](https://law.politics2.org/punishment-remedies-and-justice/due-process-and-justice-across-jurisdictions) examines who decides when the parties live under different laws. Record which forum can order a remedy before the first transfer.
+* [**Governance**](https://governance.politics2.org/delivery-accountability-and-review/challenging-a-decision-or-changing-a-rule) distinguishes an error, an appeal and a disputed rule. A consortium can appoint an independent reviewer and fund compensation through its existing contract. [Try enforcing a ruling against a departing sponsor](../governance-and-exit/what-if-the-largest-operator-leaves.md).
+* [**Law**](https://law.politics2.org/punishment-remedies-and-justice/due-process-and-justice-across-jurisdictions) examines who decides when the parties live under different laws. For [goods held in a warehouse](../how-transfers-work/who-can-collect-the-flour.md), establish who can enforce the pledge, release the goods and settle competing claims before the first transfer.
 * [**Identity**](https://identity.politics2.org/identity-reputation-and-collateral/references-lending-and-smaller-deposits) examines the difference between a reference and a claim someone can collect. Named members can rely on ordinary membership records and funded guarantees.
 
 ## Web3 Treasuries

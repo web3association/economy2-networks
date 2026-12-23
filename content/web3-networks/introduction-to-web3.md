@@ -85,7 +85,7 @@ If Alice tries to transfer the same receipt twice, the [network's ordering rules
 
 ## Can a new service combine existing rights?
 
-Suppose every operator is honest. A baker wants to buy a £100 warehouse receipt for flour. She has £20. A lender will advance £80 if the receipt secures the loan. The seller wants the full price before releasing it. The lender wants the pledge before advancing the money. Someone has to go first.
+Suppose every operator is honest. A baker wants to buy a [£100 warehouse receipt for flour](../how-transfers-work/who-can-collect-the-flour.md). She has £20. A lender will advance £80 if the receipt secures the loan. The seller wants the full price before releasing it. The lender wants the pledge before advancing the money. Someone has to go first.
 
 A trusted intermediary could hold the receipt and both payments until the terms are met. This is **escrow**. A common register with an open interface could also provide a single instruction for the exchange. If either method is affordable and available to a new lending service, it may be enough.
 

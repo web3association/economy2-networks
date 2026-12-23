@@ -45,4 +45,6 @@ A different answer is to change what the network records. If 80 invoices need on
 
 An automated buyer may reserve every cheap slot, abandon most of them and still save its owner money. A booking deposit refundable on use can make abandonment costly. It can also shut out a shop with a tight cash balance. Compare short reservations, cancellation deadlines and a small guaranteed allocation before requiring every customer to tie up funds.
 
+If the same supplier schedules thousands of otherwise independent agents, their errors can arrive together. [Repeat the contest for 100 places](../governance-and-exit/can-i-stop-every-agent-and-still-buy-directly.md#what-if-every-agent-chooses-the-same-minute) with late cancellations and a manual order.
+
 If more capable systems make scheduling cheaper, test whether they actually reduce waiting or help the best-equipped buyers move ahead. Let customers set spending and delay limits, withdraw the instruction and obtain the reason for a refusal. Keep a route for people unable to run an automated bidder. [Who can change these rules](../governance-and-exit/who-can-change-the-rules.md) matters as much as who operates the queue.

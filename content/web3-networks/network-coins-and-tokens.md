@@ -53,6 +53,8 @@ A purely digital entitlement, such as a vote in an application, may need no stoc
 
 ## What crosses a bridge between networks?
 
+If [a warehouse receipt](../how-transfers-work/who-can-collect-the-flour.md) secures a loan, the lender's right to prevent release must survive a move as well as the buyer's right to collect. Check each before relying on a copy of the receipt.
+
 A [bridge](https://ethereum.org/developers/docs/bridges/) lets one network act on information from another. Suppose the mill has issued ten receipts on the first network. Bob wants to use three on a second network. Where should a buyer look for the claim on the mill?
 
 * **Lock and issue.** A service prevents anyone spending three original receipts and issues three corresponding tokens on the second network. Seven originals remain spendable. To return, the holder gives up the three new tokens and the service releases three originals. If the mill recognises only the originals, the holder depends on the service completing that return.

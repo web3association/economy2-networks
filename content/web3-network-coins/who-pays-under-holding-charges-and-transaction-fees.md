@@ -8,6 +8,12 @@ Switching from a fee per transfer to a charge on balances can cut a frequent use
 
 Those are the network's direct bills. If a dealer keeps coins ready for the frequent user and recovers the cost on each sale, the user's saving shrinks. To find out who benefits, follow what people pay through intermediaries as well as what the network collects directly.
 
+## Can a holder gain while paying the largest bill?
+
+A holder with 10,000 coins pays 300 at a reduced rate of 3%. A bakery with 1,000 pays only 50 at 5%. Suppose fees from other users pay the first holder 400 after costs, with immediate withdrawal guaranteed and negligible remaining risk. The holder can reinvest 100. The bakery needs another 50 to keep its wage reserve intact. The largest bill and the largest burden can fall on different people.
+
+At the full rate the holder would pay 500. [Who gets the next 100 coins of treasury spending](../choosing-a-network/can-ownership-pay-for-more-ownership.md#who-receives-the-charge) now matters as much as the amount collected. Keep the comparison of direct bills below separate from the test of what each owner keeps.
+
 ## Three ways to raise the same amount
 
 Suppose a network costs £10,000 a year to operate. It handles 100,000 transfers. Across all accounts the average total subject to a holding charge is one million coins. One coin buys £1. Start with simple charges on time-weighted balances, no collection costs and no change in behaviour. Count only receipts the operators can spend. These are hypothetical figures.

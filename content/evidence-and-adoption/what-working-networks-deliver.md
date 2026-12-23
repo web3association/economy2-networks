@@ -1,5 +1,5 @@
 ---
-description: "Compare what merchants pay, who can take part and what recipients can actually spend in Brazil, the UK, Ukraine and on Ethereum."
+description: "Compare prices, coverage, access and usable payments as providers connect, compete and admit new users."
 ---
 
 # What do working networks deliver?
@@ -31,6 +31,16 @@ A [BIS study of fast payments](https://www.bis.org/publications/qr-202403/fast-p
 More payments by existing users can raise the average without reaching anyone new. Countries expecting heavy use may invest in more connections. The study includes Brazil, so it also draws on some of the experience described above. The findings give good reasons to try broad participation and useful connections early. They cannot tell a country how much growth a transfer of ownership alone would buy.
 
 Where a public body can secure fair entry and is itself answerable for refusals, try [connecting existing providers](../choosing-a-network/can-separate-providers-work-together.md) before requiring customers to move their balances. Where the public body is the obstacle, this arrangement could give it more control. The people most at risk need a route it cannot arbitrarily withdraw.
+
+## Who can still connect after prices fall?
+
+A bakery using one provider can now pay a mill using another. In a town where nearly everyone already used the same provider, few trading relationships change. In a town split between two providers, many more pairs can now reach each other. Comparing the two towns helps separate the effect of connecting them from a general rise in digital payments.
+
+[Copestake and colleagues](https://www.imf.org/-/media/files/publications/wp/2025/english/wpiea2025126-print-pdf.pdf) study the integration of a payments platform with India's Unified Payments Interface. On pages 3–5 they report larger increases in digital payment use in districts initially more divided across platforms. They compare earlier trends and allow for differences in initial activity. Other changes affecting those districts differently could still matter. Their estimate for the whole country relies on a model. More transfers may come from existing users paying more often.
+
+Now suppose the same companies earn money on payments and supply the mobile connection needed to make them. Lower payment fees could make a remote connection less attractive to maintain. [Brunnermeier, Limodio and Spadavecchia](https://www.nber.org/papers/w31696) examine mobile money systems that connected at different times in Africa. They estimate lower fees alongside reduced mobile coverage, particularly in less developed rural districts. The estimated reduction was smaller where rural telecommunications subsidies applied. See [tables 7 and A.36](https://www.nber.org/system/files/working_papers/w31696/w31696.pdf). Other investment decisions and the reasons for introducing subsidies can also differ across places.
+
+The studies measure different outcomes. They give a reason to test both in the same place. Identify every eligible trader before the change, including those without a working connection. Compare prices, reach, successful purchases and coverage a year later against similar areas still awaiting the change. Check whether a smaller provider can take over an unprofitable route and on what terms. Where fragmentation blocks trade, connect the providers if fair terms are enforceable and [continued access is funded](../choosing-a-network/who-should-own-the-network.md#what-if-competition-removes-the-money-for-access).
 
 ## Can a widely accepted service still face too little competition?
 

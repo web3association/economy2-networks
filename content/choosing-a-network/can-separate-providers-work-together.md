@@ -53,6 +53,8 @@ A smaller provider might connect through a bank while it builds up volume. The [
 
 ## When does interconnection protect choice?
 
+A common address may let the bakery reach another provider and still leave one directory able to refuse its instructions. [Test a rival's order and refund](who-should-own-the-network.md#what-if-the-owner-matches-its-own-price) under the same conditions as the owner's. If connecting the networks reduces the income that paid for a remote connection, [price its replacement](who-should-own-the-network.md#what-if-competition-removes-the-money-for-access) before relying on the change.
+
 Suppose both cooperatives remain free to keep accounts, but the larger one can refuse every instruction from its rival. A member with customers on both sides has a reason to move to the larger one. Even a small difference in reach may grow as each departure makes the smaller service less useful.
 
 A duty to carry eligible payments on equivalent terms can remove that advantage. Apply it to delays, fees and access to the directory as well as formal membership. Permit refusal for a defined risk with evidence, temporary limits and prompt independent review. Otherwise a weak provider can impose losses on the rest. [Brazil's experience with Pix](../evidence-and-adoption/what-working-networks-deliver.md) shows what broad participation can do for the reach of a service. Publish a test payment from a new member and measure the time until its customer can spend the funds.

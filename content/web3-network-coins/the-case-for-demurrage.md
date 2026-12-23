@@ -1,12 +1,16 @@
 ---
-description: "Decide when the gains from charging holders justify changing the rules of a network and when simpler funding should prevail."
+description: "Compare the cost of preventing ownership from financing more ownership with the risks of charging people to hold coins."
 ---
 
 # When is demurrage worth the cost?
 
-Where owners gain a lasting advantage by keeping the money others depend on, charge for the amount they hold and the time they hold it. This is demurrage. Use the lowest effective rate and keep everyday payment reserves affordable. A standing cost gives owners a continuing reason to use spare balances even when the network earns enough from fees. Apply it to the money people actually use. The same argument can favour a charge on a payment token and leave the coin that pays the operators untouched.
+If an owner can keep acquiring more of the network at little risk simply by owning coins, the network has a reason to act even when every bill is paid and anyone can trade. Another reason is the power to dictate terms by withholding money others need. Test both for each asset, including a coin required only for staking, collateral or fees.
 
-Where a coin only buys processing time or secures an operator's promise, start with the price of the service, access to it and who can refuse it. A charge on balances can still help if a few owners can keep an indispensable supply out of reach. Compare reducing the amount required, opening entry and accepting other assets. If those changes remove the dependence, the reason to charge for keeping that coin weakens.
+First remove automatic bonuses, underpriced guarantees and restrictions that serve no useful purpose. Where a lasting advantage survives and charging can curb it fairly, **use predictable demurrage**. Charge for the amount held and the time it is held. Choose the lowest effective rate, protect everyday and emergency reserves and pay separately for work, exposure to loss and time without access.
+
+Consider [a family earning 4% after costs](../choosing-a-network/can-ownership-pay-for-more-ownership.md#what-does-the-owner-keep) from other users' fees. A 5% charge reduced to 3% still lets it acquire more at 1% a year. At 4% the advantage of compounding disappears in coin units. If the family can also spend at once with negligible risk and use its permanent holding to dictate terms, aim for a small net cost. Check [combined loans and stakes](recommended-demurrage-implementation.md#can-two-losses-leave-a-gain) before concluding that the effective cost is positive.
+
+A deposit that an operator can actually lose and a balance guaranteed on demand can warrant different terms. If reducing the required deposit and accepting other assets remove the dependence, check whether any protected return survives. If neither advantage remains, consider zero even if a deduction would raise useful income.
 
 The central question is what continues to work **after** people respond. A tariff can cover the budget on last year's balances and fail once wallets automate conversion. The same is true of fees when merchants combine orders and of subscriptions when members leave.
 
@@ -23,6 +27,18 @@ A family may save for a home, need emergency funds or prefer to wait for a bette
 If the coin carries a vote, set limits on that power directly. If its owner can also collect a permanent reward with little risk, change [the terms of the reward](responsibilities-goals-and-constraints.md#what-does-a-passive-owner-keep). Charging alone can leave both problems intact.
 
 What would change the choice? Give every trader access to clearing on the same terms and let shops switch currencies at negligible cost. If suppliers accept either currency even in a shortage, a holder who demands an extra payment for releasing coins can be refused. Check whether it can still acquire more coins or control over the service through preferential credit, a guarantee or a claim on fees. Remove that privilege directly. If no lasting advantage remains and keeping balances costs others little, the case for charging everyone rests on what they want to fund together. Compare the other ways of paying for it.
+
+## Why charge balances if the network can stop paying rewards?
+
+Suppose all 400 coins of the [family's annual return](../choosing-a-network/can-ownership-pay-for-more-ownership.md#what-does-the-owner-keep) come from one unnecessary bonus. End the bonus on the agreed date. Customers can keep the 400. If owners can no longer earn a protected return or dictate terms by waiting, this is a better answer than charging every account to recover the same 400.
+
+Now suppose several independent services pay for useful commitments. One pays for stake, another for guaranteed access to coins and a third for collateral. Owners can move between them, combine them or negotiate privately. A ceiling on the visible staking reward can leave the same owner earning a lending fee or a discount on the next pledge. Policing every loan would require information about customers' other dealings. A limit per account can be sidestepped by using several accounts. A limit per person requires a way to establish common ownership and can force a payroll account to split a genuine payment.
+
+A common charge has a practical advantage where the network can already account for how long each coin is held. It applies as coins move between uses without requiring a judgement about every owner's identity or motive. Someone who gives up ten coins by keeping a balance can still gain from a useful commitment that reduces the loss to five. This preserves a reason to supply the service while limiting what the owner can reinvest. Compare [the cost of collection](demurrage-implementation-approaches.md) with the cost of checking each concession and enforcing alternatives.
+
+The limit of this argument is important. A lender parts with the coins. Charging the buyer who receives them may leave the lender's claim untouched. A fully protected claim on an intermediary could let an owner keep the return while other customers pay the bill. Follow [who bears the charge after renegotiation](recommended-demurrage-implementation.md#how-lent-coins-are-charged). Require providers claiming discounts or guarantees to show how they pass through charges and losses. If the surplus survives only in one protected contract, fix that contract. If every feasible general rate makes ordinary reserves unaffordable before it reaches owners, choose different guarantees, collateral or a different asset.
+
+A holding charge also leaves a wealthy person free to buy a rival with money earned elsewhere. A rule against discriminatory access, independent control over admissions or a competitive tender can still be necessary. Judge the charge on the extra power that ownership of this particular coin would otherwise buy.
 
 ## Can different prices for different services cover the bill?
 
@@ -120,8 +136,9 @@ The case for a charge strengthens where membership would give a gatekeeper power
 
 ## Conditions for success
 
-For a change to service prices, test these claims against the best alternative. When choosing the rules of shared money, include the cost of retaining an extra balance even if the service price stays the same.
+Test the proposed rule against the best available alternative, including keeping the service price unchanged. For every coin, check these outcomes.
 
+* Owners cannot use protected returns to keep acquiring coins or infrastructure at little risk. Check combined discounts, loan terms, spending and control over suppliers, including under [a common rule](how-to-pilot-review-and-stop-a-holding-charge.md#what-changes-under-a-common-rule).
 * The same essential work can be paid for at prices operators can realise, including through a plausible downturn.
 * Any promised access gain survives costs hidden in exchange rates and business prices. If access costs rise, specify who bears them and whether limiting gains from passive ownership warrants that cost.
 * Holders can keep a usable reserve without having to take lending or market risks. Existing promises can still be honoured.
@@ -138,7 +155,7 @@ Cheaper access, greater liquidity, less concentrated power and continuing demand
 
 ## What would defeat the case?
 
-Keep a cheaper subscription when it secures the same service. Allow for the [equivalence with issuance](#would-issuing-coins-achieve-as-much) where every obligation adjusts. Prefer a direct charge for shared money when the stock needs to stay fixed or follow a separate rule. It lets the network decide how many units people need without tying that decision to what owners should pay for keeping them.
+Keep a cheaper subscription where it secures the same service and the ownership problem is resolved independently. If a charge would fall mainly on captive users and make a few dealers indispensable, change the terms, use a different asset or leave the rate at zero. Allow for the [equivalence with issuance](#would-issuing-coins-achieve-as-much) where every obligation adjusts. Prefer a direct charge for shared money when the stock needs to stay fixed or follow a separate rule. It lets the network decide how many units people need without tying that decision to what owners should pay for keeping them.
 
 That case assumes that the network can recognise who owns the balance and let them spend it. [Reconsider using the coin as money](../governance-and-exit/can-an-open-network-survive-a-loss-of-trust.md) if the same disputed record controls spending, withdrawal and the vote to put things right. [Suspend the charge](recommended-demurrage-implementation.md#when-to-change-course) on contested balances in the meantime.
 

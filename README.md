@@ -1,6 +1,8 @@
 # Networks
 
-[Networks](content/overview.md) examines how people can pay one another and transfer rights through services they can afford, challenge and replace. The [contents](navigation.md) give the reading order. The [bakery comparison](content/evidence-and-adoption/a-decision-for-the-bakeries.md) compares five ways to pay per order with weekly settlement over four years.
+[Networks](content/overview.md) examines how people can pay one another and transfer rights through services they can afford, challenge and replace. The [contents](navigation.md) give the reading order. For a first reading, follow [a £2 payment](content/how-transfers-work/when-can-the-baker-spend-the-money.md) or [a warehouse receipt](content/how-transfers-work/who-can-collect-the-flour.md) through to the [choice of network](content/evidence-and-adoption/which-network-should-we-choose.md).
+
+The [ownership comparison](content/choosing-a-network/can-ownership-pay-for-more-ownership.md) tests whether passive returns can finance further acquisitions. The [worked loans](content/web3-network-coins/recommended-demurrage-implementation.md#can-two-losses-leave-a-gain) trace what the lender, borrower and treasury keep. The [bakery comparison](content/evidence-and-adoption/a-decision-for-the-bakeries.md) tests five ways to pay per order and [four payment schedules](content/evidence-and-adoption/when-should-the-bakeries-pay.md) over four years.
 
 ## Editing
 

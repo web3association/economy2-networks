@@ -4,7 +4,7 @@ description: "Set a predictable charge, protect payment claims and check what le
 
 # How should a holding charge work?
 
-Where keeping [shared money](the-case-for-demurrage.md#what-if-every-bill-is-already-paid) gives owners a lasting advantage that a charge can curb at reasonable cost, apply a predictable rate across balances and credit the proceeds to a treasury. Count a payment balance once, including where an intermediary holds the coins. Keep issuance, the price of scarce processing time and payments for useful work separate. Start with a uniform rate so that anyone can check what an exception costs.
+Use the lowest predictable rate that can fairly curb a persistent advantage from [withholding coins or acquiring more through ownership alone](../choosing-a-network/can-ownership-pay-for-more-ownership.md). Include balances used for staking, collateral and fees even if customers pay in other money. Remove unjustified rewards and guarantees first. Credit receipts to a treasury and count each balance once, including where an intermediary holds the coins. Keep issuance, the price of scarce processing time and payments for useful work separate. Start with a uniform rate so that anyone can check what an exception costs.
 
 For a service that only needs funding, [compare subscriptions, fees and issuance](../choosing-a-network/who-pays-and-who-gains-control.md) on the same terms. A [voluntary comparison](how-to-pilot-review-and-stop-a-holding-charge.md) can show which service people would buy. It cannot determine a common rule for keeping money. The rates below illustrate the calculations.
 
@@ -32,7 +32,9 @@ A term loan or stake can instead use funds committed until release. If a pool lo
 
 ## Set the rate and the fees together
 
-Start with the amount people need for payments, the cost they can bear and the incentive to keep an extra coin idle. Suppose a shop needs 1,000 coins throughout a year and can afford ten coins for holding them. Under a simple annual assessment the limit is 1%. A guaranteed passive reward of 2% on the same opening balance would still leave ten coins of gain. No uniform rate both eliminates that gain and stays within the limit. Remove or reprice the guarantee before charging every shop more. A contract that genuinely puts capital at risk needs its own price.
+Compare what a holder keeps across all compatible positions with the cost people can bear on the balances they need. Where a protected position retains immediate access and indefinite retention confers power, aim for a small net cost even after rewards. Where all a supplier offers is a temporary bond genuinely at risk, price that commitment against competing offers.
+
+Suppose a shop needs 1,000 coins throughout a year and can afford ten coins for holding them. Under a simple annual assessment the limit is 1%. A guaranteed passive reward of 2% on the same opening balance would still leave ten coins of gain. No uniform rate both eliminates that gain and stays within the limit. Remove or reprice the guarantee before charging every shop more.
 
 Now remove the reward. At a 1% effective rate an untouched holding retains about 90.44% of its units after ten years. Compare a slower decline with the cost of maintaining ordinary reserves. If the service costs nothing to run, the choice still exists. The network must decide how much persistence to allow and what to do with the receipts. Neither a universal rate nor the response of holders follows from this arithmetic.
 
@@ -77,7 +79,7 @@ There is a closer comparison. Charge all dealers 1% and pay each qualifying deal
 
 The relevant output may be the number of remote traders able to get a firm quote by eight. Measure that result as well. More inventory can leave the same people unserved.
 
-Limit the total subsidy. If dealers qualify on 300,000 coins instead of 200,000, the network gives up an extra 100,000 × 0.8% = 800 coins. One option is a positive minimum rate with a cap on the amount eligible. Decide how to share it when applications exceed the cap. A full waiver can still be cheaper than buying a vital service elsewhere, but the network must fund the entire loss of income. Protect access to ordinary balances for people unwilling to lend or take market risks.
+Limit the total subsidy. If dealers qualify on 300,000 coins instead of 200,000, the network gives up an extra 100,000 × 0.8% = 800 coins. One option is a positive minimum rate with a cap on the amount eligible. Decide how to share it when applications exceed the cap. Even a positive minimum can leave [a passive surplus](../choosing-a-network/can-ownership-pay-for-more-ownership.md#what-does-the-owner-keep). Require two things of every concession, including a full waiver. It must buy verifiable additional service more cheaply than the best available alternative, allowing for lost income, and the combined terms must prevent a lasting low-risk return to ownership alone. Test a direct payment against both conditions too. If the service is essential but the discount fails, change the contract and pay for the work and exposure separately. Protect access to ordinary balances for people unwilling to lend or take market risks.
 
 ## How lent coins are charged
 
@@ -101,13 +103,40 @@ Without a special rate the same pledge falls to 950, leaving a shortfall of 20 o
 
 Keeping 1,000 at 5% leaves Alice 950. Repayment of 970 improves that by 20 before the cost of waiting and risk of loss. If lenders compete for scarce borrowers they might accept 965. If borrowers compete, one might offer 985 or even more than 1,000. Recalculate the collateral required each time. At 985 even the discounted pledge falls 15 short.
 
-A volunteer with access to an ordinary account could simply keep 1,000 coins outside the trial. Alice would need benefits worth at least 30 coins plus compensation for waiting and risk to prefer the 970 repayment. Where keeping coins in a charged account buys a service, check whether she retains that service after lending. The table explains the accounting if the parties agree. It gives little reason to expect those terms when they can decline.
+Now let Bob pledge 1,100 at the full 5% rate. Keeping a valuable commitment intact is worth paying extra for. Suppose Alice collects a further fee of 40 from Bob at maturity and incurs no extra costs. She receives 970 + 40 = 1,010. Even after the deduction, 1,045 remains pledged. Alice has a margin of 35 if she has first claim, can recover in time and no competing loss reduces the pledge. Require cover for everything due at each earlier date too. With no other payments Bob keeps 35 of the pledge. The oven maker keeps 950 and the treasury receives 55 + 50 = 105. Together with Alice's 1,010 that accounts for 2,100 coins.
+
+Would borrowers keep paying that premium? Invite competing bids. If Alice must wait and bear enforcement risk, price those separately. If a guarantee also lets her cash out at face value immediately with negligible risk, identify who pays for it. Reprice the protection or the concession that sustains the surplus. Raising the charge on the oven maker can leave Alice's receipts unchanged. A charge on every loan claim as well would count the coins twice.
+
+Return to the original 970 repayment. A volunteer with access to an ordinary account could simply keep 1,000 coins outside the trial. Alice would need benefits worth at least 30 coins plus compensation for waiting and risk to prefer the 970 repayment. Where keeping coins in a charged account buys a service, check whether she retains that service after lending. The table explains the accounting if the parties agree. It gives little reason to expect those terms when they can decline.
 
 Now compare a loan with leaving the coin altogether. Suppose Alice could sell 1,000 coins for £1,000, keep the pounds at no cost and buy back at £1 per coin in a year. With those prices certain she would recover 1,000 outside the network. Conversion costs above £30 for the round trip would reverse the comparison with a certain repayment of 970. If the future price is uncertain, include that risk. A charge on coins alone gives no reason to assume lenders will accept a falling claim.
 
 For loans with identical security and timing, a borrower could choose the cheapest offer first, breaking ties by time of arrival. This can favour fast providers. A periodic auction could divide equal offers proportionally at the cost of making borrowers wait. If Alice and Carol each offer 1,000 and only Alice lends, Carol's waiting balance pays the base rate and falls to 950. Offering more coins than anyone can borrow is a weak reason for a discount. Check refused applications as well as offers. Demand for credit without collateral can coexist with no demand for borrowing against a full pledge.
 
 Purchasing power can rise during the year. A debt and matching pledge of 970 still cancel in coins. A person holding 950 after the charge needs an increase in purchasing power of 1,000 ÷ 950 − 1, about 5.26%, to buy the original basket. To decide when to buy the oven, Bob must also compare the future oven price with the income he could earn from earlier baking.
+
+## Can two losses leave a gain?
+
+Take a different borrower. She stakes her own 1,000 coins, pledges that stake to borrow 900 and stakes the borrowed coins too. Both stakes pay 5% a year in demurrage and earn 4% after costs, financed by other users' fees. The amount due on the loan falls by agreement at 3%. Use opening amounts throughout. All payments fall due together at year end. Ignore changes in prices.
+
+| Position | Coins at year end |
+| --- | ---: |
+| Own stake | 1,000 + 40 − 50 = 990 |
+| Borrowed stake | 900 + 36 − 45 = 891 |
+| Amount due to lender | 900 − 27 = 873 |
+| Borrower after repayment | 990 + 891 − 873 = **1,008** |
+
+Each stake loses 1%. Yet the debt falls faster. The lender receives 18 more than the 855 left by keeping 900 idle, while losing 27 against the original 900. The borrower's gain of eight, the lender's loss of 27, the users' payment of 76 and the treasury's receipt of 95 sum to zero. The 27 written off the debt adds nothing to the treasury.
+
+Assume the original stake is recoverable first by the lender. Even without the reward it leaves 950 to cover 873. Test that protection throughout the loan. A penalty, delayed release or another claim can break it. If the original pledge has to remain separate and cannot earn a reward, the borrower ends with 950 + 891 − 873 = 968. If a guarantor covers losses, include the cost and ask whether it can pay all lenders together.
+
+Why would a lender accept 873 when staking directly yields 891? Perhaps only larger holders can meet a minimum stake, or a lender wants the stronger claim on the first stake. Open access to the same protected return and lenders could demand more. At a repayment of 881 the borrower's gain disappears. At 882 she keeps 999 and the lender still beats holding idle by 27. Honour existing terms while comparing new offers.
+
+What if the network raises everyone's charge to 6%? With the same 4% reward the stakes now leave 1,862. On the existing debt of 873 the owner keeps 989. On a new loan a lender prepared to accept a 4% fall in its claim takes 864, leaving the borrower 998. At a 5% fall the lender receives 855, still nine above keeping 900 idle at 6%. The borrower keeps 1,007. Check whether a lender can get a better offer before counting on any of these prices. The same charge can give three different answers.
+
+At the original rates, borrowing adds 2% of the amount borrowed to the loss of ten on the original stake. Borrowing 500 breaks even. At 900, any extra annual cost of eight cancels the gain. Repeating the original proportions each year with no losses, extra work or withdrawals would turn 1,000 into about 1,173 after twenty years, multiplying by 1.008 each time. Check whether borrowers can actually renew, who pays the growing rewards and who owns the infrastructure bought with them.
+
+[Borrowing against staked coins](stable-demand-incentives-and-network-effects/financial-liquidity-incentive-options.md#borrowing-against-staked-coins) has been observed. [Xiong and colleagues](https://arxiv.org/pdf/2401.08610) compare returns for 289 addresses that repaid and withdrew out of 442 positions identified. Of those 289, 236 earned more than ordinary staking over the periods studied. [Pooled staking](https://ethereum.org/en/staking/pools/) can involve penalties, withdrawal delays and selling at a discount. The figures above assume a particular set of rights and prices. The observed positions cannot establish a dependable surplus on those terms.
 
 ## Qualification rules
 
@@ -125,11 +154,11 @@ Suppose locking a lender's claim for a year changes its agreed decline from 3% t
 
 When each additional claim has an exactly matching debt, timing, fees and repayment terms, cycling through more loans creates no net claim. That conclusion fails if one side earns an extra subsidy, escapes a charge or has first call on collateral already promised elsewhere. Reconcile all claims under common control and test what happens when one borrower cannot pay.
 
-A position may genuinely serve two purposes. An exchange might quote firm prices and guarantee a separate obligation. Check whether it can honour both at once. Start with one reduction. Before combining reductions, price the second service on its own, cap the total reduction and test the combined position in a shortage. Apply the same test to multi-asset loans, stablecoins and derivatives before considering any further categories.
+A position may genuinely serve two purposes. An exchange might quote firm prices and guarantee a separate obligation. Check whether it can honour both at once. Start with one reduction. Before combining reductions, price the second service on its own, cap the total reduction and test the combined position in a shortage. Reject the combination if it restores a lasting gain at little risk for a passive owner, even when both services are useful. Apply the same test to multi-asset loans, stablecoins and derivatives before considering any further categories.
 
 ## When to change course
 
-Publish usable receipts, reserves, service failures and withdrawals alongside changes in ownership, voting and contracting. Check what suppliers earn after losses, fees and time without access. Dealers who earn substantial trading fees may keep supplying the market without a reduction. If the discount buys no additional service, let it expire. Raising everyone else's bill to preserve a reward concentrated in one market could make the distribution worse.
+Publish usable receipts, reserves, service failures and withdrawals alongside changes in ownership, voting and contracting. Check what suppliers earn after losses, fees and time without access. Dealers who earn substantial trading fees may keep supplying the market without a reduction. If the discount buys no additional service or restores the advantage from ownership, let it expire. If a low-risk surplus persists without discounts, revisit guarantees, access and the rate together. Raising everyone else's bill to preserve a reward concentrated in one market could make the distribution worse.
 
 Keep an ordinary payment route working through any change. If a supplier cannot honour withdrawals, secure the reserves and transfer the claims before offering further business. If no rate leaves both payments affordable and the coin useful as money, compare using a separate settlement asset. Where the problem is one poorly designed discount, withdraw that benefit on the agreed terms and retest access.
 

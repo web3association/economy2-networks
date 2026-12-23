@@ -29,7 +29,7 @@ For a first transfer to a replacement address, let the sender check the destinat
 
 Bob could give every customer his new details. He would have to keep the old account working until the last customer made the change. A service that redirects incoming payments can spare him that wait. It needs authority to act on his request and a way to correct a mistaken redirection. If providers are obliged to cooperate and can be held to that obligation, this can be enough.
 
-The [UK Current Account Switch Service](https://www.currentaccountswitch.co.uk/news-insights/switching-data/current-account-switch-service-reports-222-805-switches-in-q1-2025/) reported 222,805 completed switches in the first quarter of 2025. Its [quarterly figures](https://www.currentaccountswitch.co.uk/media/fnhbmpbl/cass-dashboard-q1-2025.pdf) put the proportion completed within seven working days at 99.7%. By then it had redirected over 163 million payments since launch. These figures show that providers can coordinate a move on a large scale. They tell us little about people who could not open a replacement account or what would happen if the old provider disappeared.
+The [UK Current Account Switch Service dashboard](https://www.currentaccountswitch.co.uk/media/verb2etj/cass-dashboard-q3-2026.pdf) reports 411,384 switches in the third quarter of 2026, with 99% completed within seven working days. By then it had redirected 201.1 million payments since launch. These figures show that providers can coordinate a move on a large scale. They tell us little about people who could not open a replacement account or what would happen if the old provider disappeared.
 
 ## Which claims survive the move?
 
@@ -68,6 +68,8 @@ Publish unsuccessful attempts as well as completed moves. Record whether someone
 If the parties can protect access, correct mistakes and honour outstanding claims under an ordinary agreement, [compare what working services deliver](../evidence-and-adoption/what-working-networks-deliver.md) and [decide whether a change is worth making](../evidence-and-adoption/a-decision-for-the-bakeries.md). Where those arrangements still leave one party able to block a legitimate use, consider [what participants can do with a record they maintain together](../web3-networks/introduction-to-web3.md).
 
 If 1,000 businesses need to move in five working days, a replacement team handling 120 moves a day can complete only 600. A second provider offers another 100 a day. Together they have room for 1,100 moves, unless both depend on a directory that can update only 150 entries a day. Then 250 businesses still lack a working address at the deadline.
+
+Now let the operator of the directory leave at the same time as the sponsor of the help desk. [Who can authorise a replacement and pay for it](what-if-the-largest-operator-leaves.md) while a customer is still waiting for a refund?
 
 Pay for another team only where staff time limits the move. Otherwise expand the shared service or agree a temporary route for the affected payments. Test the transfer of a refund and a contested balance for each customer group. A transfer that works for ordinary accounts can still leave the most disputed cases with the provider that failed.
 

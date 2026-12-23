@@ -1,14 +1,33 @@
 ---
-description: "Follow a £2 sale through the customer's, baker's and operator's accounts, then see what happens when demand halves."
+description: "Work out what a baker can spend from a £2 sale, then follow the fees and the returns to owners."
 ---
 
 # A simple worked example
 
-Alice buys a loaf from Bob for £2. If she hands him two £1 coins and the mill takes them in payment for flour, Bob can spend the proceeds immediately. If Alice pays through an account, Bob needs to know when the transfer is complete, what he has received and who will accept it.
+Alice buys a loaf from Bob for £2 at 7.55. Bob needs £2 for flour by eight. Assume the mill is next door, accepts pounds in cash or by bank transfer and has the flour ready.
 
-Suppose the mill accepts pounds. Alice pays with two digital tokens. Their issuer promises to exchange each for £1. A separate network records the transfer and charges Bob 0.01 of its own coin for the work. This coin has a market price of £2 today. Nobody promises to buy it for that price tomorrow. Ignore delays and exchange costs for now.
+## Can Bob buy the flour?
+
+| Alice's payment | What Bob can use before eight | What he still needs |
+| --- | ---: | --- |
+| Two £1 coins handed over now | £2 | Nothing else |
+| Immediate bank credit with a 2p fee | £1.98 | 2p |
+| Card approval with payment tomorrow and no advance | £0 | £2 until tomorrow |
+| A promise to pay on Friday | £0 | £2 until Friday, or longer if Alice cannot pay |
+
+Ignore the cost of baking the loaf and assume Bob has no other funds. In the last two cases the mill might let Bob take the flour and settle later. Who can pay the driver in the meantime? [Changing the payment method](../how-transfers-work/when-can-the-baker-spend-the-money.md) helps only if it changes what the right person can do in time.
+
+A 2p fee on 100,000 sales brings in £2,000. If the service costs £10,000 a year, another £8,000 must come from somewhere. If members cover that difference, the mill still needs the whole £2 from Bob. Paying for the network and completing the next purchase are two separate tests.
+
+## Who can buy more of the network?
+
+Now assume a subscription pays all operating costs. An operator has to set aside coins to guarantee it will do the work. A family supplies 100 coins. Other users pay enough in fees for the family to keep four coins a year after all costs. Assume it does no work, can withdraw immediately and bears negligible risk. Where the operator or a guarantor takes the risk, check how they get paid.
+
+A 3% annual holding charge, called demurrage, takes three coins from the opening balance. The family ends with 101. At unchanged terms it earns a return on 101 next year. A 5% charge leaves 99, still four more than the 95 it would keep if it left the coins idle at that rate. [Follow this for twenty years](../choosing-a-network/can-ownership-pay-for-more-ownership.md) to see when the family gains a larger share. Bob's customers could keep paying in pounds throughout.
 
 ## What did Bob earn?
+
+Return to the £2 sale. This time Alice pays with two digital tokens. Their issuer promises to exchange each for £1. A separate network records the transfer and charges Bob 0.01 of its own coin for the work. This coin has a market price of £2 today. Nobody promises to buy it for that price tomorrow. Ignore delays and exchange costs for now.
 
 | Account | Before the sale | After the sale |
 | --- | ---: | ---: |
@@ -41,7 +60,7 @@ The [larger comparison](../web3-network-coins/who-pays-under-holding-charges-and
 
 ## What if subscriptions pay for everything?
 
-Keep the 500,000 coins and assume one owner has 200,000. If the coin only pays for recording payments, Bob may be able to pay the operator in tokens and avoid keeping any coins. Check whether another dealer can sell the operator what it needs.
+Keep the 500,000 coins and assume one owner has 200,000. If the coin only pays for recording payments, Bob may be able to pay the operator in tokens and avoid keeping any coins. Check whether another dealer can sell the operator what it needs. Even if supply is reliable, check [what the owner can earn on those coins](#who-can-buy-more-of-the-network) at little risk.
 
 Now suppose the bakeries and mill settle their bills in coins. A flat subscription leaves the owner free to keep 40% of their money at no extra cost. A 1% holding charge takes 2,000 from the owner and 3,000 from everyone else. Pay all 5,000 to other people for work and the owner's share falls to 198,000 ÷ 500,000, or 39.6%. Pay 2,000 back to the owner for operating the network and the share returns to 40%. Assume no other transactions.
 

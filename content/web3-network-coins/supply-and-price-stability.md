@@ -8,6 +8,8 @@ A fee of 0.1 coin doubles from 10p to 20p when the price rises from £1 to £2. 
 
 Start with the promise that needs protection. A reliable price for a transfer, stable purchasing power for a household, predictable units for a lender and a dependable operating budget call for different measures. Changing the number of coins may help one and harm another.
 
+Even if the coin buys the same basket every year, one family can use [rewards from other users' fees](../choosing-a-network/can-ownership-pay-for-more-ownership.md) to increase its share. Conversely, issuing the same percentage to every holder can change the number of coins while leaving shares unchanged. Decide separately how to protect purchasing power, prevent ownership from financing more ownership and [pay for the work](../choosing-a-network/who-pays-and-who-gains-control.md).
+
 ## Supply and circulation
 
 Count separately the units outstanding, the amounts available for transfer and the quantities someone will actually buy or sell by a given deadline. A locked bond may count towards supply. An unspent wallet may be accessible. Neither guarantees a quote for the 100 coins a customer needs today.

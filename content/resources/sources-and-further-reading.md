@@ -22,6 +22,14 @@ Describes the participation rules and reach of Brazil's Pix. The [central bank's
 
 Compares the growth of fast payments in 13 jurisdictions. Participation by non-bank providers and public ownership are among the features associated with higher growth. The study measures transactions per person, which can increase even if the same people make all the payments.
 
+[**Integrating Fragmented Networks**](https://www.imf.org/-/media/files/publications/wp/2025/english/wpiea2025126-print-pdf.pdf) **(2025, revised 2026), Alexander Copestake, Divya Kirti, Maria Soledad Martinez Peria and Yao Zeng**
+
+Pages 3–5 compare digital payment use across Indian districts with different levels of fragmentation before platforms connected. Distinguish the observed differences from the model used to estimate the effect across India.
+
+[**Mobile Money, Interoperability, and Financial Inclusion**](https://www.nber.org/papers/w31696) **(2023), Markus K. Brunnermeier, Nicola Limodio and Lorenzo Spadavecchia**
+
+The authors compare fees and mobile network coverage as African mobile money systems connect. [Tables 7 and A.36](https://www.nber.org/system/files/working_papers/w31696/w31696.pdf) examine differences between districts and the role of rural subsidies. Compare [who can still connect](../evidence-and-adoption/what-working-networks-deliver.md#who-can-still-connect-after-prices-fall) with the price paid by remaining users.
+
 [**Market review of card scheme and processing fees**](https://www.psr.org.uk/media/sogjjvl4/mr22-110-card-sp-fees-mr-final-report-publication-redacted-mar-2025-updated.pdf) **(2025), Payment Systems Regulator**
 
 Sections 6 and 7 examine prices and the explanations for changes in fees. Compare the regulator's evidence for weak competition with the limits of the cost data when judging [the income an incumbent can retain](../choosing-a-network/who-should-own-the-network.md).
@@ -82,6 +90,28 @@ Compare the number of payments completed after the operating day was extended wi
 
 The section on blocked addresses describes the issuer's powers for holders outside the European Economic Area. Use it to distinguish control over a token from control over the network carrying it. Terms can change. They do not measure the incidence of mistaken refusals.
 
+## Evidence, privacy and delegation
+
+[**Model Law on Warehouse Receipts**](https://uncitral.un.org/en/mlwr) **(2024), UNCITRAL and UNIDROIT**
+
+Chapters II–V separate the receipt, transfer, rights in the goods and delivery. Compare the model offered to legislators with [a baker's purchase on credit](../how-transfers-work/who-can-collect-the-flour.md) and the rules actually in force where the goods are stored.
+
+[**United States Warehouse Act regulations, 7 CFR part 869**](https://www.govinfo.gov/content/pkg/CFR-2026-title7-vol7/xhtml/CFR-2026-title7-vol7-subtitleB-chapVIII.html) **(2026), US Department of Agriculture**
+
+Sections 869.303 and 869.401 describe electronic warehouse receipts and providers under the US federal scheme. Check who can transfer a receipt, who may see the holder's identity and what notice precedes a change of provider.
+
+[**Digital Pound Lab, Phase 2 update**](https://www.bankofengland.co.uk/the-digital-pound/lab/digital-pound-lab-phase-2-update) **(2026), Bank of England**
+
+The experimental payment references illustrate how a shop could issue a refund without retaining a reusable address. [Try a refund after the payer moves](../how-transfers-work/who-needs-to-see-a-payment.md) and the original provider is unavailable.
+
+[**Financial Lives 2024**](https://www.fca.org.uk/publication/financial-lives/financial-lives-survey-2024-key-findings.pdf) **(2025), Financial Conduct Authority**
+
+Chapter 4 describes internet use, skills and digital exclusion among UK adults. Include people unable to start a transaction when assessing the need for assisted access.
+
+[**Variable Recurring Payments**](https://standards.openbanking.org.uk/get-started/propositions/p26/) **(accessed 2026), Open Banking Standards**
+
+Section 3.2 explains how to limit the amount or number of payments under a consent. Compare this with [a total across several agents and providers](../governance-and-exit/can-i-stop-every-agent-and-still-buy-directly.md) that includes purchases on credit.
+
 ## Joining and leaving a service
 
 [**Nexus: enabling instant cross-border payments**](https://www.bis.org/publications/nexus-enabling-instant-cross-border-payments) **(2024), BIS Innovation Hub**
@@ -92,7 +122,7 @@ A design for connecting existing instant payment systems. Compare its governance
 
 The server-to-server part of this standard explains how independently run services exchange messages. [Account migration in Mastodon](https://docs.joinmastodon.org/user/moving/) shows what a person must still do to take relationships to another service. The specification and the implementation answer different questions.
 
-[**Current Account Switch Service dashboard**](https://www.currentaccountswitch.co.uk/media/fnhbmpbl/cass-dashboard-q1-2025.pdf) **(2025), Pay.UK**
+[**Current Account Switch Service dashboard, third quarter**](https://www.currentaccountswitch.co.uk/media/verb2etj/cass-dashboard-q3-2026.pdf) **(2026), Pay.UK**
 
 Reports completed switches and redirected payments in the UK. Follow [a bakery changing provider](../governance-and-exit/can-users-really-switch-providers.md#can-a-service-move-the-payments-for-bob) to see which obligations a redirection can preserve and which still need an agreement.
 
@@ -101,6 +131,10 @@ Reports completed switches and redirected payments in the UK. Follow [a bakery c
 An account of the change made to Ethereum's record following the DAO incident. Read it alongside [Ethereum's account of the continuing split](https://ethereum.org/ethereum-forks/) when considering [how far a change of rules can bind dissenters](../governance-and-exit/who-can-change-the-rules.md#what-if-the-rules-themselves-are-disputed).
 
 ## Interruptions and replacement
+
+[**TSB fined for operational resilience failings**](https://www.fca.org.uk/news/press-releases/tsb-fined-48m-operational-resilience-failings) **(2022), Financial Conduct Authority**
+
+The 2018 migration moved the data successfully while several channels failed. [Compare a planned switch and a migration](../evidence-and-adoption/what-real-networks-show.md#can-the-record-move-while-customers-lose-access) before relying on a rapid replacement.
 
 [**P vs NP, Clay Mathematics Institute**](https://www.claymath.org/millennium/p-vs-np/)
 
@@ -140,6 +174,10 @@ Research on the distribution of liquidity provision on decentralised exchanges. 
 
 A technical example of [calculating charges over time](../web3-network-coins/demurrage-implementation-approaches.md). The accounting rules alone cannot establish the value of a holding charge to users or whether a service could fund itself this way.
 
+[**Heterogeneity and Persistence in Returns to Wealth**](https://web.stanford.edu/~pista/FGMP.pdf#page=44) **(2020), Andreas Fagereng, Luigi Guiso, Davide Malacrino and Luigi Pistaferri**
+
+Table 10 compares returns on Norwegian deposits. [Compare access at different holding sizes](../choosing-a-network/can-ownership-pay-for-more-ownership.md#can-a-small-holder-get-the-same-terms) before assuming that a published rate gives all owners the same opportunity. Account terms, other services and the ability to find a better offer can differ.
+
 [**The response of household customers to negative deposit rates**](https://www.nationalbanken.dk/media/lfxfr1sz/analysis-no9-the-response-of-household-customers-to-negative-deposit-rates.pdf) **(2021), Danmarks Nationalbank**
 
 Compare the evidence on household deposits with [the Swiss study of different exemptions for banks](https://www.snb.ch/en/publications/research/working-papers/2021/working_paper_2021_10). The people affected and their alternatives differ. [Neither setting directly estimates what network coin holders would do](../web3-network-coins/risks-and-challenges.md).
@@ -159,6 +197,10 @@ The proposal to attach a cost to holding money inspired the network question. Fi
 [**High-level recommendations for global stablecoin arrangements (2023), Financial Stability Board**](https://www.fsb.org/2023/07/high-level-recommendations-for-the-regulation-supervision-and-oversight-of-global-stablecoin-arrangements-final-report/)
 
 Recommendation 9 covers redemption rights. Compare those terms with the [proposed backing for immediately spendable claims](../web3-network-coins/recommended-demurrage-implementation.md#what-backs-a-payment-balance).
+
+[**Leverage Staking with Liquid Staking Derivatives**](https://arxiv.org/pdf/2401.08610) **(2024), Xihan Xiong and colleagues**
+
+Pages 12–13 compare returns on completed positions. Review the selection of 289 out of 442 positions before applying the results to [repeated borrowing against stake](../web3-network-coins/recommended-demurrage-implementation.md#can-two-losses-leave-a-gain). The observed use of leverage leaves its future cost and risks open.
 
 [**Liquid and pooled staking, Ethereum.org**](https://ethereum.org/en/staking/pools/)
 

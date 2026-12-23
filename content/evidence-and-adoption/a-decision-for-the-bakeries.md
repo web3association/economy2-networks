@@ -84,9 +84,9 @@ Ask every provider for this simpler service. Suppose the best new quote includes
 
 The new £10 price covers a whole invoice. The earlier £10 price for one rescued order tells us nothing about that quote. At £100 an order and 200 orders a week the mill can be owed £20,000 just before payment. It must still pay its driver. A higher peak, a late payer or a disputed delivery can leave the mill short. Let a bakery challenge one delivery while paying for the rest. Keep the same limit on what its agent may order even if no money moves until Friday.
 
-Suppose the new agreements and parallel checks cost £1,200 up front. Four years cost £34,800, saving £2,000 against the £36,800 fallback. **Choose weekly settlement** if a rehearsal confirms the cover, including a simultaneous refusal and a disputed invoice. For the four-year choice, another £500 a year would bring the two offers level.
+Suppose the new agreements and parallel checks cost £1,200 up front. Four years cost £34,800, saving £2,000 against the £36,800 fallback. Of these offers, **choose weekly settlement** if a rehearsal confirms the cover, including a simultaneous refusal and a disputed invoice. Before signing, [change the payment dates](when-should-the-bakeries-pay.md) and ask who replaces the missing transfer fees. For the four-year choice, another £500 a year would bring the two offers level.
 
-Now let payment take an extra week. If the credit line must double at the same price, annual costs rise by £1,100 and four years cost £39,200. Try more frequent settlement and independent cover for late bills. If neither can beat £36,800 with equal protection, keep the fallback. A new bakery that cannot obtain a week's credit also needs a way to pay as it orders. Price that route before choosing for the whole group.
+Now let payment take an extra week. If the credit line must double at the same price, annual costs rise by £1,100 and four years cost £39,200. Try staggering the bills, changing the interval and insuring late payment. One [seven-day cycle](when-should-the-bakeries-pay.md#why-might-a-longer-wait-cost-less) still beats the fallback by £762 if credit can expand, but loses if the group also has to replace all the network's missing fees. If no schedule can beat £36,800 with equal protection, keep the fallback. A new bakery that cannot obtain a week's credit also needs a way to pay as it orders. Price that route before choosing for the whole group.
 
 ## Who can afford to sign?
 
@@ -111,5 +111,24 @@ With broad cover, the fallback saves money only if it prevents more than £500 �
 Now suppose those 40 orders include ten on the busiest morning. Cutting simultaneous advances from twenty to ten releases £1,000 of credit. A lender will reduce the annual fee for the credit line by £150, a cost outside the £10 advance price. The fallback then saves £400 + £150 against its £500 price. Keep it if the mill can still serve every eligible bakery at the new limit. If another morning needs twenty advances, that £150 saving may disappear. If advances cost more during a widespread outage, compare the cost of those particular advances with what each service prevents. If the mill can cover ordinary interruptions but cannot finance several bakeries at once, price a guarantee for the remaining demand.
 
 The mill itself could favour a particular bakery. Test a simultaneous order from a newcomer and a large customer while the provider is silent. If the mill can turn one away, repeat the test with an independent warehouse or substitute supplier. An open network becomes valuable where independent operators can complete a transfer that the warehouse accepts despite the incumbents' refusal. It can do little for a bakery if only a hostile mill can release the flour.
+
+## Can independent operators win the order?
+
+Change the conditions. The mill and the established payment providers now answer to the largest bakery. They ignore a decision in a newcomer's favour until after eight. Another warehouse has the flour. It will accept a properly transferred [receipt for the stock](../how-transfers-work/who-can-collect-the-flour.md) and has its own driver. A new supplier must be able to buy the receipt, pay the seller and collect before eight. A judgement at midday cannot save this batch.
+
+First ask the warehouse to sell directly. Suppose the stock belongs to third parties. It can release only to the recognised holder, and sellers will trade a receipt valid at several depots but refuse a separate account at each one. Try an independent agent to hold the money and receipt until both sides agree. Offer sellers the same protection under an enforceable shared register. If any of these arrangements works before eight, include its price. If a single depot owns enough stock outright, a standing purchase agreement may settle the matter.
+
+Suppose instead that every approved registrar can refuse a newcomer, the incumbent group controls admissions to the consortium and an appeal takes a day. Several depots will recognise transfers under common rules that allow any qualified operator to process a valid order without their rivals' consent. The alternative warehouse has already committed the stock, recognises the seller's transfer under those rules and accepts the newcomer's bank payment through an independent provider. Test that route while the incumbents are silent.
+
+| Extra annual cost for the same access alongside ordinary trading | Hypothetical offer | Can a new bakery collect before eight? |
+| --- | ---: | --- |
+| Complaint to the existing registrar | £300 | No, it can delay recording the transfer |
+| Separate stock bought and stored in advance for any eligible bakery | £2,200 | Yes, if the store and driver remain independent |
+| Independent agent with a binding agreement accepted by all sellers | £1,800 | Yes, if the agent can transfer the right without the registrar |
+| Open registration of transfers with an independent operator on standby | £1,000 plus £4 per rescue | Yes, if an independent submission, payment and delivery all work |
+
+These are fresh quotes for the additional protection alone. Include training, checks, finance, insurance and stock losses on the same annual basis. Give each alternative access to the same warehouse and driver. With 100 rescues a year the open offer costs £1,400. Choose it if the demonstration succeeds. At 200 rescues it ties the independent agent. Above that, a binding agreement at £1,800 wins if the sellers will sign. If they will not, the separate stock ties the open offer at 300 rescues. A supplier willing to guarantee direct sale for £1,200 would win at 100.
+
+The extra cost is justified by protection against exclusion. One operator able to stop every route to the warehouse, one lender able to freeze all receipts or an operator unable to keep working after the first year would invalidate the comparison. Open participation in recording a transfer can earn its place without a new coin or a change to every ordinary purchase.
 
 Start by rehearsing the most demanding morning with the people who can actually release stock and advance funds. If no offer protects an eligible bakery against exclusion, keep an interim supply arrangement and [reconsider the choice](which-network-should-we-choose.md) before promising access.

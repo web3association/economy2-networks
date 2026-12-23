@@ -1,0 +1,67 @@
+---
+description: "Calculate the mill's largest unpaid balance, test late payment and find out who replaces the fees saved by sending fewer payments."
+---
+
+# When should the bakeries pay?
+
+Five bakeries can [pay for each order with a fallback](a-decision-for-the-bakeries.md#what-should-the-parties-buy-for-four-years) for £36,800 over four years. If they buy on credit and all pay on Friday the quote falls to £34,800. But why do they all have to pay on Friday?
+
+Keep the same delivery protection. Each bakery buys eight £100 batches per working day for 50 five-day weeks each year. The mill supplies the day's flour before it receives payment. Assume it has to finance the full selling price, pays for its peak credit limit and can recover every invoice. The schedules beyond the Friday quote are hypothetical offers on the same terms. Ask each supplier to price them before choosing.
+
+## Can the mill borrow less on the same weekly terms?
+
+Each bakery owes another £800 after each day's deliveries. If all five pay on Friday, by Friday morning each owes five days of deliveries. The mill needs 25 × £800 = £20,000. Instead ask a different bakery to pay each weekday for the preceding five working days including that day. Once the cycle is established, one bakery owes five days, another four, another three, another two and the last one day. Now the mill needs 15 × £800 = £12,000.
+
+Start with no unpaid orders. Count one invoice each time a bakery settles. Bill every outstanding remainder on working day 1,000. Four bakeries need a short closing invoice with the staggered weekly schedule. At £10 each those cost £40. Saving 5.5% of £8,000 each year releases £1,760 over four years. The net saving is £1,720.
+
+| Schedule | Invoices in four years | Peak credit | Four-year cost |
+| --- | ---: | ---: | ---: |
+| All on Friday | 1,000 | £20,000 | £34,800 |
+| One bakery each weekday | 1,004 | £12,000 | £33,080 |
+| Each every seven working days, staggered | 719 | £18,400 | £31,638 |
+| Each every ten working days, staggered | 504 | £24,000 | £30,720 |
+
+For every row add £1,200 for the change, four years of £4,800 for eligibility checks, matching deliveries, default cover and a second route, £10 per invoice and four years at 5.5% of peak credit. Ignore discounting and assume the lender's price includes final collection. A lender charging for daily borrowing would need the daily amounts instead. With a constant five-day cycle, spreading payments across the week reduces the peak but leaves average borrowing across a full cycle unchanged.
+
+## Why might a longer wait cost less?
+
+Fewer invoices can save more than the extra credit costs. For the seven-day cycle, first bill the five bakeries on days 1, 2, 4, 5 and 7 respectively, then every seventh working day. Just before each day's payments in a settled cycle the total days of deliveries owed are 21, 19, 17, 22, 20, 18 and 23. The peak is 23 × £800. Four bakeries get 144 invoices each and one gets 143, including closing bills.
+
+For the ten-day cycle first bill on days 2, 4, 6, 8 and 10. The total alternates between 25 and 30 days of deliveries. That saves another 215 invoices worth £2,150. The extra £5,600 of committed credit costs £1,232 over four years. The £918 saving matters only if the mill can obtain the bigger line. At a firm £20,000 limit the seven-day cycle is the cheapest of these offers that fits. None of these schedules establishes the best possible interval.
+
+Now let the mill receive payment for every periodic bill five working days late. No bakery stops ordering. Once the cycle settles the mill needs another five days of deliveries across all five bakeries, or 5 × £4,000 = £20,000. First assume the lender will extend the line at the same price. Each four-year bill rises by £4,400.
+
+| Periodic bills paid five working days late | Peak credit | Four-year cost | Saving against £36,800 |
+| --- | ---: | ---: | ---: |
+| All on Friday | £40,000 | £39,200 | −£2,400 |
+| One bakery each weekday | £32,000 | £37,480 | −£680 |
+| Every seven working days | £38,400 | £36,038 | £762 |
+| Every ten working days | £44,000 | £35,120 | £1,680 |
+
+For example, £1,200 + 4 × £4,800 + 719 × £10 + 4 × 5.5% × £38,400 = £36,038. Another £190.50 a year of staff time or insurance erases the saving. With no extension beyond £20,000, every delayed offer fails even before comparing prices.
+
+Check the actual cash needed for wages and stock, seasonal orders, holidays and the time spent chasing a disputed delivery. One £100 bill still in dispute when the full line is drawn needs another £100 of cover unless somebody can wait. A bakery asked to pay earlier may need funds of its own. Let a newcomer without credit pay per order and include the cost of that route.
+
+## Who pays for the transfers that disappear?
+
+So far the quoted prices hold regardless of the effect on other customers. Change that assumption. Suppose the bakeries account for 10,000 of the [network's 100,000 annual transfers](../choosing-a-network/who-pays-and-who-gains-control.md#compare-the-same-work). All quotes include the network's 10p per transfer. The network costs £10,000 a year and makes no saving from the fall in traffic.
+
+Moving everyone to Friday removes 9,750 transfers a year. The network collects £9,025. It needs another £975 to keep the same service.
+
+* If the bakeries and mill cover the gap, the Friday offer rises by £3,900 to £38,700. It ties the £36,800 fallback if the network can avoid £475 a year in costs or earn that much elsewhere after expenses.
+* If all remaining transfers cover the gap equally, the price becomes £10,000 ÷ 90,250, about 11.08p. The other 90,000 transfers bear about £972.30 of the £975 increase. Who now stops trading?
+* If reducing peak demand avoids buying a new system, deduct the saving. If everyone still needs the network at the same time on Friday, compare paying for standby capacity directly.
+
+Apply the first rule to every schedule. Each invoice needs one transfer. The seven-day agreement removes 40,000 − 719 transfers in four years. Add £3,928.10 to its bill.
+
+| Group pays for lost fees | Paid on time | Periodic payments five working days late |
+| --- | ---: | ---: |
+| Per order with fallback | £36,800 | £36,800 |
+| All on Friday | £38,700 | £43,100 |
+| One bakery each weekday | £36,979.60 | £41,379.60 |
+| Every seven working days | £35,566.10 | £39,966.10 |
+| Every ten working days | £34,669.60 | £39,069.60 |
+
+With £20,000 of credit and timely payment, the seven-day offer still saves £1,233.90. With the delay and the extra fees, paying per order wins even if credit is available. That assumes the fallback still settles promptly at the quoted cost. If the same disruption delays it, reprice its advances and guarantees too.
+
+A fee saved by the group can be income lost by other people. Count the real work and equipment saved separately. Invite rival bids at the lower volume, check who can still afford to join and [choose the arrangement](which-network-should-we-choose.md#when-is-a-better-design-worth-adopting) that can meet the deadline under the conditions the parties actually face.

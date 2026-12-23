@@ -4,6 +4,8 @@ description: "Test whether charging for time held can improve access to a networ
 
 # What could demurrage achieve?
 
+A holder can let others run the service, collect a return and use it to acquire a growing share of the network. How much of that return pays for a genuine commitment? How much could the holder keep at little risk simply by continuing to own coins?
+
 A bakery pays every time it buys flour. A large holder may keep coins for years, relying on the same operators to maintain the record and be ready to process a sale. Should the holder pay part of the running cost even in a year without a sale?
 
 A recurring charge on the balance is called demurrage. Suppose a network charges 1% a year. A holder who leaves 1,000 coins untouched would have 990 after one year. If the treasury receives the ten and pays an operator, the number of coins in existence stays the same. Who holds them changes.
@@ -12,23 +14,24 @@ A network coin can pay for processing, secure commitments, help operators decide
 
 ## What gains would justify a charge?
 
-Five propositions deserve separate tests.
+Six propositions deserve separate tests.
 
 | Proposed gain | What would count as success? | What else could achieve it? |
 | --- | --- | --- |
+| Ownership alone stops financing greater ownership | After costs, debt and discounts a passive holder has no lasting low-risk surplus to reinvest in coins or infrastructure | End automatic rewards, remove cheap guarantees or open access to competing suppliers |
 | An idle holding carries a continuing cost | Keeping the next coin incurs a predictable charge even after discounts and linked rewards | Equivalent dilution where commitments can all adjust with supply |
 | Coins are easier to obtain | More people can obtain the amount needed at an affordable price before a deadline | Smaller coin requirements, sponsored fees or competing suppliers |
 | Control becomes less concentrated | Independent parties can enter, challenge a rule and keep operating | Open contracting, limits on delegated authority or a different voting rule |
 | Continuing work gets paid for | The service can meet bills through quiet periods without excluding small users | Subscriptions, fees, committed sponsors or issuance |
 | A common fund supports wider benefits | Additional useful work gets done with the consent of those paying | A separate fund with its own mandate and contributors |
 
-A good funding rule might pay every bill while leaving every other outcome unchanged. A network seeking to disperse control may need to change how people choose operators or vote. The strongest case for combining the aims arises where the same group benefits from keeping the network available and can also withhold the coins others need to use it.
+A good funding rule might pay every bill while leaving every other outcome unchanged. A network seeking to disperse control may need to change how people choose operators or vote. A [growing share financed by protected returns](../choosing-a-network/can-ownership-pay-for-more-ownership.md) gives a separate reason to act even if nobody can withhold coins from a customer.
 
 ## Can a charge make the coin easier to obtain?
 
 **What changes the incentive to wait?**
 
-[[Silvio Gesell's case](https://en.theanarchistlibrary.org/library/silvio-gesell-the-natural-economic-order) for a cost on holding money](https://www.community-exchange.org/docs/Gesell/en/neo/part4/1.htm) starts with a difference in bargaining power. The baker's loaves go stale while the customer's money keeps. If the customer loses something by waiting too, the baker may be able to sell sooner or on better terms.
+In [The Natural Economic Order](https://en.theanarchistlibrary.org/library/silvio-gesell-the-natural-economic-order), Silvio Gesell's [case for a cost on holding money](https://www.community-exchange.org/docs/Gesell/en/neo/part4/1.htm) starts with a difference in bargaining power. The baker's loaves go stale while the customer's money keeps. If the customer loses something by waiting too, the baker may be able to sell sooner or on better terms.
 
 How big is that effect? At a simple 1% a year, keeping 100 coins worth £1 each for another day costs £1 ÷ 365, about 0.27p. A customer expecting a 10p reduction tomorrow still has reason to wait. A dealer keeping £100,000 in coins for a year pays £1,000. The same rule may affect the dealer's willingness to keep stock more than the customer's decision to buy a loaf today.
 

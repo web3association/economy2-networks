@@ -34,11 +34,17 @@ Return to the four bakeries that remain with the incumbent. Suppose the owner cu
 | Rival at the price offered to outsiders | 5p | 3p | 2p loss |
 | Owner's team at the same outside price | 5p | 3p | 2p loss |
 
-The integrated service can earn £80 while an equally efficient rival loses £80. Writing a 5p charge into the owner's internal accounts moves money between its teams. The independent firm must actually pay it. An advertised right to join leaves the owner free to undercut anyone who takes up the offer.
+At 3p for access the rival just covers the 3p of remaining work at the 6p price. With a 5p access charge the rival loses £80 across 4,000 orders. The owner earns £80 if its own team serves those orders at the actual cost of provision. Writing a 5p charge into the owner's internal accounts moves money between its teams. The independent firm must actually pay it. An advertised right to join leaves the owner free to undercut anyone who takes up the offer.
 
 Give the owner a chance to explain the difference. If a new connection genuinely requires £160 of additional work every year, spreading that cost over 4,000 orders adds 4p. At 40,000 orders it adds just 0.4p. Compare a fixed connection fee, payment by volume and a shared connection for small providers. Include any extra risk the owner bears, deduct work already paid for by the bakeries and check whether its own new services face comparable charges.
 
 Require comparable terms for comparable service, including response times, access to information and a place in the queue. Let a rival obtain an independent decision using confidential cost records before it runs out of funds. Apply a correction to every provider facing the same terms. If the owner can still favour its own service through delays or selective admission, separate control of access and test a different operator.
+
+## What if the owner matches its own price?
+
+At the 3p price, send the same request through both services. Does the first screen steer people to the owner's application? Give both the same time to respond to a rule change. Try a refund, a new customer's application and an order in the busiest minute. Compare the time to connect, the full bill, the deliveries completed and how long it takes to enforce a successful appeal. Count applications that never reached the queue.
+
+If choice of application explains the gap, try an impartial choice screen and let customers change their selection. If the owner reserves its best places or withholds a necessary update, enforce equivalent access and compensate affected customers. Where observance cannot be verified or a binding ruling arrives too late, put admissions or the directory under independent control and invite competing bids to run it. Apply the same tests to public and member operators. A majority of existing users can exclude a newcomer too.
 
 ## Which rights should travel together?
 
@@ -59,6 +65,12 @@ These arrangements can coexist. A city could own the directory, a cooperative co
 A remote bakery places only 100 orders. At 10p each it pays £10 a year. If the extra cost of supporting it is £90, losing that customer improves the operator's finances by £80. A requirement to serve it at the standard price needs a way to cover the difference. The other five bakeries could pay £16 each for a wider market. The mill might buy the service to keep the customer. A public body could buy assisted access for anyone who qualifies.
 
 Why agree to pay? A supplier might earn £150 from serving the remote bakery after its other costs. Buying access for £80 leaves it £70 better off. If the supplier can withdraw support whenever the bakery tries a competing mill, that same arrangement limits choice. A contract that travels with the bakery or a shared contribution can preserve the benefit. Include the time and cost of administering it. If a weekly order by phone provides the same dependable access for £30, start there.
+
+## What if competition removes the money for access?
+
+Suppose a margin earned on busy routes used to cover the £80. New entrants serve only those routes. Keeping the old agreement protects the remote shop for now, but customers continue to pay for a service they cannot challenge. Compare an obligation to serve funded by all providers, a subsidy that follows the bakery and a shared service put out to tender. Price the telephone option against the same delivery deadline.
+
+If none is ready and the old service is still dependable, keep the necessary cover during the change. Require evidence after a year that the original population of potential traders can still connect. Lower prices among those remaining can hide a loss of coverage. [Evidence from India and African mobile networks](../evidence-and-adoption/what-working-networks-deliver.md#who-can-still-connect-after-prices-fall) shows why both outcomes matter.
 
 ## When is a transfer of ownership justified?
 

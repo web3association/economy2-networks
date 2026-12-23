@@ -10,6 +10,8 @@ Cash, bank accounts and shared digital ledgers solve a common problem in differe
 
 ## Physical exchange
 
+Start with [what the baker can spend before eight](../how-transfers-work/when-can-the-baker-spend-the-money.md). Changing the method of exchange can change the promise, the evidence or the number of people whose cooperation is needed.
+
 Alice gives Bob a £2 coin. He checks it and hands her the loaf. He has the coin and she can no longer give that same coin to another shop. If the mill accepts it, he can spend it immediately.
 
 The two traders need no online connection or external record of this transfer. The coin still depends on acceptance and confidence in its authenticity. Bob must transport it to the mill or find someone to accept it on his behalf. For a nearby sale that may be trivial. For a thousand distant customers, collection, counting and safe transport could dominate the cost.

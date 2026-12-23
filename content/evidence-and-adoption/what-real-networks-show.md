@@ -14,6 +14,14 @@ An earlier [review of the October 2014 outage](https://www.bankofengland.co.uk/n
 
 The distinction matters for the alternatives. Extending hours may resolve the backlog at less cost than operating a second service year-round. An advance against a confirmed instruction might protect buyers who need to move before the backlog clears. Neither helps someone whose request never reached the system unless a provider takes responsibility earlier. Compare the [orders completed in time](../choosing-a-network/can-people-still-trade-when-a-provider-fails.md), including refused and abandoned attempts.
 
+## Can the record move while customers lose access?
+
+The [UK switching service](https://www.currentaccountswitch.co.uk/media/verb2etj/cass-dashboard-q3-2026.pdf) reports that 99% of switches in the third quarter of 2026 finished within seven working days. It coordinates a planned change between participating providers. Check separately who could open a replacement account and [which claims survived](../governance-and-exit/can-users-really-switch-providers.md#which-claims-survive-the-move).
+
+In April 2018 TSB moved its customer and corporate data successfully to a new platform. According to the [Financial Conduct Authority](https://www.fca.org.uk/news/press-releases/tsb-fined-48m-operational-resilience-failings), failures immediately disrupted branch, telephone, internet and mobile banking. A bank replacing its own systems faces a different task from a customer changing banks. Both illustrate the importance of checking what customers can actually do once the records have moved.
+
+Neither case measures the ability to leave a failed provider en masse. Before relying on an exit, [withdraw the largest supplier's support](../governance-and-exit/what-if-the-largest-operator-leaves.md) in a rehearsal. Pay a new customer, refund a former one, answer the telephone and settle a disputed fee while other businesses are still moving.
+
 ## Can many operators stop together?
 
 On 6 February 2024 the Solana network stopped finalising blocks at 09.53 UTC. According to [Anza's incident report](https://solana.com/news/02-06-24-solana-mainnet-beta-outage-report), operators coordinated a restart from an agreed point with an updated software release. Progress resumed at 14.55 UTC. Separate operators could cooperate on recovery. A software fault could still prevent them from completing transfers for roughly five hours.

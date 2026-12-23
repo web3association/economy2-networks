@@ -6,6 +6,8 @@ description: "Compare expiry, rewards and a balance charge, then work out what t
 
 A coin can expire, a balance can shrink gradually or the network can reward people who provide a service. Only some of these rules give the network funds to pay its operators. A fall in the number of coins in a wallet also leaves open how much each remaining coin will buy.
 
+Ask whether a holder can still [buy a larger share of the network](../choosing-a-network/can-ownership-pay-for-more-ownership.md) by reinvesting rewards after the charge. Expiring every holding in the same proportion leaves relative shares unchanged if the units simply disappear. Reissuing units to other people, paying independent suppliers and giving the units back to earlier holders have different effects.
+
 Suppose a group of bakeries wants to keep its payment service available through a quiet winter. Who will pay for the service? How many coins can the mill collect on a contract due in spring? A useful funding rule must answer both questions. It should also let the mill accept a coin from any bakery on the same terms. That interchangeability is called fungibility.
 
 ## Coin expiry

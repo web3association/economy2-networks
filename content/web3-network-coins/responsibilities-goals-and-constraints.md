@@ -75,7 +75,7 @@ A payroll reserve can sit untouched for a month. A dealer may hold a smaller bal
 
 A charge on holdings, called demurrage, makes retaining a balance costly over time. Moving it from one equally charged wallet to another should leave the charge unchanged. To reduce the cost, a holder could sell to someone else or qualify for a lower rate. Simply leaving a balance untouched while using another service would still incur the charge. None guarantees that a particular buyer can find a seller at an affordable price.
 
-Ask whether anyone actually fails to obtain the coin and why. A merchant lacking a cheap conversion route may benefit from competition between dealers. A merchant turned away by every dealer because they use the same eligibility check needs a different remedy. A [discount for exchange liquidity](stable-demand-incentives-and-network-effects/financial-liquidity-incentive-options.md) is plausible only where it buys service beyond what providers already offer.
+Ask whether anyone actually fails to obtain the coin and why. A merchant lacking a cheap conversion route may benefit from competition between dealers. A merchant turned away by every dealer because they use the same eligibility check needs a different remedy. A [discount for exchange liquidity](stable-demand-incentives-and-network-effects/financial-liquidity-incentive-options.md) should buy extra service more cheaply than a direct payment and leave no lasting low-risk surplus for a passive owner [after all concessions](recommended-demurrage-implementation.md#base-and-reduced-rates).
 
 ## Can ownership grow without a new contribution?
 
@@ -119,6 +119,8 @@ Divide each closing balance by 0.97 for the last column. Suppose the pool promis
 
 Now let a failure cost the holder 100 coins. The discounted position ends at 910. If this were the only possible loss and it happened once in ten years on average, the mean annual loss on identical opening positions would be ten coins. That absorbs the ten-coin nominal gain. It still leaves the holder exposed to a large loss when funds may be needed most. Neither the chance of failure nor its cost follows from the advertised reward. Ask for failed as well as surviving pools, withdrawal delays, insurance premiums and who has first claim in a loss.
 
+The discounted owner can reinvest the ten. [Follow the same return over twenty years](../choosing-a-network/can-ownership-pay-for-more-ownership.md#what-does-the-owner-keep) and see whether it buys a growing share of the directory. Even at the full rate, [borrowing against the stake](recommended-demurrage-implementation.md#can-two-losses-leave-a-gain) can turn the loss into a gain.
+
 Pay for real commitments when the network needs them. Invite competing offers for the same work and exposure. Remove overlapping subsidies, privileged guarantees and rewards that renew for ownership alone. Compare the result with changing entry requirements or voting rights. A holder can surrender its whole income and still direct other people's votes.
 
 ## What should remain predictable?
@@ -137,4 +139,4 @@ Test whether an independent provider can recognise earlier receipts, take over t
 
 Set a minimum acceptable level of service, access and protection against unilateral control before comparing costs. A cheap design that leaves an entire group unable to trade is unacceptable where access is a right. A design with many independent operators can still fail the same test if nobody will guarantee the value of the asset they deliver.
 
-Among arrangements meeting those conditions, pay for verified work and keep the rules simple enough to check. Add financial incentives only where the [extra service can be identified](stable-demand-incentives-and-network-effects/README.md#assessing-demand). Where keeping the money others depend on gives owners a lasting advantage, [charge for holding it over time](the-case-for-demurrage.md#what-if-every-bill-is-already-paid) and check the combined return. A coin used solely as security needs a separate test of the access and risk it buys.
+Among arrangements meeting those conditions, pay for verified work and keep the rules simple enough to check. Add financial incentives only where the [extra service can be identified](stable-demand-incentives-and-network-effects/README.md#assessing-demand). Where withholding coins or repeatedly collecting low-risk gains gives owners a lasting advantage after those changes, [charge for holding them over time](the-case-for-demurrage.md) if it reaches the advantage fairly. A security deposit that pays only for the risk actually borne may need no charge. Test that conclusion again if someone guarantees repayment.

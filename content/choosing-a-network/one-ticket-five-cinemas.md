@@ -6,7 +6,7 @@ description: "A transferable cinema ticket shows when a shared record helps, wha
 
 A festival sells tickets to a live performance shown at five cinemas. One ticket lets its holder attend once, at any cinema with a spare seat. Friends can give tickets to one another. The organiser wants to honour every valid booking without building a permanent record of who went where.
 
-Each cinema could check that the organiser issued a ticket. That leaves two questions unanswered. Has somebody else already used it? Is there a seat at this cinema?
+A [warehouse receipt](../how-transfers-work/who-can-collect-the-flour.md) can be pledged and partly redeemed over time. Here the whole right expires tonight. Each cinema could check that the organiser issued a ticket. That leaves two questions unanswered. Has somebody else already used it? Is there a seat at this cinema?
 
 ## Which promise is the festival selling?
 

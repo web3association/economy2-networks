@@ -10,22 +10,39 @@
 * [A simple worked example](content/introduction/a-simple-worked-example.md)
 * [Common questions](content/introduction/common-questions.md)
 
+## How transfers work
+
+* [When can the baker spend the money?](content/how-transfers-work/when-can-the-baker-spend-the-money.md)
+* [Who needs to see a payment?](content/how-transfers-work/who-needs-to-see-a-payment.md)
+* [Who can collect the flour?](content/how-transfers-work/who-can-collect-the-flour.md)
+
 ## Choosing a network
 
+* [One ticket, five cinemas](content/choosing-a-network/one-ticket-five-cinemas.md)
 * [Who should own the network?](content/choosing-a-network/who-should-own-the-network.md)
 * [Who should keep the record?](content/choosing-a-network/who-should-keep-the-record.md)
 * [Can separate providers work together?](content/choosing-a-network/can-separate-providers-work-together.md)
 * [Can people still trade when a provider fails?](content/choosing-a-network/can-people-still-trade-when-a-provider-fails.md)
-* [One ticket, five cinemas](content/choosing-a-network/one-ticket-five-cinemas.md)
 * [Who gets the next place?](content/choosing-a-network/who-gets-the-next-place.md)
 * [Who pays and who gains control?](content/choosing-a-network/who-pays-and-who-gains-control.md)
+* [Can ownership pay for more ownership?](content/choosing-a-network/can-ownership-pay-for-more-ownership.md)
 
 ## Governance and exit
 
 * [Who can change the rules?](content/governance-and-exit/who-can-change-the-rules.md)
+* [Can I stop every agent and still buy directly?](content/governance-and-exit/can-i-stop-every-agent-and-still-buy-directly.md)
 * [When a transfer goes wrong](content/governance-and-exit/when-a-transfer-goes-wrong.md)
 * [Can users really switch providers?](content/governance-and-exit/can-users-really-switch-providers.md)
+* [What if the largest operator leaves?](content/governance-and-exit/what-if-the-largest-operator-leaves.md)
 * [What could P = NP change for an open network?](content/governance-and-exit/can-an-open-network-survive-a-loss-of-trust.md)
+
+## Evidence and adoption
+
+* [What do working networks deliver?](content/evidence-and-adoption/what-working-networks-deliver.md)
+* [What happens when a network fails?](content/evidence-and-adoption/what-real-networks-show.md)
+* [Should the bakeries change networks?](content/evidence-and-adoption/a-decision-for-the-bakeries.md)
+* [When should the bakeries pay?](content/evidence-and-adoption/when-should-the-bakeries-pay.md)
+* [Which network should we choose?](content/evidence-and-adoption/which-network-should-we-choose.md)
 
 ## Web3 networks
 
@@ -50,13 +67,6 @@
 * [How could a network collect a holding charge?](content/web3-network-coins/demurrage-implementation-approaches.md)
 * [How should a holding charge work?](content/web3-network-coins/recommended-demurrage-implementation.md)
 * [How to pilot, review and stop a holding charge](content/web3-network-coins/how-to-pilot-review-and-stop-a-holding-charge.md)
-
-## Evidence and adoption
-
-* [What do working networks deliver?](content/evidence-and-adoption/what-working-networks-deliver.md)
-* [What happens when a network fails?](content/evidence-and-adoption/what-real-networks-show.md)
-* [Should the bakeries change networks?](content/evidence-and-adoption/a-decision-for-the-bakeries.md)
-* [Which network should we choose?](content/evidence-and-adoption/which-network-should-we-choose.md)
 
 ## Resources
 
