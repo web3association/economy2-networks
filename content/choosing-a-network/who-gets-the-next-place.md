@@ -1,0 +1,48 @@
+---
+description: "Compare fees, queues, reservations, quotas and extra capacity when more people want to use the network than it can serve."
+---
+
+# Who gets the next place?
+
+A merchant has already paid the annual subscription. Can the operator still make the merchant wait? Yes, if several customers need the same scarce capacity at once. A service can be fully funded and still turn people away at the worst time.
+
+Some tasks use more storage, checking or communication than others. Compare requests that consume the same amount of scarce capacity. Count a large request as several places if that is what it displaces.
+
+## Who values the last place most?
+
+Consider a hypothetical minute with 100 places and 130 requests. A wholesaler has 80 invoices to post. A delay costs it 10p per invoice. Fifty independent shops each have one delivery waiting for confirmation. A delay costs each shop £3. The network cannot tell which statements about urgency are true.
+
+| How the network allocates places | What waits this minute? | Loss from waiting |
+| --- | --- | ---: |
+| The wholesaler arrives first and gets all 80 | 30 shops | 30 × £3 = £90 |
+| Shops take 50 reserved places and the wholesaler takes the rest | 30 invoices | 30 × 10p = £3 |
+| A fair draw gives every request the same chance | On average 30 out of 130 of each kind | 30 ÷ 130 × (£8 + £150) = £36.46 on average |
+| Everyone bids up to the loss they avoid and can afford to pay | 30 invoices | £3 |
+
+If everyone bids their full saving, the shops bid £3 and the wholesaler bids 10p. All 50 shops get a place. A bidder may prefer to offer less if the service charges the price bid. Even with accurate bids, consider what happens when some people need the delivery before they can pay. The shops can spend at most 5p each before the delivery arrives. The wholesaler offers 10p. The auction now leaves 30 shops waiting despite a much larger loss. Someone who can lend to the shops against payment on delivery could restore the original result. Check the cost and whether the lender can deny access.
+
+The fee a shop actually pays is a cost to that shop. The table measures lost work and missed opportunities. For the shop's choice, add what it pays. For the network's funding, include only what actually reaches its budget. In the [Ethereum fee design](https://eips.ethereum.org/EIPS/eip-1559) the base fee is destroyed. The two calculations can differ substantially.
+
+## What does a protected allowance cost?
+
+Reserve one place per eligible shop until ten seconds before the end of the minute. Release any unused places to the queue. With only 20 shops requesting service, 80 places can go to the wholesaler. If the wholesaler needs 20 seconds to complete an instruction, releasing spare capacity ten seconds before the end may still waste it.
+
+Give each account a free place instead and the wholesaler can open many accounts. A rule per person or business requires some means of establishing eligibility. A federation of shop associations could distribute allowances, provided each accepts equivalent shops from the others. Check the cost of membership, the treatment of new or unregistered sellers and whether the association can exclude its rivals. A non-transferable allowance can still be rented indirectly if a recipient sends instructions for someone else.
+
+First come, first served is attractive where urgency is similar and access to the queue is broadly equal. It can pay participants to spend money on faster access, repeated submissions or reserved connections. A draw can avoid that race when repeated entries are limited. A predictable advance booking is often worth more than either outcome to a firm that must arrange a driver.
+
+## When should the network expand?
+
+Suppose the same peak occurs 200 times a year. Adding 30 places costs £1,200 a year, including the extra work needed to check the record. With the wholesaler always first, the change prevents £18,000 of delay. If a workable reservation already reduces delay to £3 per peak, expansion now saves £600. Calculate both choices from the same starting point.
+
+A reservation system costing £400 a year plus £600 of residual delay costs £1,000. Expansion costs £1,200 and eliminates this delay. An extra £200 of verification or appeal costs erases the reservation's advantage. Where membership checks intrude on privacy or inevitably exclude some shops, expansion may be preferable even at a higher price.
+
+Keep £400 of fixed annual reservation costs and £3 of waiting at each peak. At 266 peaks the total is £1,198. At 267 it is £1,201. Beyond that point expansion is cheaper if the extra places still meet demand, leave no waiting and cost the same £1,200. If more capacity attracts new requests, run the queue again before relying on that result.
+
+A different answer is to change what the network records. If 80 invoices need only one net settlement, both groups fit comfortably. Keep itemised evidence with the firms. Determine whether the mill can dispute individual deliveries and [who carries the unpaid balance](can-separate-providers-work-together.md) before treating this as an equivalent service.
+
+## What if software places the orders?
+
+An automated buyer may reserve every cheap slot, abandon most of them and still save its owner money. A booking deposit refundable on use can make abandonment costly. It can also shut out a shop with a tight cash balance. Compare short reservations, cancellation deadlines and a small guaranteed allocation before requiring every customer to tie up funds.
+
+If more capable systems make scheduling cheaper, test whether they actually reduce waiting or help the best-equipped buyers move ahead. Let customers set spending and delay limits, withdraw the instruction and obtain the reason for a refusal. Keep a route for people unable to run an automated bidder. [Who can change these rules](../governance-and-exit/who-can-change-the-rules.md) matters as much as who operates the queue.
