@@ -35,7 +35,7 @@
 * [When a transfer goes wrong](content/governance-and-exit/when-a-transfer-goes-wrong.md)
 * [Can users really switch providers?](content/governance-and-exit/can-users-really-switch-providers.md)
 * [What if the largest operator leaves?](content/governance-and-exit/what-if-the-largest-operator-leaves.md)
-* [What could P = NP change for an open network?](content/governance-and-exit/can-an-open-network-survive-a-loss-of-trust.md)
+* [Can an open network survive a loss of trust?](content/governance-and-exit/can-an-open-network-survive-a-loss-of-trust.md)
 
 ## Evidence and adoption
 

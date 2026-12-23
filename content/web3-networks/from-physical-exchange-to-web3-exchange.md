@@ -52,7 +52,7 @@ Use hypothetical charges and assume immediate access to the proceeds. The figure
 | A bank transfer included in a monthly account fee | No extra charge for this sale | £2 |
 | A card with a 1% merchant fee | £2 × 1% = 2p | £1.98 |
 | A shared payment service charging 2p | 2p | £1.98 |
-| Two tokens redeemable for £1 each, with a fee of 0.01 network coin worth £2 per coin | 0.01 × £2 = 2p | £1.98 |
+| Two tokens redeemable for £1 each, with a fee of 0.02 network coin worth £1 per coin | 0.02 × £1 = 2p | £1.98 |
 
 If Bob pays £10 to deposit the proceeds of 250 identical cash sales, that adds 4p per sale. A £10 monthly account bought solely to receive 250 transfers also costs 4p a sale. If he already needs the account to pay staff and can receive transfers at no extra cost, dropping that payment option saves nothing. Compare both the next sale and [the cost of a year of trading](../introduction/a-simple-worked-example.md).
 
@@ -64,7 +64,7 @@ A cooperative could go further and give each bakery a copy of the day's invoices
 
 ## Web3 exchange
 
-Now Alice transfers two tokens to Bob using a ledger maintained by independent operators. A token is a unit recorded on the network. Suppose a separate issuer promises £1 to the eligible holder of each token. In this example the service lets Bob pay the processing fee. He spends 0.01 network coin from a balance he already holds. His payment balance rises by two tokens and his coin balance falls by 0.01. The £1.98 in the table is the combined change in value.
+Now Alice transfers two tokens to Bob using a ledger maintained by independent operators. A token is a unit recorded on the network. Suppose a separate issuer promises £1 to the eligible holder of each token. In this example the service lets Bob pay the processing fee. He spends 0.02 network coin from a balance he already holds. His payment balance rises by two tokens and his coin balance falls by 0.02. The £1.98 in the table is the combined change in value.
 
 Alice's wallet authorises the instruction. Operators check it and agree where it belongs in the record. Bob checks that the right tokens reached his address and that the transfer has reached the [degree of finality he requires](how-web3-networks-operate.md#consensus). The issuer still has to provide the promised pounds if Bob wants to cash out.
 
@@ -72,9 +72,9 @@ Alice's wallet authorises the instruction. Operators check it and agree where it
 * If the issuer pays only 90p per token, Bob realises £1.80. After allowing for the 2p network charge, he has £1.78.
 * If the issuer pays in full tomorrow and the mill insists on pounds today, the transfer can leave Bob short today. A lender or a buyer of the tokens may be willing to help for a price.
 
-Change just the asset. If Bob accepts one network coin worth £2 and pays a fee of 0.01 coin, he keeps 0.99 coin. At £2 per coin that is £1.98. At £1.50 when he pays the mill it is £1.485 before rounding. A coin with no redemption promise removes the risk that a particular issuer breaks that promise. Bob takes the risk that someone else will pay him less than he expected.
+Change just the asset. If Bob accepts two network coins worth £1 each and pays a fee of 0.02 coin, he keeps 1.98 coins. At £1 per coin that is £1.98. At 75p when he pays the mill it is £1.485 before rounding. A coin with no redemption promise removes the risk that a particular issuer breaks that promise. Bob takes the risk that someone else will pay him less than he expected.
 
-An immediate conversion could limit that risk. If a dealer guarantees Bob £1.98 for the 0.99 coin and charges 3p, Bob secures £1.95 provided the dealer performs. To do better by waiting, he must be able to sell his 0.99 coin later for more than £1.95 after costs. With no further fees that requires just under £1.97 per coin. The full comparison depends on when he needs pounds.
+An immediate conversion could limit that risk. If a dealer guarantees Bob £1.98 for the 1.98 coins and charges 3p, Bob secures £1.95 provided the dealer performs. To do better by waiting, he must be able to sell his 1.98 coins later for more than £1.95 after costs. With no further fees that requires just under 98.5p per coin. The full comparison depends on when he needs pounds.
 
 ## International digital payments
 

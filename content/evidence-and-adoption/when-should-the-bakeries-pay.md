@@ -64,4 +64,12 @@ Apply the first rule to every schedule. Each invoice needs one transfer. The sev
 
 With £20,000 of credit and timely payment, the seven-day offer still saves £1,233.90. With the delay and the extra fees, paying per order wins even if credit is available. That assumes the fallback still settles promptly at the quoted cost. If the same disruption delays it, reprice its advances and guarantees too.
 
+## Which schedule should they choose?
+
+**Choose the staggered seven-working-day cycle if the bakeries pay on time.** It costs £31,638 over four years and needs £18,400 of credit at its peak, inside the lender's £20,000 limit. If the group has to replace the network's lost fees the cost rises to £35,566.10, still below £36,800.
+
+**Keep paying per order with the fallback, at £36,800, if bills are likely to run five working days late** and either of two things is true. The lender will not go beyond £20,000, when the cycle would need £38,400. Or the group must replace the lost fees, when the cycle would cost £39,966.10. If neither is true, the cycle still wins by £762.
+
+A lender willing to provide £24,000 would make the ten-day cycle cheaper for groups that pay on time, at £30,720. Let a bakery without a payment record start by paying per order and join the cycle once it has one. Repeat the comparison if the price of credit, the number of orders or the cost of an invoice changes.
+
 A fee saved by the group can be income lost by other people. Count the real work and equipment saved separately. Invite rival bids at the lower volume, check who can still afford to join and [choose the arrangement](which-network-should-we-choose.md#when-is-a-better-design-worth-adopting) that can meet the deadline under the conditions the parties actually face.

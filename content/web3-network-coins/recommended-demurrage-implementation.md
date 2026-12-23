@@ -4,7 +4,7 @@ description: "Set a predictable charge, protect payment claims and check what le
 
 # How should a holding charge work?
 
-Use the lowest predictable rate that can fairly curb a persistent advantage from [withholding coins or acquiring more through ownership alone](../choosing-a-network/can-ownership-pay-for-more-ownership.md). Include balances used for staking, collateral and fees even if customers pay in other money. Remove unjustified rewards and guarantees first. Credit receipts to a treasury and count each balance once, including where an intermediary holds the coins. Keep issuance, the price of scarce processing time and payments for useful work separate. Start with a uniform rate so that anyone can check what an exception costs.
+Use the [lowest predictable rate](#set-the-rate-and-the-fees-together) that can fairly curb a persistent advantage from [withholding coins or acquiring more through ownership alone](../choosing-a-network/can-ownership-pay-for-more-ownership.md). Include balances used for staking, collateral and fees even if customers pay in other money. Remove unjustified rewards and guarantees first. Credit receipts to a treasury and count each balance once, including where an intermediary holds the coins. Keep issuance, the price of scarce processing time and payments for useful work separate. Start with a uniform rate so that anyone can check what an exception costs.
 
 For a service that only needs funding, [compare subscriptions, fees and issuance](../choosing-a-network/who-pays-and-who-gains-control.md) on the same terms. A [voluntary comparison](how-to-pilot-review-and-stop-a-holding-charge.md) can show which service people would buy. It cannot determine a common rule for keeping money. The rates below illustrate the calculations.
 
@@ -32,9 +32,14 @@ A term loan or stake can instead use funds committed until release. If a pool lo
 
 ## Set the rate and the fees together
 
-Compare what a holder keeps across all compatible positions with the cost people can bear on the balances they need. Where a protected position retains immediate access and indefinite retention confers power, aim for a small net cost even after rewards. Where all a supplier offers is a temporary bond genuinely at risk, price that commitment against competing offers.
+The **lowest effective rate** lies between two limits. Work out both on the same opening balances.
 
-Suppose a shop needs 1,000 coins throughout a year and can afford ten coins for holding them. Under a simple annual assessment the limit is 1%. A guaranteed passive reward of 2% on the same opening balance would still leave ten coins of gain. No uniform rate both eliminates that gain and stays within the limit. Remove or reprice the guarantee before charging every shop more.
+* **The floor** is the best low-risk return an owner can keep after paying for work, losses and access, counting every discount and linked loan. At that rate the coins stop paying for more coins. Where the owner can also spend at once and gains power by holding indefinitely, go slightly above it so that a small cost remains.
+* **The ceiling** is the most people can afford on the balances they have to keep for wages, stock and emergencies.
+
+If the floor is below the ceiling, charge at the floor and no more. If the floor is above the ceiling, no rate can do both jobs. Reduce the protected return until the two meet. If no protected return is left, the floor is zero and only the power to withhold coins could justify a charge. A temporary bond genuinely at risk belongs outside this test. Price that commitment against competing offers.
+
+Suppose a shop needs 1,000 coins throughout a year and can afford ten coins for holding them. Under a simple annual assessment the limit is 1%. A guaranteed passive reward of 2% on the same opening balance would still leave ten coins of gain. The floor is 2% and the ceiling 1%, so no uniform rate both eliminates that gain and stays within the limit. Remove or reprice the guarantee before charging every shop more. If repricing cuts the reward to 0.6%, a 0.6% charge ends the gain and costs the shop six coins. Check the reward again after the [price of the coin responds](../choosing-a-network/can-ownership-pay-for-more-ownership.md#what-can-a-holding-charge-not-stop).
 
 Now remove the reward. At a 1% effective rate an untouched holding retains about 90.44% of its units after ten years. Compare a slower decline with the cost of maintaining ordinary reserves. If the service costs nothing to run, the choice still exists. The network must decide how much persistence to allow and what to do with the receipts. Neither a universal rate nor the response of holders follows from this arithmetic.
 

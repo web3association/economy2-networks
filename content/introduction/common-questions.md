@@ -48,9 +48,13 @@ Ask who decided, under which rule, for how long and who can overturn the decisio
 
 Yes. An issuer can stop paying while records still update. Other tokens used as backing or offered in exchange for the first can lose value too. Conversely, a common network outage may interrupt several sound currencies. [Check each shared dependency](../web3-networks/division-of-responsibilities.md).
 
-## Would P = NP make a network coin worthless?
+## What happens to a coin if its digital signatures can be forged?
 
-A proof alone would tell us little about what someone will pay for a coin tomorrow. If people lose confidence in who can spend it, buyers may withdraw even while the network keeps processing orders. [Compare four outcomes for a treasury holding 5,000 coins](../governance-and-exit/can-an-open-network-survive-a-loss-of-trust.md), including a service cheap enough to keep without a coin.
+If people lose confidence in who can spend a coin, buyers may withdraw even while the network keeps processing orders. With years of warning, as for quantum computers, users can move to stronger signatures. A practical method following from P = NP could undermine those too. [Compare the causes and four outcomes for a treasury holding 10,000 coins](../governance-and-exit/can-an-open-network-survive-a-loss-of-trust.md), including a service cheap enough to keep without a coin.
+
+## Can anyone check a payment without seeing who made it?
+
+Yes. A bank can sign digital cash without seeing its numbers, and a wallet can prove that it has enough money without showing the balance. Each has costs, and a lost phone or an unusual amount can still cause trouble. [Compare the techniques](../how-transfers-work/who-needs-to-see-a-payment.md#can-a-payment-be-checked-without-being-seen).
 
 ## Can two providers each keep to a limit while breaking it together?
 

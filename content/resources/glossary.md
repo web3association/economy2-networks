@@ -13,6 +13,7 @@ The same person can operate a computer, hold a coin, redeem a token and vote on 
 | Balance charge or demurrage | A cost that accrues with the size of a balance and the time for which it is held. |
 | Balance sheet | A statement of what a person or organisation owns and owes at a point in time. |
 | Beneficial owner | The person who ultimately benefits from an asset, which another party may hold on their behalf. Check separately who can vote or sell. |
+| Blind signature | A signature given without seeing what is signed. A bank can use one to issue digital cash it cannot later trace to a withdrawal. |
 | Blockchain | A ledger that groups updates into linked blocks. |
 | Bridge | An arrangement for recognising or moving value between networks. One network may record a claim on assets held on another. |
 | Clearing | Working out what each party owes before settling those obligations. |

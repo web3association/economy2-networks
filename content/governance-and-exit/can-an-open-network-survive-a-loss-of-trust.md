@@ -1,18 +1,29 @@
 ---
-description: "Follow a disputed payment through two successor networks and ask which one can pay suppliers, honour withdrawals and give members a vote."
+description: "Compare the ways digital signatures could stop being reliable, then follow a disputed payment through two successor networks."
 ---
 
-# What could P = NP change for an open network?
+# Can an open network survive a loss of trust?
 
 Alice says she never approved the [two tokens paid to Bob for a loaf](../introduction/a-simple-worked-example.md). The operators can no longer establish whose instructions to recognise. The network splits. One group keeps the latest record, where Bob has the tokens. The other returns to an earlier record, where Alice has them. Both groups can run the software. Which of them can collect £2 from the issuer?
 
 Now suppose the same dispute affects who controls the community treasury, who can vote on its future and who can give the operators their next instruction. The community may have to rebuild the service on different terms.
 
-## Why consider P = NP?
+## How could the evidence stop being reliable?
 
-[P = NP](https://www.claymath.org/millennium/p-vs-np/) would mean that any yes-or-no problem with short, efficiently checkable evidence for yes could always be decided in polynomial time. That still allows impractically long calculations. A proof would affect the foundations of many digital protections. The [practical consequences](https://www.claymath.org/wp-content/uploads/2022/02/MPPc.pdf#page=91) depend on what people can actually do at the scale and cost involved.
+A digital signature lets operators check that whoever sent an instruction holds a secret key. It says nothing about how they got the key. The evidence can fail in several ways and they call for different preparation.
 
-Suppose operators can automate most scheduling and capacity planning. Separately, suppose the digital evidence people use to authorise payments and changes of control becomes unreliable across many services for years. Both possibilities deserve a test while people can still agree on a starting record. Neither follows on a timetable from a mathematical result.
+| Cause | Whose payments are in doubt? | Is there something to move to? | How much warning? |
+| --- | --- | --- | --- |
+| Keys stolen from one wallet or custodian | Its customers | Yes, new keys, though the thief may move first | Usually none |
+| A flaw in widely used software | Everyone using that version | Yes, once a corrected version is ready | Often none |
+| Quantum computers able to break today's signatures | Anyone still using them, including people who never return to move their coins | Yes, new kinds of signature are already standardised | Probably years |
+| A mathematical result such as P = NP with a practical method | Potentially everyone, including users of the replacements | Perhaps not | Unknown |
+
+The third row already has a timetable. The US standards institute, NIST, [plans to deprecate the signatures most networks use today after 2030 and disallow them under its standards after 2035](https://csrc.nist.gov/pubs/ir/8547/final). Its standards bind US government bodies. An open network has to agree its own dates. Decide what happens to coins whose owners never respond. Leaving them lets the first person with a capable machine take them. Freezing them takes property from someone who may simply have missed the notice.
+
+[P = NP](https://www.claymath.org/millennium/p-vs-np/) is the most far-reaching case. It would mean that any yes-or-no problem with short, efficiently checkable evidence for yes could always be decided in polynomial time. That still allows impractically long calculations. The [practical consequences](https://www.claymath.org/wp-content/uploads/2022/02/MPPc.pdf#page=91) depend on what people can actually do at the scale and cost involved. If the method were practical, it could remove the basis for replacement signatures as well.
+
+The rest of this page takes the hardest version. Evidence used to authorise payments and changes of control stays unreliable across many services for years. The answers also help in the milder cases, where the dispute ends once people move to new keys. A separate question is whether cheaper computation could help pay for the recovery. Test both while people can still agree on a starting record.
 
 ## What would a community have to recover?
 
@@ -30,16 +41,16 @@ For global stablecoin arrangements the [Financial Stability Board recommends](ht
 
 ## Can the network afford to carry on?
 
-Use the [100 members and 5,000 coins](../introduction/a-simple-worked-example.md) from the holding charge example. The treasury has already collected the coins. Keep the quantity fixed. Suppose cheaper planning brings a binding quote for the same year's service down from £10,000 to £6,000. In the two disrupted cases assume buyers still recognise the treasury's right to sell all its coins, but offer only £1 each. These are illustrative prices.
+Use the [100 members and 10,000 coins](../introduction/a-simple-worked-example.md#how-can-the-network-pay-for-its-work) from the holding charge example, worth £1 each. The treasury has already collected the coins. Keep the quantity fixed. Suppose cheaper planning brings a binding quote for the same year's service down from £10,000 to £6,000. In the two disrupted cases assume buyers still recognise the treasury's right to sell all its coins, but offer only 50p each. These are illustrative prices.
 
 | Scenario | What the treasury can spend | Cost of the work | Result |
 | --- | ---: | ---: | --- |
 | Existing baseline | £10,000 | £10,000 | Covered |
-| Computational breakthrough | £10,000 | £6,000 | £4,000 left |
-| Digital trust crisis | £5,000 | £10,000 | £5,000 short |
-| Combined transformation | £5,000 | £6,000 | £1,000 short |
+| Cheaper computation | £10,000 | £6,000 | £4,000 left |
+| Loss of trust | £5,000 | £10,000 | £5,000 short |
+| Both together | £5,000 | £6,000 | £1,000 short |
 
-In the last case a £10 contribution from each member could close the gap. Now suppose nobody can establish who may instruct the treasury. Until that changes, the members need £60 each from an independent source to keep the cheaper service running. A contractor can still demand payment under an existing agreement. A second copy of the 5,000 coins adds no second commitment from buyers.
+In the last case a £10 contribution from each member could close the gap. Now suppose nobody can establish who may instruct the treasury. Until that changes, the members need £60 each from an independent source to keep the cheaper service running. A contractor can still demand payment under an existing agreement. A second copy of the 10,000 coins adds no second commitment from buyers.
 
 Ask who can afford the contribution. If the mill covers £6,000 in exchange for exclusive access to every shop's orders, the service survives at the cost of the independence members wanted. Compare a smaller service, shared funding from several customers and a temporary subscription with a waiver for small traders. Keep enough independently accessible funds for claims and [exit](can-users-really-switch-providers.md) before commissioning improvements.
 
@@ -59,7 +70,7 @@ Publish the terms of any advance before taking it. A financier willing to cover 
 
 ## What would justify a move?
 
-With advance warning, let users confirm outstanding orders, repayment rights, votes and withdrawals through independent channels while the original record is credible. Verify that a rival can honour one of each. Set a date after which the former provider cannot act on a transferred permission. Allow for absent holders, minimise disclosure and fund a route for late claims.
+With advance warning, such as the timetable for quantum computers, let users confirm outstanding orders, repayment rights, votes and withdrawals through independent channels while the original record is credible. Verify that a rival can honour one of each. Set a date after which the former provider cannot act on a transferred permission. Allow for absent holders, minimise disclosure and fund a route for late claims.
 
 With conflicting records, use the last agreed position as evidence and hear claims arising since then. Ask the issuer, the mill and the baker what each can establish independently. Restrict any temporary panel's power to the decisions members entrusted to it, disclose conflicts, set an expiry and provide review outside the panel. If no such mandate exists, seek fresh agreement or use the applicable dispute process.
 

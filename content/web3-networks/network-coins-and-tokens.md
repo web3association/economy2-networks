@@ -4,7 +4,7 @@ description: "Distinguish a network's own coin from the assets it carries by che
 
 # Network coins and tokens
 
-Alice sends Bob two payment tokens for a loaf. Each entitles its eligible holder to £1 from an issuer. A fee of 0.01 network coin pays for processing. If Bob pays that fee and a coin costs £2, he spends 2p to receive a claim for £2. Whether he has earned £1.98 after the fee depends on what he can collect.
+Alice sends Bob two payment tokens for a loaf. Each entitles its eligible holder to £1 from an issuer. A fee of 0.02 network coin pays for processing. If Bob pays that fee and a coin costs £1, he spends 2p to receive a claim for £2. Whether he has earned £1.98 after the fee depends on what he can collect.
 
 A **network coin** is a unit the protocol uses in running the network. A **token** is an asset or right recorded using the network. These terms distinguish their roles. A system can support several assets directly and assign the same asset more than one job. To compare two balances, check [who can move them](#native-and-application-level-assets), [what the holder can collect](#tokens-as-representations-of-assets) and [what it costs to hold them](#demurrage-and-relative-desirability).
 

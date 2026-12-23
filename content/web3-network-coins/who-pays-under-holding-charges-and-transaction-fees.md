@@ -59,18 +59,11 @@ The [European Central Bank's July 2026 pricing guide](https://www.ecb.europa.eu/
 
 If the two banks can each choose a plan, together they pay €24,400 for these orders. Applying A to both would have yielded €24,800 and applying B to both €27,000. The published schedule lets us calculate the incentives. Estimating actual revenue requires the distribution of orders across accounts and the applicable billing groups.
 
-## Follow Alice's money through Bob's bakery
+## Who pays when coins are lent?
 
-Suppose Alice has 1,000 network coins. Bob wants a one-year loan to buy an oven. Use a **separate example** with a 5% annual charge, a coin worth £1 throughout, simple rates and no transfer fees.
+A loan moves the bill to whoever ends up with the coins. If Alice lends Bob 1,000 coins for an oven, Alice is left with a claim, Bob passes the coins on and the oven maker pays the charge for as long as it keeps them. The treasury collects the same amount as before.
 
-* **Keep an emergency reserve in the charged account.** Alice pays 50 coins to the treasury and can still draw on 950 at year end.
-* **Lend for the oven.** Bob agrees to repay 970 coins. That is 20 more than Alice would have left by holding. It comes at the cost of losing access for a year and taking repayment risk. If she recovers only 900 on an unsecured loan, she loses 50 against holding.
-* **Keep the same coins outside a voluntary scheme.** An ordinary uncharged account leaves Alice 1,000 coins with no need to find a borrower or trade. Any benefits she would lose by leaving need to outweigh the 30 coins forgone by lending plus its risks.
-* **Switch to another asset.** Alice can exchange the coins. She bears conversion and price risks. A buyer now holds the coins. The network still collects the same amount if the buyer pays the same rate for the same time.
-
-When Bob pays the oven maker, the charge follows the coins. If the coins stay in chargeable accounts for the full year at 5%, the treasury collects 50 from [those who actually hold them](recommended-demurrage-implementation.md#how-lent-coins-are-charged). Reducing Alice's claim by 30 transfers no coins to the treasury.
-
-Now suppose Bob already has another 1,000 coins to pledge. If they independently qualify for a 3% rate, the treasury collects 30 on that collateral, leaving 970 to cover the debt. After settling the loan from the pledge, Bob has the oven and no coins. Spending his own coins on the oven would have left him in the same position. A pledge that preserves a valuable right might justify the extra steps. A baker without those coins needs someone willing to bear credit risk. See [single-asset lending](stable-demand-incentives-and-network-effects/financial-liquidity-incentive-options.md#single-asset-lending-and-borrowing).
+Alice and Bob may also agree that the debt shrinks during the loan. That changes how much Bob owes Alice and sends nothing to the treasury. Counting it as income would overstate the budget. [Follow the coins, the claim and the pledge](recommended-demurrage-implementation.md#how-lent-coins-are-charged) to see what each person keeps, including when Alice would do better to stay out of a voluntary scheme or change currency.
 
 ## When assumptions change
 

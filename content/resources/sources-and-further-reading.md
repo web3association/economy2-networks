@@ -120,6 +120,10 @@ Sections 869.303 and 869.401 describe electronic warehouse receipts and provider
 
 The experimental payment references illustrate how a shop could issue a refund without retaining a reusable address. [Try a refund after the payer moves](../how-transfers-work/who-needs-to-see-a-payment.md) and the original provider is unavailable.
 
+[**Project Tourbillon**](https://www.bis.org/publications/project-tourbillon-exploring-privacy-security-and-scalability-cbdcs) **(2023), BIS Innovation Hub**
+
+Tests two forms of digital cash that hide the payer from the shop, the banks and the central bank. Chapter 3 reports how much slower payments became with signatures designed to resist quantum computers. Compare [what each technique leaves visible](../how-transfers-work/who-needs-to-see-a-payment.md#can-a-payment-be-checked-without-being-seen).
+
 [**Financial Lives 2024**](https://www.fca.org.uk/publication/financial-lives/financial-lives-survey-2024-key-findings.pdf) **(2025), Financial Conduct Authority**
 
 Chapter 4 describes internet use, skills and digital exclusion among UK adults. Include people unable to start a transaction when assessing the need for assisted access.
@@ -151,6 +155,10 @@ An account of the change made to Ethereum's record following the DAO incident. R
 [**TSB fined for operational resilience failings**](https://www.fca.org.uk/news/press-releases/tsb-fined-48m-operational-resilience-failings) **(2022), Financial Conduct Authority**
 
 The 2018 migration moved the data successfully while several channels failed. [Compare a planned switch and a migration](../evidence-and-adoption/what-real-networks-show.md#can-the-record-move-while-customers-lose-access) before relying on a rapid replacement.
+
+[**Transition to Post-Quantum Cryptography Standards, IR 8547**](https://csrc.nist.gov/pubs/ir/8547/final) **(2026), National Institute of Standards and Technology**
+
+Sets dates for retiring the digital signatures most networks use today under US standards. Use it to plan [a move while the record is still trusted](../governance-and-exit/can-an-open-network-survive-a-loss-of-trust.md#how-could-the-evidence-stop-being-reliable). An open network must agree its own dates and decide what happens to owners who never respond.
 
 [**P vs NP, Clay Mathematics Institute**](https://www.claymath.org/millennium/p-vs-np/)
 
