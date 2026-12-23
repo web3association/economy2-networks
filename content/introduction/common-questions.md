@@ -40,6 +40,10 @@ A shop can show that it submitted a payment and still be unable to get anyone to
 
 A wallet can pay fees and recover the cost in the token, in a subscription or through a merchant. It needs a reserve or a reliable source of coins. Failure of that service could block a user who appears to have enough tokens. [Follow the fee and the claim separately](a-simple-worked-example.md).
 
+## How can I tell a lawful refusal from an unfair one?
+
+Ask who decided, under which rule, for how long and who can overturn the decision before the loss becomes permanent. A provider may be right to stop a stolen payment and wrong to stop a competitor's. [Compare the signs of each](../choosing-a-network/can-people-still-trade-when-a-provider-fails.md#when-is-a-refusal-legitimate).
+
 ## Can a token fail without bringing down the network?
 
 Yes. An issuer can stop paying while records still update. Other tokens used as backing or offered in exchange for the first can lose value too. Conversely, a common network outage may interrupt several sound currencies. [Check each shared dependency](../web3-networks/division-of-responsibilities.md).
@@ -51,6 +55,10 @@ A proof alone would tell us little about what someone will pay for a coin tomorr
 ## Can two providers each keep to a limit while breaking it together?
 
 Yes. Let an agent order £150 of flour through one provider and £150 through another against the same £200 weekly allowance. Both providers approve a purchase under £200. Together they have promised £300. [Count commitments when they become binding](../governance-and-exit/can-i-stop-every-agent-and-still-buy-directly.md) or split the allowance in advance. A customer must still be able to stop new orders, check what remains due and take over directly.
+
+## Will agents that shop around make large networks harmless?
+
+They could remove much of the trouble of switching. They cannot lower a price that the only gatekeeper sets or overturn its refusal. The firm supplying the agent could also become the new gatekeeper. [Follow the mill's choice with an agent](../choosing-a-network/what-could-superintelligence-change.md).
 
 ## If I stop an agent, can I spend the rest myself?
 
@@ -86,7 +94,11 @@ Use receipts first to operate, maintain and improve the network and its ecosyste
 
 ## Would charging holders prevent concentration?
 
-A charge can curb one source of consolidation. A proportional deduction followed by destroying the coins leaves relative holdings unchanged. [Paying the proceeds back to owners](../choosing-a-network/can-ownership-pay-for-more-ownership.md#who-receives-the-charge) can restore their advantage. Some people can replace lost coins more easily than others. At the same rate on every balance, the distribution after collection depends on who receives the proceeds. A concentration of delegated votes or operating contracts can persist even if coin ownership spreads. [Test both measures](../choosing-a-network/who-pays-and-who-gains-control.md#who-ends-up-with-the-coins).
+A charge can curb one source of consolidation. It stops low-risk returns on the coins from paying for more of them. Someone with another income can still [buy back what the charge takes](../choosing-a-network/can-ownership-pay-for-more-ownership.md#what-can-a-holding-charge-not-stop) or buy a rival outright. A proportional deduction followed by destroying the coins leaves relative holdings unchanged. [Paying the proceeds back to owners](../choosing-a-network/can-ownership-pay-for-more-ownership.md#who-receives-the-charge) can restore their advantage. Some people can replace lost coins more easily than others. At the same rate on every balance, the distribution after collection depends on who receives the proceeds. A concentration of delegated votes or operating contracts can persist even if coin ownership spreads. [Test both measures](../choosing-a-network/who-pays-and-who-gains-control.md#who-ends-up-with-the-coins).
+
+## Does staking always make the rich richer?
+
+No. If everyone stakes on the same terms and keeps the rewards, each owner's expected share stays the same. Shares grow when some people pay the fees and others collect them, or when only large holders get the best terms. [Compare the research with the conditions that change its result](../choosing-a-network/can-ownership-pay-for-more-ownership.md#who-would-keep-paying).
 
 ## Could a network stop charging once it grows?
 

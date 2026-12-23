@@ -26,6 +26,7 @@
 * [Who gets the next place?](content/choosing-a-network/who-gets-the-next-place.md)
 * [Who pays and who gains control?](content/choosing-a-network/who-pays-and-who-gains-control.md)
 * [Can ownership pay for more ownership?](content/choosing-a-network/can-ownership-pay-for-more-ownership.md)
+* [What could superintelligence change?](content/choosing-a-network/what-could-superintelligence-change.md)
 
 ## Governance and exit
 

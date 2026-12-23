@@ -36,6 +36,8 @@ Suppose subscriptions cover every operating cost. The bakeries pay in pounds but
 
 Remove privileges and compare competitive terms for the same work and risk. Where ownership still finances further acquisitions at little risk or lets holders dictate terms by withholding coins, use the lowest predictable charge that curbs the advantage fairly. Protect ordinary reserves. Test [loans, staking and discounts together](../web3-network-coins/recommended-demurrage-implementation.md#can-two-losses-leave-a-gain). Return to zero if the advantage disappears another way or the harms outweigh the gains.
 
+The charge stops the coins from paying for more coins. It cannot stop someone spending other income on them or buying the directory. Those need [limits on votes, access and takeovers](../choosing-a-network/who-should-own-the-network.md#how-can-control-of-infrastructure-be-limited).
+
 A charge on balances can keep the cost of making one more transfer low. A large customer may then leave its balance with an intermediary and pay indirectly through worse conversion terms. If the largest holder also runs most of the service, it can receive more coins than it pays. Calculate [what each group retains after the network spends](../choosing-a-network/who-pays-and-who-gains-control.md#who-ends-up-with-the-coins). Check [who appoints operators, approves software changes and can spend the treasury](../governance-and-exit/who-can-change-the-rules.md).
 
 ## 6. Keep a working way out

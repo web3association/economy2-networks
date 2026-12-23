@@ -72,6 +72,33 @@ At £70 a case, faster review saves £840 for either of the first two arrangemen
 
 Suppose a rival must never be able to keep out an eligible trader. None of the three arrangements meets that requirement on these figures. Check which traders remain excluded. Compare the cost of [giving every one of them a route to order on account](../evidence-and-adoption/a-decision-for-the-bakeries.md) before selecting among the arrangements that meet the requirement. A guarantee against delays from every cause would be a further commitment.
 
+## When is a refusal legitimate?
+
+So far every order came from an eligible trader. Somebody has to decide who is eligible. A provider may be right to stop a payment because the account was stolen, a court froze the money or the law forbids dealing with the recipient. It may also refuse because the buyer competes with its owner, holds the wrong opinions or costs too much to check. At half past seven Bob may see the same message in every case.
+
+| Question | Signs of a refusal that can be defended | Signs of an abuse |
+| --- | --- | --- |
+| Who decided? | A court or a body using a published power | The provider itself, a rival or an official who names no power |
+| Which rule applies? | One that covers everyone in the same position | Nobody can state it, or others in that position are served |
+| What was the customer told? | The reason, or that a reason is being withheld and who can review it | Nothing |
+| How long does it last? | Until a fixed date or a prompt review | Indefinitely |
+| Who can overturn it? | Someone independent, before the loss becomes permanent | Only the firm that refused |
+| Where is the money? | Held safely or returned | Kept by the firm that refused |
+
+Checks for stolen or laundered money make this harder. Telling a customer about a suspicion can warn a criminal, so a provider may have to stay silent for a time. An independent reviewer can still be told.
+
+**How many honest orders is a check worth?**
+
+Take 10,000 orders, 20 of them fraudulent. A check stops 18 of the 20 and wrongly delays 50 honest orders. If each fraud would have cost £100 and each delay loses £20 of production, the check saves £1,800 and costs £1,000 before staff time. A second look that clears 25 of the 50 in time for £300 a year saves another £500. Stopping the last two frauds by delaying 100 more honest orders would save £200 and lose £2,000. Report the honest customers stopped as well as the frauds caught. Otherwise a provider can look careful by refusing everyone who is difficult to check.
+
+**What if the law itself excludes people unfairly?**
+
+A lawful order can still be wrong. If a government tells every licensed provider to refuse a group, adding another licensed provider changes nothing. [Whole countries](../evidence-and-adoption/what-real-networks-show.md#what-happens-when-a-shared-service-is-told-to-exclude-a-country) have lost access to a shared service in this way. An open network may keep a route available because no single operator has to agree. It gives the same protection to a dissident and a thief and cannot promise to tell them apart.
+
+A network can choose **where** a refusal takes place. Operators can process every valid instruction in turn under a published rule. A token issuer, an exchange or a seller can then refuse to pay out or deliver when the law requires it. Each is usually identifiable and can be challenged in court. The holder keeps a record of the claim while the dispute is settled. The cost is that the refusal still works. If Bob needs pounds by eight, an exchange under orders can stop him as surely as an operator could.
+
+Where courts and appeals work, prefer identifiable providers with the safeguards in the table. They can recover stolen money, which an open network often cannot. Where the body deciding who is eligible is the threat, the extra route can be worth its cost. Count the harm done through that route as well as the people it protects.
+
 ## Could the same improvement help all three?
 
 An independent fund offers to pay the driver while the issuer is unavailable. It can rescue 80 of the 100 orders at an annual cost of £900, including staff and the cost of keeping funds available. In the £20 case it prevents £1,600 of losses. That leaves £700 a year to cover any further costs and losses on the advances.

@@ -36,6 +36,20 @@ The table requires other users to keep supplying an increasing number of coins f
 
 If everyone receives and retains the same proportional issue of new coins, balances grow while shares stay constant. If smaller holders have to sell to live, the ability to reinvest still matters. [Trace what each group buys and sells](../web3-network-coins/responsibilities-goals-and-constraints.md#can-ownership-grow-without-a-new-contribution). Deduct debts. Count purchases outside the network too. If prices of goods fall 3%, even 9,900 coins buy about 10,206 baskets previously priced at one coin each.
 
+**Does staking make the rich richer by itself?**
+
+Researchers have reached different answers because they start from different conditions.
+
+* [Fanti and colleagues](https://arxiv.org/abs/1809.07468) model a system where each reward raises the winner's chance of earning the next. If rewards are large compared with the coins already staked, luck alone can push one owner's share far from where it began.
+* [Roşu and Saleh](https://ideas.repec.org/p/ebg/heccah/1339.html) follow owners who keep all their rewards staked. Each owner's **expected** share stays where it started and the actual shares eventually settle. Trading does not disturb that result if investors care only about the average return.
+* [Irresberger and Yang](https://ideas.repec.org/a/eee/ecolet/v229y2023ics0165176523002446.html) examine who produces blocks on working networks. They attribute changes in concentration to investors entering and leaving, with no sign that large stakes compound disproportionately.
+
+These findings weaken any claim that rewarding stake must concentrate ownership. If everyone stakes on the same terms, the average share goes nowhere. The family's gain comes from conditions outside that comparison. People who own no stake pay the fees, smaller holders get worse terms or have to sell their rewards to live, and somebody else carries the risk. [Stellar's former issuance](../web3-network-coins/supply-and-price-stability.md#can-holders-direct-issuance-towards-useful-work) shows terms of that kind at work. A holder with about 80% of the supply received about 98% of the new coins.
+
+Test for those conditions before charging anyone. Follow the shares of large, small and non-staking holders over several years and separate purchases from retained rewards. If shares only drift with luck or new investment, work on votes and access instead.
+
+**What else could the gains buy?**
+
 Return to the 3% charge. Suppose instead the family sells the 100 extra coins each year. At a steady price of £1 it can bid £1,000 for a share of the payment directory after ten years if it saves the proceeds in pounds. Its share of the coin stock is still 10%. Who can now direct business, see customers' orders or block a rival? Compare a rival having to borrow the £1,000. Check whether the directory can grant the family better loan terms and whether customers can [replace it](../governance-and-exit/what-if-the-largest-operator-leaves.md).
 
 ## Can a small holder get the same terms?
@@ -70,6 +84,25 @@ Now give the holder a promise to buy back immediately at face value. Who has eno
 
 A **fully collateralised loan** can pose the same question. The lender has first claim on enough property to cover the debt when due. Does the lender also have immediate access to cash? Can the borrower earn rewards on the pledged property, borrow against it and invest the proceeds again? [The worked loans](../web3-network-coins/recommended-demurrage-implementation.md#can-two-losses-leave-a-gain) show how two positions that each lose coins can leave their owner with a gain when combined.
 
+## What can a holding charge not stop?
+
+The tables follow what the coins themselves can pay for. Now give the family another income. With a 4% return and a 5% charge its 10,000 coins end the year at 9,900. It spends £100 to buy back 100 coins at £1 each. After twenty years it has spent £2,000 and still owns a tenth of the network. A family with more to spend can buy a larger share each year.
+
+**Could the charge make coins cheaper to buy?**
+
+Suppose all 100,000 coins are staked and users pay £4,000 a year in fees. At £1 a coin that is the 4% in the first table. If the new charge pushes the price down to 80p, the same £4,000 buys 5,000 coins. The return is now 5% and exactly covers the charge. Anyone buying at 80p can hold a constant share at no net cost. The holders at the time of the announcement bear the 20% fall.
+
+Nothing fixes the price at 80p. A buyer expecting growth might pay more and a cautious one less. If fees are set in coins, the return stays at 4% whatever the price. The example shows why a rate that looks sufficient on the day it is chosen has to be checked against the return available after the price responds.
+
+| How a share can grow | What the charge does | What else is needed |
+| --- | --- | --- |
+| Low-risk returns on the coins | Stops the growth if the rate at least matches the return left after discounts | Repeat the test as prices and rewards change |
+| Income earned elsewhere | Makes a large share cost something every year without limiting its size | Limits on the votes one owner can direct, open entry and [review of purchases of rivals](who-should-own-the-network.md#how-can-control-of-infrastructure-be-limited) |
+| Payments from the treasury | Nothing, if the owner wins them back | Competitive awards that beneficiaries do not decide |
+| Charges in pounds for a directory or gateway | Nothing | [Equal access terms](who-should-own-the-network.md#could-the-owner-afford-its-own-access-price) or a different controller |
+
+The charge ends the position in which ownership pays for more ownership by itself. Somebody has to keep putting in outside money, or accept a loss when the price adjusts. That is a real change and a limited one. A cap on each account's balance would be easy to avoid by opening more accounts. A cap on each owner needs a reliable way to identify them. Where a large share gives power over other people, limit that power directly.
+
 ## Which remedy reaches the advantage?
 
 * **Remove an avoidable privilege first.** Invite competing bids for the work, end automatic bonuses as agreements expire, price guarantees and open entry. If withholding coins is the problem, compare smaller pledges, other security and settlement in existing money. A veto over entry needs a change in [who decides](../governance-and-exit/who-can-change-the-rules.md).
@@ -79,4 +112,4 @@ A **fully collateralised loan** can pose the same question. The lender has first
 
 Suppose the family sells every coin and buys the directory outright. The buyer of its coins now pays the charge. The family can still demand a payment every time a shop changes provider. That is a reason to [regulate access or move control of the directory](who-should-own-the-network.md#when-is-a-transfer-of-ownership-justified). Count a move from coins into control of essential infrastructure when judging whether the policy worked.
 
-Suppose superintelligence makes checking transfers almost free. The case for paying operators the old price weakens. If the remaining income goes automatically to the owners of the coins or the one directory everyone uses, cheap operation can leave them with more to reinvest. Repeat the comparison with competing automated providers, zero operating fees and the actual rights left to owners. [Review the charge](../web3-network-coins/how-to-pilot-review-and-stop-a-holding-charge.md#what-changes-under-a-common-rule) against those rights independently of the operating budget.
+Suppose superintelligence makes checking transfers almost free. If the remaining income goes automatically to the owners of the coins or the one directory everyone uses, [cheap operation can leave them with more to reinvest](what-could-superintelligence-change.md#who-keeps-the-saving-when-operation-is-cheap). [Review the charge](../web3-network-coins/how-to-pilot-review-and-stop-a-holding-charge.md#what-changes-under-a-common-rule) against those rights independently of the operating budget.

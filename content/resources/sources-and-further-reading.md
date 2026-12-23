@@ -50,6 +50,18 @@ The dashboard distinguishes closed claims from those covered by the rules. Use t
 
 A wider view of cash assistance against which to consider [the Ukraine pilot](https://ukraine.un.org/en/211593-unhcr-launches-pilot-cash-based-intervention-using-blockchain-technology-humanitarian) and [Stellar's report of the first year's disbursements](https://stellar.org/resilientblockchain). The pilot demonstrates delivery through a shared network. The evaluation explains why digital delivery alone cannot be assumed to save money.
 
+[**Complaint, United States v. Visa Inc. and Plaid Inc.**](https://www.justice.gov/atr/case-document/file/1334736/dl) **(2020), US Department of Justice**
+
+Sets out why a firm might buy a rival to protect its existing income. These are one side's allegations and the companies [ended the deal](https://www.justice.gov/atr/division-operations/division-update-spring-2021/protecting-nascent-competition-visa-and-plaid-abandon-anticompetitive-merger) before a trial. Compare them with [what an incumbent could afford to pay](../choosing-a-network/who-should-own-the-network.md#how-can-control-of-infrastructure-be-limited).
+
+[**NPCI extends 30% UPI market share cap deadline**](https://www.businesstoday.in/amp/tech-today/news/story/npci-extends-30-upi-market-share-cap-deadline-on-3rd-party-apps-to-december-2026-459171-2024-12-31) **(2024), Business Today**
+
+A news report on India's limit on the share of any one payment application. It shows the difficulty of enforcing a ceiling after two firms have come to serve most customers. Check whether the deadline has moved again.
+
+[**Artificial Intelligence, Algorithmic Pricing, and Collusion**](https://econpapers.repec.org/RePEc:aea:aecrev:v:110:y:2020:i:10:p:3267-97) **(2020), Emilio Calvano, Giacomo Calzolari, Vincenzo Denicolò and Sergio Pastorello**
+
+In a simulated market, pricing programs learned to keep prices above the competitive level without communicating. [Agents choosing networks](../choosing-a-network/what-could-superintelligence-change.md#could-the-agents-raise-prices-together) could face the same temptation. A simulation cannot tell us how common the behaviour would be in a real market.
+
 ## Participation and payment
 
 [**Introduction to Hyperledger Fabric**](https://hyperledger-fabric.readthedocs.io/en/latest/whatis.html) by the Hyperledger Fabric contributors
@@ -181,6 +193,18 @@ A technical example of [calculating charges over time](../web3-network-coins/dem
 [**Heterogeneity and Persistence in Returns to Wealth**](https://web.stanford.edu/~pista/FGMP.pdf#page=44) **(2020), Andreas Fagereng, Luigi Guiso, Davide Malacrino and Luigi Pistaferri**
 
 Table 10 compares returns on Norwegian deposits. [Compare access at different holding sizes](../choosing-a-network/can-ownership-pay-for-more-ownership.md#can-a-small-holder-get-the-same-terms) before assuming that a published rate gives all owners the same opportunity. Account terms, other services and the ability to find a better offer can differ.
+
+[**Compounding of Wealth in Proof-of-Stake Cryptocurrencies**](https://arxiv.org/abs/1809.07468) **(2018), Giulia Fanti and colleagues**
+
+Shows how the size and timing of rewards can spread owners' shares apart by luck alone, and proposes a schedule that limits the effect. Read it with the two studies below when asking [who would keep paying](../choosing-a-network/can-ownership-pay-for-more-ownership.md#who-would-keep-paying).
+
+[**Evolution of Shares in a Proof-of-Stake Cryptocurrency**](https://ideas.repec.org/p/ebg/heccah/1339.html) **(2021), Ioanid Roşu and Fahad Saleh**
+
+Finds that owners who keep their rewards staked can expect the share they started with. This is the strongest argument against assuming that staking concentrates ownership. It leaves open what happens when other people pay the fees or terms differ between owners.
+
+[**Coin concentration of Proof-of-Stake blockchains**](https://ideas.repec.org/a/eee/ecolet/v229y2023ics0165176523002446.html) **(2023), Felix Irresberger and Ruomei Yang**
+
+Attributes changes in concentration on working networks to investors entering and leaving. Compare who produces blocks with who ultimately owns the stake before applying the result to a particular holder.
 
 [**The response of household customers to negative deposit rates**](https://www.nationalbanken.dk/media/lfxfr1sz/analysis-no9-the-response-of-household-customers-to-negative-deposit-rates.pdf) **(2021), Danmarks Nationalbank**
 
