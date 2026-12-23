@@ -1,5 +1,5 @@
 ---
-description: "Follow a flour order through a refusal, an outage and a missed deadline to see when independent operators are worth their cost."
+description: "Follow a flour order through a refusal, an outage and a missed deadline to see when a refusal is fair and independent operators are worth their cost."
 ---
 
 # Can people still trade when a provider fails?
@@ -78,7 +78,7 @@ So far every order came from an eligible trader. Somebody has to decide who is e
 
 | Question | Signs of a refusal that can be defended | Signs of an abuse |
 | --- | --- | --- |
-| Who decided? | A court or a body using a published power | The provider itself, a rival or an official who names no power |
+| Who decided? | A court, a body using a published power or a provider applying published rules | A rival, an owner with an interest in the result or an official who names no power |
 | Which rule applies? | One that covers everyone in the same position | Nobody can state it, or others in that position are served |
 | What was the customer told? | The reason, or that a reason is being withheld and who can review it | Nothing |
 | How long does it last? | Until a fixed date or a prompt review | Indefinitely |
@@ -93,7 +93,7 @@ Take 10,000 orders, 20 of them fraudulent. A check stops 18 of the 20 and wrongl
 
 **What if the law itself excludes people unfairly?**
 
-A lawful order can still be wrong. If a government tells every licensed provider to refuse a group, adding another licensed provider changes nothing. [Whole countries](../evidence-and-adoption/what-real-networks-show.md#what-happens-when-a-shared-service-is-told-to-exclude-a-country) have lost access to a shared service in this way. An open network may keep a route available because no single operator has to agree. It gives the same protection to a dissident and a thief and cannot promise to tell them apart.
+A lawful order can still be wrong. If a government tells every licensed provider to refuse a group, adding another licensed provider changes nothing. [Banks in Iran, Russia and Belarus](../evidence-and-adoption/what-real-networks-show.md#what-happens-when-a-shared-service-is-told-to-exclude-a-countrys-banks) lost access to a shared service in this way, along with customers who had no part in the dispute. An open network may keep a route available because no single operator has to agree. It gives the same protection to a dissident and a thief and cannot promise to tell them apart.
 
 A network can choose **where** a refusal takes place. Operators can process every valid instruction in turn under a published rule. A token issuer, an exchange or a seller can then refuse to pay out or deliver when the law requires it. Each is usually identifiable and can be challenged in court. The holder keeps a record of the claim while the dispute is settled. The cost is that the refusal still works. If Bob needs pounds by eight, an exchange under orders can stop him as surely as an operator could.
 

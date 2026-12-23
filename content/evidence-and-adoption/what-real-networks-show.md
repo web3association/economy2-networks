@@ -1,5 +1,5 @@
 ---
-description: "Trace a payment delay, a network restart, an excluded country, a loss of confidence in a token and a costly replacement to the decisions each can inform."
+description: "Trace a payment delay, a network restart, an order to exclude some banks, a loss of confidence in a token and a costly replacement to the decisions each can inform."
 ---
 
 # What happens when a network fails?
@@ -30,7 +30,7 @@ It would be misleading to compare those five hours directly with 91 minutes and 
 
 For each candidate, rehearse the loss of its largest operator, the loss of a supplier shared by several apparently independent operators and a disagreement about which transactions were accepted. Record who can restart the service, how others can check the chosen point and what happens to instructions accepted on only one side of the interruption.
 
-## What happens when a shared service is told to exclude a country?
+## What happens when a shared service is told to exclude a country's banks?
 
 SWIFT carries payment instructions between banks around the world. Its member banks own it as a cooperative under Belgian law, so it must comply with decisions of the European Union. According to the [Banque de France](https://www.banque-france.fr/en/publications-and-statistics/publications/sanctions-against-russia-role-swift), it excluded Iranian banks in 2012 on that basis. After Russia invaded Ukraine it excluded seven Russian banks on 12 March 2022 and three Belarusian banks on 20 March.
 

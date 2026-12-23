@@ -104,7 +104,7 @@ The section on blocked addresses describes the issuer's powers for holders outsi
 
 [**Sanctions against Russia: the role of SWIFT**](https://www.banque-france.fr/en/publications-and-statistics/publications/sanctions-against-russia-role-swift) **(2022), Banque de France**
 
-Explains why a cooperative owned by its member banks had to exclude some of them. Compare [what the exclusion changed](../evidence-and-adoption/what-real-networks-show.md#what-happens-when-a-shared-service-is-told-to-exclude-a-country) with [the signs of a legitimate refusal](../choosing-a-network/can-people-still-trade-when-a-provider-fails.md#when-is-a-refusal-legitimate). The author is a central bank within the European Union and describes the measures from that position.
+Explains why a cooperative owned by its member banks had to exclude some of them. Compare [what the exclusion changed](../evidence-and-adoption/what-real-networks-show.md#what-happens-when-a-shared-service-is-told-to-exclude-a-countrys-banks) with [the signs of a legitimate refusal](../choosing-a-network/can-people-still-trade-when-a-provider-fails.md#when-is-a-refusal-legitimate). The author is a central bank within the European Union and describes the measures from that position.
 
 ## Evidence, privacy and delegation
 
