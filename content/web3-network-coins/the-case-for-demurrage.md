@@ -14,13 +14,28 @@ A deposit that an operator can actually lose and a balance guaranteed on demand 
 
 The central question is what continues to work **after** people respond. A tariff can cover the budget on last year's balances and fail once wallets automate conversion. The same is true of fees when merchants combine orders and of subscriptions when members leave.
 
+## What gives an owner power?
+
+Imagine every holder pays the charge and, after the proceeds go to independent suppliers for several years, the largest owner's share halves. Could that same owner still decide who can use the network?
+
+| Source of power | What a coin charge leaves intact | A more direct comparison |
+| --- | --- | --- |
+| One service ranks the bakery below its own shops | Control over the search results | Let customers choose a different search service that can see [the same offers](../commerce-networks/can-one-listing-reach-many-shopfronts.md) |
+| One relay delivers almost all posts | Control over which apps can reach readers | Pay for a competing route and [test delivery after the old one closes](../social-media-networks/who-pays-to-keep-the-social-network-open.md) |
+| One supplier owns the only machines fast enough | The machines, their software and the right to book them | Compare guaranteed access with a joint purchase of capacity from another supplier |
+| One gateway can release an archive | Control of retrieval and its price | Try [a restore through another provider](../distributed-storage/can-i-afford-to-move-or-delete-my-records.md) with the first one unavailable |
+
+Suppose the machine owner charges £2,000 a year above the cost of competitive provision in pounds while holding just 100 coins worth £1 each. A 1% charge costs it £1. A new operator that has to keep a deposit of 10,000 coins for a year pays £100. Raising the rate can widen the gap. Test reducing the deposit, accepting a guarantee in another asset and letting newcomers reserve time on the machines on equivalent terms. Choose zero if these changes remove the advantage, the service can already pay its bills and there is no independent reason to charge holders.
+
+Now let the same firm hold an indispensable stock of coins that rivals must borrow at a guaranteed rate from that firm. Opening access to the machines could still leave rivals financing its next acquisition. Compare competing lenders and smaller deposits first. If equivalent privileges keep reappearing across contracts, the case for a general charge concerns that continuing advantage.
+
 ## What if every bill is already paid?
 
 Suppose traders share a stock of one million coins. A single family holds 400,000. The network collects £10,000 in annual subscriptions, pays its operators in full and admits every eligible shop. Assume the family makes no payments from its balance, earns nothing on it and buys no more coins. It can keep 40% of the stock indefinitely. Whether the family is saving for the future or hoping to dictate terms makes no difference to the calculation.
 
 A large balance alone says little about the terms anyone can demand. If 600,000 coins can serve every other trader in time, the family may have little leverage over a purchase. Now suppose several settlements together require 650,000 before any recipient can spend the proceeds. At least 50,000 must come from the family, new issuance or another way to settle. A clearing service that cancels £60,000 of matching obligations at £1 per coin would remove the immediate shortage. The family still controls two fifths of the stock and may still hold a veto under the voting rules.
 
-With a 1% annual deduction, the family gives up 4,000 coins in year one. If all receipts go to others, 400,000 × (0.99 raised to the tenth power) leaves about 361,753 after ten years. Even then the other traders have only 638,247. Give them a way to settle today's bills. The reason to charge is the continuing cost of retaining the balance. It applies between shortages and even if every gap can be cleared. A subscription based on the amount kept and the time held would accomplish this too. A flat subscription has the same cost whether the family keeps one coin or another 100,000.
+With a 1% annual deduction, the family gives up 4,000 coins in year one. If all receipts go to others, 400,000 × (0.99 raised to the tenth power) leaves about 361,753 after ten years. Even then the other traders have only 638,247. Give them a way to settle today's bills. The reason to charge is the continuing cost of retaining the balance. Ask whether the ability to withhold coins persists between shortages. If clearing removes it permanently, any continuing charge needs a separate justification. A subscription based on the amount kept and the time held would accomplish this too. A flat subscription has the same cost whether the family keeps one coin or another 100,000.
 
 A family may save for a home, need emergency funds or prefer to wait for a better investment. It benefits from being able to defer a decision. Everyone else must keep accepting and servicing the currency for that option to remain useful. Asking holders to contribute in proportion to that continuing benefit is a judgement about how to share the cost. Its strongest objection is that some families have little choice about keeping a balance. Protect affordable access to essentials, compare [what each household actually pays](who-pays-under-holding-charges-and-transaction-fees.md) and keep the rate predictable. A family that can easily switch assets may pay less than a shop obliged to keep the coin.
 
@@ -65,7 +80,7 @@ If 100 members will sign without demanding special privileges, subscriptions can
 
 ## Would issuing coins achieve as much?
 
-On a single date, deducting 0.5% from every balance transfers 5,000 of one million coins to operators. Could the network give them the same share by issuing new coins? The original one million must represent 99.5% of the enlarged stock. The issue is therefore 1,000,000 × 0.005 ÷ 0.995, about 5,025.13 new coins. If total market value holds at £1 million, the new unit price is £0.995 and that issue buys £5,000. The original owners retain 99.5% either way if none receives an operator payment. [An obligation denominated in a fixed number of coins](../choosing-a-network/who-pays-and-who-gains-control.md#could-issuing-coins-do-the-same-job) can make the difference decisive.
+On a single date, deducting 0.5% from every balance transfers 5,000 of one million coins to operators. Could the network give them the same share by issuing new coins? The original one million must represent 99.5% of the enlarged stock. The issue is therefore 1,000,000 × 0.005 ÷ 0.995, about 5,025.13 new coins. If total market value holds at £1 million, the new unit price is £0.995 and that issue buys £5,000. The original owners retain 99.5% either way if none receives an operator payment. [An obligation denominated in a fixed number of coins](can-a-coin-keep-the-service-running.md#could-issuing-coins-do-the-same-job) can make the difference decisive.
 
 The match can be repeated. Give a holder 100,000 of the original coins. With a 0.5% annual deduction and no other receipts, the holder has 100,000 × 0.995 × 0.995 = 99,002.5 after two years, or 9.90025% of the million. With issuance, divide total supply by 0.995 each year. The original 100,000 coins now represent exactly the same 9.90025%. Each round must treat earlier recipients on the same terms as other holders, and the new issue must go to the same recipients as the deductions would have.
 
@@ -75,7 +90,7 @@ If changing supply would break a credible commitment, a charge agreed from the o
 
 ## Can a voluntary charge pay for itself?
 
-Consider [a separate network where all 100,000 transfers already pay 10p](../choosing-a-network/who-pays-and-who-gains-control.md#what-if-everyone-can-choose-the-cheaper-tariff). The income is £10,000. Frequent users making 80,000 transfers switch to 5p plus 0.5% on their 200,000 coins. They now pay £4,000 + £1,000. Large holders leave 800,000 coins on the old terms and pay £2,000 for the remaining 20,000 transfers. The service loses £3,000 without losing a single payment.
+Consider [a separate network where all 100,000 transfers already pay 10p](can-a-coin-keep-the-service-running.md#what-if-everyone-can-choose-the-cheaper-tariff). The income is £10,000. Frequent users making 80,000 transfers switch to 5p plus 0.5% on their 200,000 coins. They now pay £4,000 + £1,000. Large holders leave 800,000 coins on the old terms and pay £2,000 for the remaining 20,000 transfers. The service loses £3,000 without losing a single payment.
 
 There is a general obstacle. If the service is identical, nobody needs to spend more for the same activity. Every saving for a person switching tariff is a loss to the operator. To sustain a cheaper option the service needs lower costs, genuinely new business or a commitment from someone who values the benefit enough to pay. Raising the rate for volunteers can simply send them back to the old terms.
 
@@ -151,7 +166,7 @@ If greater dispersion is one of the reasons for adoption, require evidence of a 
 
 When it replaces some transfer fees, a uniform charge reallocates the direct bill towards people keeping balances. Adding it on top of unchanged fees leaves users paying both. At a given effective rate it reduces an untouched holding by a known proportion. A treasury can spend the proceeds on useful work while keeping supply fixed. Those effects follow from the rule.
 
-Cheaper access, greater liquidity, less concentrated power and continuing demand depend on further decisions and behaviour. [Who receives the proceeds](../choosing-a-network/who-pays-and-who-gains-control.md#who-ends-up-with-the-coins) can reverse the distributional result. Lower rates for large suppliers can make it cheaper for them to retain their position. Test the uniform rule separately from those proposals.
+Cheaper access, greater liquidity, less concentrated power and continuing demand depend on further decisions and behaviour. [Who receives the proceeds](can-a-coin-keep-the-service-running.md#who-ends-up-with-the-coins) can reverse the distributional result. Lower rates for large suppliers can make it cheaper for them to retain their position. Test the uniform rule separately from those proposals.
 
 ## What would defeat the case?
 

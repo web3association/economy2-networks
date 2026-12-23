@@ -37,6 +37,20 @@ A stop request alone frees nothing. A deadline can release a reservation only if
 
 Give Bob an independent telephone or in-person route to stop new orders, see which providers have confirmed and place a direct order without reactivating an agent. Require fresh authority to raise a ceiling or restart after expiry. On a move to another service, carry over debts and cancellations. Never restore a mandate from an old copy when a more recent withdrawal might be missing. [Resolve the disputed order](when-a-transfer-goes-wrong.md#what-changes-when-an-agent-acts) separately.
 
+## What happens to a running job?
+
+Try a different use of the remaining £50. Bob still owes the mill £150 on credit. An agent books a computer for a longer forecasting job than the [three-hour calculation](../distributed-computing/what-computing-work-should-earn-a-payment.md). Under this different contract booking costs £18 and use costs £4 an hour for up to eight hours. Assume each hour started is payable and there are no other fees.
+
+If the agent can commit to the whole job, count £18 + 8 × £4 = £50 when the booking is accepted. Bob's £200 limit is full even before the machine starts. A second supplier offering a faster forecast for £25 cannot be hired on top of it.
+
+Bob withdraws the agent's authority during the third hour. The agent can no longer hire another machine. Whether the existing one stops depends on the agreement.
+
+* If the provider confirms termination before hour four, Bob owes £18 + 3 × £4 = £30. The mill and the computer supplier together can demand £180. He can safely spend another £20.
+* If cancellation takes effect only after hour four, he owes £34 for the computer and has £16 left.
+* If the booking is binding for eight hours, he still owes £50, even if he discards the result. An unanswered cancellation request also leaves all £50 at risk until the supplier's entitlement is clear.
+
+For a [job that another provider may have to finish](../distributed-computing/can-a-different-provider-finish-the-job.md), decide whether to reserve part of the budget for a restart. A contract that can renew indefinitely at a variable price cannot fit a strict limit without a maximum bill, a fresh decision before each extension or someone else underwriting the excess. Agree what happens to unfinished work if renewal is refused.
+
 ## Who can promise the last £50?
 
 * **Reserve against one total.** A common service reserves the worst amount payable before either agent can bind Bob. Give repeat requests for one order the same reference. Only one can take the last £50. If the service stops, further orders may have to wait.

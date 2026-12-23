@@ -44,7 +44,7 @@ Demurrage is a recurring charge on balances. Its effect on the supply depends on
 | Destroy 1% of every balance | 990,000 | 99,000 | 10% | £100,000 |
 | Issue 10,000 new coins to the treasury | 1,010,000 | 100,000 | about 9.901% | about £99,010 |
 
-Destroying coins proportionately leaves every share intact. The treasury gets nothing. Transferring coins gives the treasury a claim on the stock. Issuing coins changes the denominator of each share. To make issuance match the first row's shares exactly, [issue about 10,101.01 coins](../choosing-a-network/who-pays-and-who-gains-control.md#could-issuing-coins-do-the-same-job). A debt for a fixed number of coins can still have different consequences.
+Destroying coins proportionately leaves every share intact. The treasury gets nothing. Transferring coins gives the treasury a claim on the stock. Issuing coins changes the denominator of each share. To make issuance match the first row's shares exactly, [issue about 10,101.01 coins](can-a-coin-keep-the-service-running.md#could-issuing-coins-do-the-same-job). A debt for a fixed number of coins can still have different consequences.
 
 Now view the same rules from the treasury. Under the first rule it can spend 10,000 coins at £1. Under an exactly matched issue it can spend about 10,101.01 coins at 99p. Both buy £10,000 of work at the assumed prices. A borrower who set aside 1,000 coins for a bill of 1,000 coins is ten short after a deduction, but still has all 1,000 after issuance. If the contract instead adjusts the debt proportionally with the balance, the lender bears that reduction. Check [which agreements change](recommended-demurrage-implementation.md#how-lent-coins-are-charged) before treating the rules as interchangeable.
 
@@ -142,7 +142,7 @@ For example, a dealer offering £1 for 2,000 coins and 80p for the next 8,000 wi
 
 With one annual charge of 2% and appreciation of 5%, 100 coins worth £1 each become 98 worth £1.05 each, or £102.90. At 3% and appreciation of 1%, they become 97 worth £1.01 each, or £97.97. To recover the initial £100 after a 3% deduction, the price has to rise by 100 ÷ 97 minus one, about 3.09%. These are pounds of quoted value. To judge real purchasing power, compare the cost of the goods the holder plans to buy.
 
-A holder expecting appreciation can benefit from holding despite the charge. That alone does not establish a shortage of coin or wider concentration. Before increasing the rate, identify which transfers fail and [where the collected coins end up](../choosing-a-network/who-pays-and-who-gains-control.md#who-ends-up-with-the-coins).
+A holder expecting appreciation can benefit from holding despite the charge. That alone does not establish a shortage of coin or wider concentration. Before increasing the rate, identify which transfers fail and [where the collected coins end up](can-a-coin-keep-the-service-running.md#who-ends-up-with-the-coins).
 
 ## Demurrage and inflation
 

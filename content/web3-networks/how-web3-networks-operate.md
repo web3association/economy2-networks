@@ -167,6 +167,23 @@ Where several nodes repeat a calculation, the same starting state, agreed inputs
 
 An [oracle](https://ethereum.org/developers/docs/oracles/) supplies an external fact for use by the program. Participants could agree to record a named inspector's report and use that same report everywhere. Three inspectors relying on one photograph could all repeat the same error. An appeal period lets a party supply better evidence but delays payment. For a sale that relies mainly on judgement about quality, ordinary inspection and arbitration may do most of the useful work.
 
+## What can operators check about a service?
+
+Suppose the bakery pays for a forecast by five in the morning and for an archive of its orders for three years. All the operators can agree that the payments went through. What would they have to check to release the supplier's reward?
+
+| Promise | Evidence a shared program could check | What the customer still needs |
+| --- | --- | --- |
+| Transfer two tokens | The transfer was authorised, the sender had them and the recipient now has them | The recipient can use or redeem them |
+| Reserve a machine | Both parties accepted a specification, a price and a deadline | The supplier actually makes the machine available |
+| Run the agreed forecast | Evidence that a specified calculation ran on the agreed inputs | The inputs were complete and the bakery received a usable result in time |
+| Retain the archive | Repeated evidence that the supplier still holds the agreed data | An authorised person can recover and open the complete archive by the deadline |
+
+[Akash's account of bidding](https://akash.network/docs/learn/core-concepts/providers-leases/) describes providers bidding to host a customer's work and the customer choosing a provider. A recorded lease can tell the parties what they agreed. Giving every operator the original data to repeat the whole computation exposes private orders and could cost more than buying the work from two suppliers. Where results are costly to verify, compare [paying for reserved time, checked work or an accepted result](../distributed-computing/what-computing-work-should-earn-a-payment.md).
+
+[Filecoin describes checks on retained data](https://docs.filecoin.io/basics/the-blockchain/proofs) and [how its network allocates rewards](https://docs.filecoin.io/reference/built-in-actors). A successful check on stored data and [restoring the bakery's records under time pressure](../distributed-storage/will-the-archive-be-there-when-i-need-it.md) answer different questions. Test recovery through another provider before relying on the arrangement.
+
+Where customers must confirm delivery, a dishonest customer might withhold payment after receiving the work. Where a supplier's report suffices, a dishonest supplier might collect early. Agree what evidence each can supply privately, who decides a dispute, how long the money can be held and which parts of the bill can be paid while they wait.
+
 ## Tokens
 
 A **token** can record the right to receive the flour or a unit of money used to buy it. The network may recognise instructions for creating and moving tokens directly or run a program that keeps their balances. The issuer's ability to create more, suspend transfers or change the terms depends on the particular rules. [Examine the rights attached to each asset](network-coins-and-tokens.md) before treating two similar balances as interchangeable.

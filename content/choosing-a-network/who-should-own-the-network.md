@@ -4,29 +4,21 @@ description: "Work out when ownership lets a firm keep charging for access long 
 
 # Who should own the network?
 
-Suppose the mill wants a better payment service. Its new provider is cheaper, resolves mistakes faster and offers reliable telephone support. It can reach only one of the mill's five bakeries. How good would it have to be for the mill to switch?
+A firm that builds a better service should be able to win customers. If it also owns the only route to those customers, it can keep them even when a rival does better. The strongest reason to separate ownership is a power over access that a cheaper remedy cannot reliably remove.
 
 ## How can a worse service keep its customers?
 
-Suppose each bakery places 1,000 orders a year. The present service charges the mill 10p an order. A rival offers 4p. If all five bakeries can reach it, the mill saves £300 a year. With only one bakery connected the saving is £60. Keeping a second account, training staff and checking two statements costs £100 a year. The mill loses £40 by taking the offer.
-
-A second bakery would lift the saving to £120 and make joining worthwhile. But suppose the second bakery will join only when it can pay the mill. Both sides can benefit and neither wants to move first. This is a network effect. Who else joins changes the value of joining. It also explains why a large service can raise a price without immediately losing business to a cheaper rival.
-
-The mill and the second bakery could agree a date to join together. A rival could subsidise the first year or win the business of a group of suppliers. An agreement to [carry payments between the two services](can-separate-providers-work-together.md) could give the mill access to all five bakeries without requiring any bakery to switch. Each remedy tackles a different reason for waiting.
+A mill wants to move to a cheaper payment service. Its new provider can reach only one of its five bakeries. In the [worked comparison](../understanding-networks/why-does-a-network-become-more-valuable.md) serving one bakery through the rival saves £60 a year but keeping both accounts costs £100. The old service keeps every order. Connecting the two providers would let the mill use just one account. Who can set the cost of that connection?
 
 ## When does the advantage become lasting power?
 
-Imagine that the incumbent must now pass payments to the rival but can choose its own price for doing so. It charges the rival 5p for each of the 4,000 orders from bakeries still using it. The rival passes the cost on. The mill now pays £200 for processing all 5,000 orders and £200 for access to the four bakeries. If it can close the old account, it saves £100 against the original £500. At an access price of 7.5p the saving disappears.
+Suppose the rival charges 4p on each of 5,000 orders. The old provider, or incumbent, charges another 5p on the 4,000 orders from its own customers. The mill pays £200 for processing and £200 for access. It saves £100 against the original bill of £500. At a 7.5p access charge the saving disappears.
 
-The incumbent still has work to do. If it costs 5p to serve the paying side reliably, forcing the price to zero leaves a £200 gap. If that work costs 1p and includes provision for failures, maintenance and a reasonable return on investment, the remaining 4p deserves scrutiny. The difference is worth £160 a year on these orders. Ask whether the bakeries already pay for the same work and whether the rival would face the same cost if it served both sides.
-
-An owner can use a continuing surplus to acquire rivals, subsidise its own shops or buy the directory that directs customers to providers. Each purchase can make it harder for others to compete for the next order. A charge on coins would reach little of this income if the owner collected it in pounds. [Limits on control](#how-can-control-of-infrastructure-be-limited) can. To choose one, identify the particular decision the owner can make because customers cannot leave.
-
-The same test protects useful investment. A firm that took the risk of connecting the first customers may need several profitable years to recover the initial outlay. Compare what investors reasonably expected to earn when they committed, including the chance of failure, with what they can continue to collect because competitors cannot reach existing users. A single profitable year settles neither question.
+Allow for the cost of the connection, earlier investment and the risk of failure. If 1p an order covers all three, [the difference between 1p and 5p](../understanding-networks/when-does-a-network-earn-economic-rent.md) is worth £160 a year to the incumbent. A continuing surplus can help it buy the next rival. Even with no surplus, it could use control of the connection to favour its own business.
 
 ## Could the owner afford its own access price?
 
-Return to the four bakeries that remain with the incumbent. Suppose the owner cuts the price of its complete service to 6p per order. The owner's retail team and a rival would each spend 3p doing the work after the payment reaches them. Both accept the same liabilities and meet the same deadlines. The shared part costs 1p per order including a reasonable allowance for investment.
+Return to the four bakeries that remain with the incumbent. Now change the prices. Suppose the owner cuts the price of its complete service to 6p per order and the rival tries to match it. The owner's retail team and a rival would each spend 3p doing the work after the payment reaches them. Both accept the same liabilities and meet the same deadlines. The shared part costs 1p per order including a reasonable allowance for investment.
 
 | For each of the 4,000 orders | Charge for the shared part | Other costs | Left at a price of 6p |
 | --- | ---: | ---: | ---: |
@@ -54,7 +46,9 @@ The firm that owns the equipment can supply it under contract. Someone else can 
 | --- | --- | --- | --- |
 | Investor-owned service | Customers can readily use several services and replace one that performs poorly | It can buy or obstruct the routes its rivals need | Let customers move their records and test a competing provider with the same customers |
 | User cooperative | Members share a continuing need and can monitor the operator | Large or established members can exclude newcomers or transfer costs to occasional users | Give small users representation, publish entry terms and offer independent review |
-| Public service or an operator with public duties | Most people need access and one shared facility avoids costly duplication | A public authority can deny entry, monitor transactions or neglect investment | Limit the data collected, fund universal access explicitly and provide independent redress |
+| Investor-owned facility with regulated access | The operator can keep investing and an independent body can check costs and enforce duties in time | The owner knows more about costs than the reviewer and can worsen service in ways a price ceiling misses | Publish comparable service terms, inspect performance and order corrections that cover all affected providers |
+| Public service | Most people need access and one shared facility avoids costly duplication | A public authority can deny entry, monitor transactions or neglect investment | Limit the data collected, fund universal access explicitly and provide independent redress |
+| Independent owner hiring a contractor to run the service | Users can specify the work and several qualified suppliers can take it on | A contractor can keep the knowledge needed to win the next round | Retain authority over admissions and records outside the contract and demonstrate a handover before renewing it |
 | Common standard with competing providers | Providers can deliver equivalent rights without a single owner of the whole service | A dominant provider can change the standard in practice by refusing to support alternatives | Test compatibility with independent implementations and make changes contestable |
 | Open participation in maintaining a shared record | No trusted group can reliably admit rivals or enforce its own promises | Control can gather around a scarce asset, an application or a supplier despite open entry | Demonstrate that an independent operator can join and a customer can complete a disputed request through it |
 
@@ -66,7 +60,7 @@ An owner can come to control a network by serving customers better, by refusing 
 
 **Why would the incumbent pay more for a rival?**
 
-Return to the incumbent collecting £160 a year above the cost of access. Suppose a small rival expects to earn £100 a year. Compare five years without interest. An independent buyer would pay up to £500. If the rival's success would also end the £160, buying it is worth up to 5 × (£100 + £160) = £1,300 to the incumbent. The highest bidder can be the firm with the most to lose from competition. The rival's founders have every reason to accept. The mill and the bakeries, who would have saved the £160, have no part in the sale.
+Return to the incumbent collecting £160 a year above the cost of access. Suppose a small rival expects to earn £100 a year. Compare five years without interest. An independent buyer would pay up to £500. If the rival's success would also end the £160, buying it is worth up to 5 × (£100 + £160) = £1,300 to the incumbent. The highest bidder can be the firm with the most to lose from competition. The rival's founders have every reason to accept. If the alternative passed the full saving through, the mill and the bakeries would have gained £160 a year. They have no part in the sale.
 
 In 2020 Visa agreed to buy Plaid, a firm connecting bank accounts to applications, for 5.3 billion US dollars. The US Department of Justice [sued to stop the purchase](https://www.justice.gov/atr/case-document/file/1334736/dl). It alleged that Plaid was developing a cheaper rival to Visa's online debit service and that Visa's chief executive had called the deal an "insurance policy". The companies [ended the agreement in January 2021](https://www.justice.gov/atr/division-operations/division-update-spring-2021/protecting-nascent-competition-visa-and-plaid-abandon-anticompetitive-merger), so no court decided whether the allegations were right. The case shows the motive being examined before the purchase, while the rival still existed.
 
@@ -80,11 +74,17 @@ In 2020 Visa agreed to buy Plaid, a firm connecting bank accounts to application
 | A fixed-term contract to run the facility | Winning once and staying forever | The current operator holds the records and experience, so the handover needs rehearsal |
 | A ceiling on any provider's share | Dependence on one firm, even a well-run one | Customers may have to leave the service they prefer |
 
-India tried the last of these. In November 2020 the operator of its instant payment system limited any one application to 30% of transactions. At the end of 2024 [the two largest still handled more than 85% between them](https://www.businesstoday.in/amp/tech-today/news/story/npci-extends-30-upi-market-share-cap-deadline-on-3rd-party-apps-to-december-2026-459171-2024-12-31) and the operator extended their deadline by two years. A ceiling announced after customers have settled is hard to enforce without turning them away. It has a better chance if it applies while every share is small.
+In November 2020 the operator of India's Unified Payments Interface [announced a 30% ceiling](https://www.npci.org.in/uploads/OC_97_Guidelines_for_TPA_Ps_in_UPI_af89092c8a.pdf#page=1) on the share of transactions initiated through any one third-party app provider, measured over a rolling three months. It allowed time for those already above the ceiling to comply. In December 2024 [Business Today reported](https://www.businesstoday.in/amp/tech-today/news/story/npci-extends-30-upi-market-share-cap-deadline-on-3rd-party-apps-to-december-2026-459171-2024-12-31) that PhonePe and Google Pay together handled over 85% of transactions and that the operator had extended the deadline by two years.
+
+A provider above a ceiling could fall below it while keeping every customer if rivals grow fast enough. At a constant level of activity, some orders must move or go unfilled. Before imposing a cap, ask whether customers can direct the same payment through another app and whether the other apps depend on the same supplier. Shifting traffic between apps could leave the most serious risk untouched.
 
 **Which limit should come first?**
 
-Start with equal access terms, because they leave every customer's choice alone. Review **every** purchase of a rival, a directory or a supplier that rivals depend on, however small. Allow it if customers would gain something they could not get otherwise and the buyer still faces competition afterwards. Separate the facility if its owner keeps favouring itself after losing a ruling. Where one operator must run it, offer the contract for a fixed term. Keep a ceiling on market share for cases where dependence on one firm is itself the danger, such as an outage nobody else could cover.
+Start with equal access terms because they preserve each customer's choice of provider. Review every purchase of a rival, a directory or a supplier that rivals depend on. Require disclosure and a short initial check even for a small deal. Investigate fully where an independent route would disappear or a series of small deals would give one owner control. A lengthy investigation of every routine sale could exhaust a small buyer's funds.
+
+Compare the purchase with what would happen if it were refused. A rival could be about to close with no other buyer. A shared support team might keep the service affordable. Ask whether a contract could deliver the same benefit without transferring control. Allow a purchase where customers would gain something they could not get otherwise and can still choose among viable suppliers. If the only alternative is closure, compare the supply left under each option and seek an enforceable right of access before agreeing to the rescue.
+
+Separate the facility if its owner keeps favouring itself after losing a ruling. Where one operator must run it, offer the contract for a fixed term. Keep a ceiling on market share for cases where dependence on one firm is itself the danger, such as an outage nobody else could cover.
 
 Someone has to enforce the choice. A network can write it into the terms of membership. For example, a member buying another could have to disclose the sale and win the approval of users outside it, with the acquired votes suspended until they decide. Where a competition authority has jurisdiction, users can also ask it to act. A network spread across countries or run by owners nobody can identify may have neither. It then has to rely on protections that work without knowing the owner, such as open entry, portable records and a second route to every customer.
 

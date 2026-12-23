@@ -4,6 +4,14 @@ These sources describe different arrangements. A technical design can establish 
 
 ## Core reading
 
+[**The Economy 1.0, Unit 2**](https://books.core-econ.org/the-economy-v1/book/text/02.html) **(2017), The CORE Team**
+
+Section 2.3 introduces economic rent using the next best opportunity. In the [access price example](../understanding-networks/when-does-a-network-earn-economic-rent.md), the alternative must allow for the cost of investment and the risk of connecting customers who might never arrive.
+
+[**Online platforms and digital advertising**](https://assets.publishing.service.gov.uk/media/5fa557668fa8f5788db46efc/Final_report_Digital_ALT_TEXT.pdf#page=133) **(2020), UK Competition and Markets Authority**
+
+Compare the arguments about opening access to social connections with the costs of sharing information about other people. [A public protocol](../understanding-networks/what-should-a-public-protocol-guarantee.md) still leaves decisions about consent, control of distribution and exclusion.
+
 [**Distributed ledger technology in payment, clearing and settlement**](https://www.bis.org/cpmi/publ/d157.pdf) **(2017), Committee on Payments and Market Infrastructures**
 
 An assessment framework for payment, clearing and settlement. Use it to identify operational dependencies, settlement rules and legal questions before comparing technologies. Its focus on restricted arrangements matters when extending the questions to open participation.
@@ -11,6 +19,48 @@ An assessment framework for payment, clearing and settlement. Use it to identify
 [**Project Hamilton Phase 1 Executive Summary**](https://www.bostonfed.org/publications/one-time-pubs/project-hamilton-phase-1-executive-summary.aspx) **(2022), Federal Reserve Bank of Boston and MIT Digital Currency Initiative**
 
 Compares two architectures for one trusted processor. The different transaction histories help explain the performance results. [The operator decision](../choosing-a-network/who-should-keep-the-record.md) identifies what this experiment leaves unresolved.
+
+## Social media and discovery
+
+[**ActivityPub**](https://www.w3.org/TR/activitypub/) **(2018), World Wide Web Consortium**
+
+The specification describes how independent servers exchange content. [Mastodon's migration guide](https://docs.joinmastodon.org/user/moving/) explains what a move preserves and where the old host is needed. The [AT Protocol overview](https://atproto.com/guides/overview) describes separate responsibilities for hosting, relaying updates and presenting a view of the network. Try [moving after a host closes](../social-media-networks/can-i-change-apps-and-keep-my-audience.md) in each arrangement.
+
+[**The Effects of Group Sanctions on Participation and Toxicity**](https://arxiv.org/pdf/2404.02109) **(2024), Carl Colglazier, Nathan TeBlunthuis and Aaron Shaw**
+
+A comparison of previously connected accounts after servers cut ties. It helps distinguish [changes in the amount people post](../social-media-networks/who-decides-what-people-see.md) from changes in what other people encounter.
+
+## Commerce and reputation
+
+[**The value of reputation on eBay**](https://rzeckhauser.scholars.harvard.edu/sites/g/files/omnuum4441/files/rzeckhauser/files/reputation_ebay.pdf) **(2006), Paul Resnick, Richard Zeckhauser, John Swanson and Kate Lockwood**
+
+The researchers compared sales by the same dealer using different identities. Their experiment on vintage postcards gives a reason to test [what a seller loses on moving](../commerce-networks/can-buyers-trust-a-seller-who-changes-apps.md). Other markets, identities and ways of carrying evidence need their own comparisons.
+
+[**Amazon's marketplace commitments**](https://ec.europa.eu/commission/presscorner/api/files/document/print/da/speech_22_7850/SPEECH_22_7850_EN.pdf) **(2022), Margrethe Vestager, European Commission**
+
+The explanation covers how Amazon can use sellers' information, select offers and set delivery conditions. Compare a change in those terms with [multiple shops able to sell the same stock](../commerce-networks/can-one-listing-reach-many-shopfronts.md). The commitments themselves do not measure the gains to customers or sellers.
+
+[**Open Network for Digital Commerce and access for small sellers**](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2204664&lang=8&reg=20) **(2025), Ministry of Commerce and Industry, India**
+
+Reports the number of live retail sellers and describes help with joining. The network explains the responsibilities of [buyer apps](https://www.ondc.org/pages/buyer-network-participants.html), [seller apps](https://www.ondc.org/pages/seller-network-participants.html) and [the complaints process](https://www.ondc.org/pages/complaint.html). Compare those promises with [what it would cost to honour a guarantee](../commerce-networks/who-refunds-the-buyer-when-an-order-fails.md).
+
+## Computing, storage and recovery
+
+[**The LHC enters a new phase**](https://home.cern/the-lhc-enters-a-new-phase/) **(2010), CERN**
+
+Reports daily computing activity across independent centres. Compare [annual resource pledges](https://wlcg.web.cern.ch/reporting/) with a [market for leases](https://akash.network/docs/learn/core-concepts/providers-leases/). Check which arrangement serves an occasional customer and [who pays for a failed job](../distributed-computing/what-computing-work-should-earn-a-payment.md).
+
+[**Filecoin News 94**](https://filecoin.io/blog/filecoin-news-94) **(2024), Emily Vaughan**
+
+Reports Spark measurements of retrieval from Filecoin providers. Read alongside [the reward mechanism](https://docs.filecoin.io/reference/built-in-actors), [IPFS guidance on retaining data](https://docs.ipfs.tech/concepts/persistence/) and the [LOCKSS community preservation model](https://www.lockss.org/about/frequently-asked-questions). Compare the work each rewards or supports with [recovering an entire archive](../distributed-storage/will-the-archive-be-there-when-i-need-it.md).
+
+[**Cloud services market investigation**](https://assets.publishing.service.gov.uk/media/688b8891fdde2b8f73469544/final_decision_report.pdf#page=354) **(2025), UK Competition and Markets Authority**
+
+Paragraphs 6.439 to 6.444 distinguish customers deterred by data transfer charges from those for whom technical difficulties or a weak case for moving mattered more. [Work through an exit bill](../distributed-storage/can-i-afford-to-move-or-delete-my-records.md) before deciding which change would help.
+
+[**Private cloud deletion**](https://cloud.google.com/blog/products/infrastructure/details-of-google-cloud-gcve-incident) **(2024) and [Regional service interruptions](https://status.cloud.google.com/incidents/ow5i3PPK96RduMcb1SsW) (2025), Google Cloud**
+
+Two provider reports describe [why physical distance alone can mislead](../evidence-and-adoption/what-real-networks-show.md). Backups in the same region helped one recovery. In another incident a change in policy reached services across many regions.
 
 ## Access, competition and cost
 
@@ -138,10 +188,6 @@ Section 3.2 explains how to limit the amount or number of payments under a conse
 
 A design for connecting existing instant payment systems. Compare its governance, business model and allocation of responsibilities with the [two cooperatives settling a day's business](../choosing-a-network/can-separate-providers-work-together.md). The number of technical connections alone cannot settle that comparison.
 
-[**ActivityPub**](https://www.w3.org/TR/2018/REC-activitypub-20180123/) **(2018), World Wide Web Consortium**
-
-The server-to-server part of this standard explains how independently run services exchange messages. [Account migration in Mastodon](https://docs.joinmastodon.org/user/moving/) shows what a person must still do to take relationships to another service. The specification and the implementation answer different questions.
-
 [**Current Account Switch Service dashboard, third quarter**](https://www.currentaccountswitch.co.uk/media/verb2etj/cass-dashboard-q3-2026.pdf) **(2026), Pay.UK**
 
 Reports completed switches and redirected payments in the UK. Follow [a bakery changing provider](../governance-and-exit/can-users-really-switch-providers.md#can-a-service-move-the-payments-for-bob) to see which obligations a redirection can preserve and which still need an agreement.
@@ -232,7 +278,7 @@ The proposal to attach a cost to holding money inspired the network question. Fi
 
 [**High-level recommendations for global stablecoin arrangements (2023), Financial Stability Board**](https://www.fsb.org/2023/07/high-level-recommendations-for-the-regulation-supervision-and-oversight-of-global-stablecoin-arrangements-final-report/)
 
-Recommendation 9 covers redemption rights. Compare those terms with the [proposed backing for immediately spendable claims](../web3-network-coins/recommended-demurrage-implementation.md#what-backs-a-payment-balance).
+Recommendation 9 covers redemption rights. Compare those terms with the [proposed backing for immediately spendable claims](../how-transfers-work/when-can-the-baker-spend-the-money.md#what-backs-a-payment-balance).
 
 [**Leverage Staking with Liquid Staking Derivatives**](https://arxiv.org/pdf/2401.08610) **(2024), Xihan Xiong and colleagues**
 

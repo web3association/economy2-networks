@@ -24,7 +24,7 @@ If members will sign and the first option meets the access and independence test
 | Four fifths of transfers and one fifth of balances move | £1,000 | £2,000 | £500 | £3,500 |
 | Four fifths of transfers move but only 20,000 coins stay in charged accounts on average | £1,000 | £2,000 | £50 | £3,050 |
 
-In the third row, moving 40,000 transfers saves 5p each. Half a year at 0.5% a year costs 200,000 × 0.25% = 500 coins. The loss is £2,000 − £500 = £1,500, half the [£3,000 annual shortfall](../choosing-a-network/who-pays-and-who-gains-control.md#what-if-everyone-can-choose-the-cheaper-tariff). The last row assumes transfers between accounts cost nothing extra. Include them if they are chargeable. Adding a fee each time an account is topped up could undermine the savings on small orders.
+In the third row, moving 40,000 transfers saves 5p each. Half a year at 0.5% a year costs 200,000 × 0.25% = 500 coins. The loss is £2,000 − £500 = £1,500, half the [£3,000 annual shortfall](can-a-coin-keep-the-service-running.md#what-if-everyone-can-choose-the-cheaper-tariff). The last row assumes transfers between accounts cost nothing extra. Include them if they are chargeable. Adding a fee each time an account is topped up could undermine the savings on small orders.
 
 Apply the same test to the subscription. If just 40 members pay £25 and their customers make 40,000 of the 50,000 transfers, the result is £1,000 of subscriptions and £3,000 of fees. A £1,000 shortfall is smaller than either of the last two losses. Compare actual commitments, costs of extra business and access before choosing. If the estimates show a persistent shortfall with no credible prospect of closing it, stop at the calculation. [Reservations and extra business could close a gap](the-case-for-demurrage.md#can-a-voluntary-charge-pay-for-itself). A reserve can protect a trial while the response is uncertain. It cannot make up a recurring loss indefinitely.
 
@@ -73,6 +73,20 @@ A possible charter would require the following actions.
 * **Loss of access.** If a group loses its only working route for an essential payment, restore the fallback at once. If that cannot be done, stop the affected trial. A better average does not compensate a group left without a service.
 
 Seek fresh consent for a changed tariff. Quietly raising the rate to close a gap or lowering it to retain departing holders makes the original result impossible to interpret.
+
+## What will it cost to finish the work?
+
+Suppose a network testing this tariff also arranges computing and storage for users. The operators quote £7,500 as before for the trial and three months of ordinary service. They exclude the cost of transferring unfinished jobs and archives. Obtain binding offers for those obligations too. Suppose the service closes while the following work is outstanding.
+
+| Work promised | Replacement terms | Amount to set aside |
+| --- | --- | ---: |
+| Ten computing jobs in progress | Another provider can finish each for £18 by its deadline | 10 × £18 = £180 |
+| Twenty archives with nine months left | Each costs £3 to move plus £2 a month to keep | 20 × (£3 + 9 × £2) = £420 |
+| Total beyond ordinary operation | No recoveries from failing providers assumed | £600 |
+
+Arrange £8,100 in all before allowing for any further claims, refunds or migration costs. Recalculate as obligations grow and stop accepting commitments that would exhaust the cover. If a second supplier already has an enforceable duty to finish some jobs at no extra cost, deduct those bills only after checking that it has capacity to finish them together. If the archives must move before a gateway closes, start the handover while the original service still runs.
+
+A charge can end while the network continues. In that case compare a new contract for the remaining work with the £600 cost of replacing it. Honour customer prices already agreed. Include the cost of keeping the old redemption route open and releasing deposits on time. Report the final bills separately from [who gained control of the assets](can-a-coin-keep-the-service-running.md#who-ends-up-with-the-coins).
 
 ## Decide whether to continue
 

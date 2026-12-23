@@ -45,11 +45,25 @@ The [BIS Innovation Hub's 2024 Nexus design](https://www.bis.org/publications/ne
 
 ## Can all five bakeries pay after the mill moves?
 
-Take the [mill with five customers](who-should-own-the-network.md). One bakery uses the new provider. The other four keep their accounts. Before the mill commits, ask each bakery to pay a separate invoice through its usual service. Count a success only when the mill can use the money by the agreed time and the payer owes nothing further. Test a refund in the opposite direction too.
+Take the [mill with five customers](../understanding-networks/why-does-a-network-become-more-valuable.md). One bakery uses the new provider. The other four keep their accounts. Before the mill commits, ask each bakery to pay a separate invoice through its usual service. Count a success only when the mill can use the money by the agreed time and the payer owes nothing further. Test a refund in the opposite direction too.
 
 On Friday one customer schedules a payment for Monday. The mill switches on Saturday. Ask the old provider to forward the instruction under a time-limited agreement. Then remove it from the exercise. If only the old provider knows the new destination, a move that succeeds with its cooperation still leaves four customers exposed. Compare an independently maintained directory with letting the mill notify each customer directly. Five regular customers might manage direct notice cheaply. A utility with thousands of occasional payers could gain much more from the directory.
 
 A smaller provider might connect through a bank while it builds up volume. The [Bank of England's arrangements for non-bank payment providers](https://www.bankofengland.co.uk/payments/access-to-uk-payment-systems-for-non-bank-payment-service-providers) illustrate the operational obligations and funds some direct participants must set aside. Include those costs when comparing direct participation with a sponsor's fee. If the only sponsor also supplies the competing retail service, test [its terms for rivals](who-should-own-the-network.md#could-the-owner-afford-its-own-access-price) and the time needed to replace it.
+
+## Who can still prevent the connection?
+
+Suppose every pair of providers can exchange orders. Try the same purchase at three points in the journey.
+
+| Where the buyer starts | What might still be controlled by one firm? | How to check whether another provider can compete |
+| --- | --- | --- |
+| The buyer asks for a bakery nearby | A search service ranks its own shops first and charges the others to appear | Search through an independently run app using the same public offers and compare which shops can be found |
+| The buyer knows the bakery's name | A directory decides which service may receive orders for it | Change the destination after the old provider stops answering and check that orders still reach the bakery |
+| The buyer has the correct destination | A gateway that passes orders between providers delays rivals' requests | Bypass the gateway and check whether the bakery still accepts the request and can issue a refund |
+
+A search result is a recommendation. A directory entry for a known shop is a statement about where to send the order. Several search services can disagree usefully. Two directories sending payments to different owners for the same name need a way to settle the conflict. A backup gateway helps only if the other side recognises its authority. The best remedy can differ at each step.
+
+Compare the cost of a second route with a right to use the first on equivalent terms. A rarely used backup can be too slow to take over and an appeal can come too late. Rehearse withdrawal of the largest supplier while a purchase is pending, including [the cost of keeping both routes available](../governance-and-exit/what-if-the-largest-operator-leaves.md).
 
 ## When does interconnection protect choice?
 

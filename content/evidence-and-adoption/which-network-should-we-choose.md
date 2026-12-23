@@ -1,5 +1,5 @@
 ---
-description: "Select a service, decide how to fund it and test whether a change is worth making before relying on it."
+description: "Choose how to reach people, trade, pay, hire computers and keep records, including when to keep the present provider."
 ---
 
 # Which network should we choose?
@@ -8,7 +8,7 @@ Keep a service that people can use on fair terms and replace when it fails. When
 
 ## What must people be able to count on?
 
-A network can perform well on average and still fail the person who needs it most. Five promises separate a service people can depend on from one that usually works.
+A network can perform well on average and still fail the person who needs it most. Take five promises in the payment and ordering service as a starting point.
 
 | Promise | Why a weaker promise falls short |
 | --- | --- |
@@ -42,24 +42,24 @@ Recurring work needs income that lasts as long as the work does. The best source
 | Source | Where it is strongest | What could end it |
 | --- | --- | --- |
 | Subscriptions and reserved capacity | Known businesses that value a dependable service | Small members decline or a few large ones leave |
-| Fees for each transfer | Steady traffic where use reflects benefit | Customers combine orders or trade falls |
+| Fees for each order, transfer or job | Steady demand where use reflects cost | Customers combine orders or activity falls |
 | Independent sponsors | Early years and assisted access | The sponsor leaves or asks for a veto |
 | New coins paid to operators | Common rules for paying operators, with contracts able to adjust to a larger supply | Buyers no longer pay enough for the coins |
 | A charge on coins held | Holders who depend on a standby service they do not otherwise pay for | Balances move elsewhere or intermediaries pass on the cost |
 
-Among known members, subscriptions with an affordable usage price for occasional customers are usually the simplest choice. They cover standing costs and need no coin. An open network has no membership list to bill, so service fees and independent sponsors come first. What pays the annual bill can still differ from [what allocates a place when the network is busy](../choosing-a-network/who-gets-the-next-place.md).
+Among known members, subscriptions with an affordable usage price for occasional customers are usually the simplest choice. They cover standing costs and need no coin. Where there is no membership list to bill, begin with fees for work and independent sponsors. Compare [how much of a reward operators can spend](../web3-network-coins/can-a-coin-keep-the-service-running.md) with the bills they must meet. What pays the annual bill can still differ from [what allocates a place when the network is busy](../choosing-a-network/who-gets-the-next-place.md).
 
 A [native coin](../web3-network-coins/role-and-necessity-of-the-network-coin.md) has a strong case when independent operators need to be paid under common rules and an external payer could otherwise exclude them. The case depends on those operators being able to earn and use the reward through more than one route. Customers should be able to pay without carrying a speculative balance wherever the cost of offering that is justified.
 
-A budget also has to survive people's choices. In the [two-tariff example](../choosing-a-network/who-pays-and-who-gains-control.md#what-if-everyone-can-choose-the-cheaper-tariff) either rule alone would cover the £10,000 bill, yet offering both raises only £7,000 because each customer picks the cheaper one. A [service with reserved capacity](../web3-network-coins/the-case-for-demurrage.md#can-a-voluntary-charge-pay-for-itself) could recover the shortfall, but a pair of subscriptions achieves the same result without measuring balances. A cheaper tariff has to bring in new business, lower costs or binding commitments.
+A budget also has to survive people's choices. In the [two-tariff example](../web3-network-coins/can-a-coin-keep-the-service-running.md#what-if-everyone-can-choose-the-cheaper-tariff) either rule alone would cover the £10,000 bill, yet offering both raises only £7,000 because each customer picks the cheaper one. A [service with reserved capacity](../web3-network-coins/the-case-for-demurrage.md#can-a-voluntary-charge-pay-for-itself) could recover the shortfall, but a pair of subscriptions achieves the same result without measuring balances. A cheaper tariff has to bring in new business, lower costs or binding commitments.
 
 An [optional trial](../web3-network-coins/how-to-pilot-review-and-stop-a-holding-charge.md) can show how many people would choose a different price. It cannot show whether a common holding charge would serve the network better, because anyone with a large balance can decline to take part.
 
 ## Can ownership finance further acquisitions?
 
-Paying the bill leaves a second question. Two advantages can survive even when every customer pays in pounds. Someone may be able to withhold coins that others cannot do without. Someone may earn [low-risk returns that buy a growing share](../choosing-a-network/can-ownership-pay-for-more-ownership.md) of the coins or the infrastructure. A competitive payment for work, time without access or a real risk of loss is different.
+Paying the bill leaves a second question. First test [who controls supply, search and admission](../choosing-a-network/can-ownership-pay-for-more-ownership.md). Where the network also has a coin, two more advantages can survive even when every customer pays in pounds. Someone may be able to withhold coins that others cannot do without. Someone may earn [low-risk returns that buy a growing share](../choosing-a-network/can-ownership-pay-for-more-ownership.md) of the coins or the infrastructure. A competitive payment for work, time without access or a real risk of loss is different.
 
-Removing the cause comes first because it costs ordinary users nothing. That means ending automatic bonuses, pricing guarantees properly and opening entry. If an advantage remains, **use predictable [demurrage](../web3-network-coins/the-case-for-demurrage.md) where it can fairly curb it, even if the service is fully funded.** The right level is the [lowest effective rate](../web3-network-coins/recommended-demurrage-implementation.md#set-the-rate-and-the-fees-together), charged once on actual balances, with payment and emergency reserves kept affordable. A common charge reaches owners who move between staking, lending and guarantees, which a limit on one reward would miss. [Equivalent issuance](../web3-network-coins/the-case-for-demurrage.md#would-issuing-coins-achieve-as-much) does the same job if every commitment can adjust with the supply.
+Start by ending automatic bonuses, pricing guarantees properly and opening entry. Check what users would have to pay to replace any services those bonuses supported. If an advantage remains, **use predictable [demurrage](../web3-network-coins/the-case-for-demurrage.md) where it can fairly curb it, even if the service is fully funded.** The right level is the [lowest effective rate](../web3-network-coins/recommended-demurrage-implementation.md#set-the-rate-and-the-fees-together), charged once on actual balances, with payment and emergency reserves kept affordable. A common charge reaches owners who move between staking, lending and guarantees, which a limit on one reward would miss. [Equivalent issuance](../web3-network-coins/the-case-for-demurrage.md#would-issuing-coins-achieve-as-much) does the same job if every commitment can adjust with the supply.
 
 Three limits keep the charge in proportion.
 
@@ -71,7 +71,7 @@ Three limits keep the charge in proportion.
 
 A coin that people use as money raises the stakes, since everyone who trades depends on it. When a low-risk position is as accessible as money and permanent retention confers power, a small net cost after all rewards is justified. The proceeds should pay first for operation, continuity reserves, maintenance and worthwhile improvements to the network and its ecosystem. Wider public goods need a separate mandate, because holders accepted the charge to support the network. Fees remain useful where they help allocate capacity.
 
-A promise to pay at face value on demand is only as good as what stands behind it. An [equal amount of the accessible settlement asset](../web3-network-coins/recommended-demurrage-implementation.md#what-backs-a-payment-balance) makes a new promise dependable even if many people claim at once. A provider that only instructs a bank to transfer an existing deposit has made no such promise. The claim is still on the bank, and requiring the provider to set the amount aside again would commit the same money twice. Loans need funds that can stay committed.
+A promise to pay at face value on demand is only as good as what stands behind it. An [equal amount of the accessible settlement asset](../how-transfers-work/when-can-the-baker-spend-the-money.md#what-backs-a-payment-balance) can cover a new promise even if many people claim at once, provided someone can still reach those funds and honour withdrawals. A provider that only instructs a bank to transfer an existing deposit has made no such promise. The claim is still on the bank, and requiring the provider to set the amount aside again would commit the same money twice. Loans need funds that can stay committed.
 
 A new coin can state its terms before issue. An existing one has promises to keep, so a change needs authority, notice and the funds to meet them. Where no arrangement protects practical access, the better choice is to keep the service and settle in another asset. None of this requires a national currency reform. It does depend on which promises the parties can lawfully make and enforce where they operate.
 
@@ -85,11 +85,12 @@ The bakery comparison reached its answer in three steps. Each step made a less d
 
 | What the group can rely on | Best offer | Four-year cost |
 | --- | --- | ---: |
-| Bills paid on time and £20,000 of credit | Each bakery pays every seven working days, on different days | £31,638, or £35,566.10 if the group replaces the network's lost fees |
-| Bills five working days late, with £38,400 of credit and no lost fees to replace | The same seven-day cycle | £36,038 |
+| Bills paid on time, £20,000 of credit and fixed intervals | Stagger bills seven working days apart for each bakery | £31,638, or £35,566.10 if the group replaces the network's lost fees |
+| Same credit and timely payments, with a flexible schedule at the same rates | [Alternate gaps of seven and eight working days](when-should-the-bakeries-pay.md#would-a-less-regular-schedule-help) | £31,334, or £35,266.90 with lost fees replaced |
+| Bills five working days late, with £38,400 of credit and no lost fees to replace | Stagger bills seven working days apart | £36,038 |
 | Bills five working days late, with credit fixed at £20,000 or lost fees to replace | Pay for each order, with a separate fallback and credit from the mill | £36,800 |
 
-**The seven-day cycle is the answer for bakeries that pay on time. Paying per order is the answer where they do not and credit is tight.** A new bakery with no record of payment can begin per order. The larger lesson is about the order of the questions. The cheapest improvement changed when people paid. A change of operator came last.
+**Among these offers, changing the timetable can save more than changing the operator.** With £20,000 of credit and timely payments, alternating seven and eight days beats a fixed seven-day interval if the extra administration and risk cost less than £304 over four years, or £299.20 if the group replaces the lost fees. With £24,000 available, the ten-day interval is cheaper still. With late payments and tight credit, pay per order. A new bakery with no record of payment can begin per order. Compare an improvement to the terms of trade before paying to replace the whole network.
 
 That result assumes the mill is free to deal with everyone. If the mill and its providers answer to the same rival, a refusal can still keep a newcomer out. [Independent operators can win](a-decision-for-the-bakeries.md#can-independent-operators-win-the-order) where another warehouse will honour a transferred receipt in time. At 100 rescues the open service costs an extra £1,400 a year against £1,800 for a binding independent agreement. At more than 200 the agreement wins if it can be enforced. If only a hostile mill can release flour, the supply arrangement has to change first.
 
@@ -98,6 +99,8 @@ That result assumes the mill is free to deal with everyone. If the mill and its 
 A network also has to cope if its [digital signatures stop being reliable](../governance-and-exit/can-an-open-network-survive-a-loss-of-trust.md). The test is what a second operator can still do without the disputed record. It should be able to honour an outstanding refund, cancel an old instruction and pay for a month of work. If only the refund fails, an independent claims process is enough. If nobody can instruct the treasury, a service funded directly by its members and able to accept outside money is the stronger design. Set the cost of recovering authority against any saving from automated operation.
 
 ## How should a change begin?
+
+Find [a group that can gain by moving together](how-can-an-open-network-get-started.md) and agree who pays for continuing service when introductory offers expire.
 
 1. **Record the present service.** Count attempted, refused and abandoned requests alongside completed ones. Include people who could not obtain an account. Ask a sample what happened after an apparent success.
 2. **Rehearse before transferring rights.** Run representative instructions through both arrangements. Use consented or artificial data. Designate only one record as authoritative so the mill cannot be paid twice.
@@ -108,6 +111,26 @@ A network also has to cope if its [digital signatures stop being reliable](../go
 
 A useful trial can establish that a process works at limited scale while leaving widespread adoption uncertain. Expand in stages. Pause new commitments if balances cannot be reconciled, a promised remedy fails or reserves no longer cover an orderly exit. Honour established commitments, preserve evidence for disputed instructions and maintain a funded route to a decision. The best result may be to keep the original service and adopt only the improvement that worked.
 
+## Which service should the bakery choose?
+
+The bakery can choose a different arrangement for each job. Start with the one that gives people a usable alternative at the lowest cost, including the cost of enforcing it. The answers below assume a working route to redress. If the person responsible can simply walk away, include the cost of a guarantee or choose another provider.
+
+**Social media.** For public communication, use [a shared protocol and an address the bakery can take elsewhere](../social-media-networks/can-i-change-apps-and-keep-my-audience.md). Allow competing apps, hosts and ways to find posts. Keep the choice to follow or block with readers and give communities [control over what they accept](../social-media-networks/who-decides-what-people-see.md). Pay for hosting and safety directly or [fund shared distribution together](../social-media-networks/who-pays-to-keep-the-social-network-open.md). Requiring a coin to speak would add an obstacle without securing delivery. A confidential group can reasonably choose a closed service if connections to outsiders would defeat its purpose.
+
+**Commerce.** Let the bakery [list once and take orders through several shops](../commerce-networks/can-one-listing-reach-many-shopfronts.md). Reserve stock at one recognised source and keep [evidence of performance](../commerce-networks/can-buyers-trust-a-seller-who-changes-apps.md) with a way to challenge it. Have the buyer's provider arrange a remedy and [settle costs with the other firms](../commerce-networks/who-refunds-the-buyer-when-an-order-fails.md). Keep an integrated shop where its guarantee and delivery save more than rivals can offer. Reopen the choice if it makes access to the customer conditional on using its own delivery service when others can honour the same guarantee.
+
+**Payments and other rights.** For the bakeries that pay on time, [staggering the bills](when-should-the-bakeries-pay.md) beats replacing the network under the assumptions above. Start with connected providers and enforceable credit where that works. Where a rival can block payment, require an independent way to settle. For [claims on flour](../how-transfers-work/who-can-collect-the-flour.md), choose a record the warehouse and lender will both honour. Use open participation in maintaining a common record where it removes an exclusion they cannot otherwise prevent. Check who will actually release the goods.
+
+**Computing.** Put repeatable work with clear acceptance tests out to [competing suppliers](../distributed-computing/can-a-different-provider-finish-the-job.md). Reserve machines where a deadline matters more than average cost. Buy an integrated service when protecting inputs, moving work or checking results would cost more than the saving. A coin can support [open rewards and supplier deposits](../distributed-computing/what-computing-work-should-earn-a-payment.md) where the work can be checked and dependence on one payment intermediary would otherwise bar suitable operators. A dispute about whether a forecast was useful still needs a decision.
+
+**Storage.** Buy [recovery of usable records](../distributed-storage/will-the-archive-be-there-when-i-need-it.md) within a stated time. Use independently controlled copies where loss would be costly, with [a price and procedure for leaving](../distributed-storage/can-i-afford-to-move-or-delete-my-records.md). A managed backup can win on simplicity and enforceable deletion. A market of independent providers can win where it removes a shared point of failure and rewards continuing storage. If providers are paid in coins, fund the replacement of lost capacity even through a fall in the coin's value.
+
+## Where will the next restriction appear?
+
+Suppose every app is now replaceable. A single search service chooses which shops customers see. The cheapest remedy might be to let people select a competing search service. If every search service has to buy access from one directory, ask who can operate an alternative directory. If there can only be one, make its terms open to challenge and give users a way to replace its operator. Apply the same reasoning to computing brokers, storage gateways and issuers of payment claims.
+
+Ask what the new business would have to buy to deny entry to the next one. Review that acquisition while there are still other routes. Compare small and large suppliers' actual ability to connect and the share of savings that reaches customers. A change that simply moves the right to charge for access has left the main problem intact.
+
 ## Which questions need a closer look?
 
 | Remaining question | Where to test it |
@@ -116,3 +139,5 @@ A useful trial can establish that a process works at limited scale while leaving
 | Does independent entry require a shared record? | [Compare operators](../choosing-a-network/who-should-keep-the-record.md#three-ways-to-admit-a-new-bakery) and [identify what Web3 changes](../web3-networks/introduction-to-web3.md) |
 | Does the service require a coin of its own? | [Try paying in existing money](../web3-network-coins/role-and-necessity-of-the-network-coin.md) and [trace who keeps the return](../choosing-a-network/can-ownership-pay-for-more-ownership.md) |
 | Would a holding charge work in practice? | [Compare terms](../web3-network-coins/the-case-for-demurrage.md), [check the contracts](../web3-network-coins/recommended-demurrage-implementation.md) and [set the criteria for stopping](../web3-network-coins/how-to-pilot-review-and-stop-a-holding-charge.md) |
+
+For each choice, ask what people can still do the day after their usual provider leaves. A bakery that can publish, sell, pay, finish its work and recover its records has a reason to stay with a good provider and a practical way to leave a poor one.

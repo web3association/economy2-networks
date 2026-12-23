@@ -29,6 +29,14 @@ For every 100 sales the guarantee costs the mill an extra 100 × 30p = £30. It 
 
 The example assumes a permanent £10 loss. If the other £10 arrives tomorrow, the provider needs temporary funds and bears the cost of waiting. Check whether its guarantee still applies during a shared outage, whether it can refuse instructions just as trouble begins and how it would pay many mills together. A customer can have one accountable supplier while that supplier buys the service from several competing operators.
 
+## Who owes the bakery a result?
+
+Imagine a computing broker that guarantees access to a machine from midnight to five. The bakery pays £12. The machine runs the agreed software but an error in data supplied by the bakery leaves the forecast useless. If the supplier promised machine time and performed as agreed, a refund for an inaccurate forecast would charge it for a risk it never accepted. Now let the broker undertake to return a file by five and receive the correct inputs. The machine fails and the broker tells the bakery it can now deliver only at six. A record of £12 reaching the supplier answers none of the questions about the late delivery.
+
+Let the bakery buy [a replacement for the missed job](../distributed-computing/can-a-different-provider-finish-the-job.md) for £18 in time to use it. With a refund from the original broker, the bakery spends £12 + £18 − £12 = £18. It is still £6 worse off than successful delivery. A broker guaranteeing replacement at the original price must also find the extra £6. Decide who can hire the replacement before an appeal is heard. After five, even £18 may no longer buy the promised result.
+
+Now suppose three firms retain copies of an archive. Only the broker can tell the bakery where to find them and restore access. The broker closes. All three firms can still meet their storage contracts while the bakery loses access. [Practise recovery without the broker](../distributed-storage/can-i-afford-to-move-or-delete-my-records.md) and give a named provider responsibility for completing it. If one supplier already promises the full recovery, compare the cost of paying it for that guarantee with maintaining a second route independently.
+
 ## Network operation
 
 Every participant relying on a ledger needs agreement about which updates count. They may also need a shared rule about how much processing a request can consume. They need not all buy equipment, employ staff or pay their suppliers in the same currency.
@@ -111,7 +119,7 @@ The best asset for a payment due tomorrow may be a poor one for a commitment in 
 
 A balance can look idle while serving as a reserve for payroll or emergencies. Lending the same funds to avoid a charge may leave them unavailable precisely when needed. Compare the return after deductions, the cost of converting back and the risk of delayed access. [A worked comparison of holding charges](network-coins-and-tokens.md#demurrage-and-relative-desirability) shows how a modest conversion cost changes the choice.
 
-A proportional deduction from every balance leaves each holder's share of the remaining balances unchanged before redistribution. If the largest holder also receives most of the operator payments, its share can rise. [Trace the proceeds](../choosing-a-network/who-pays-and-who-gains-control.md#who-ends-up-with-the-coins) before crediting a policy with limiting concentration.
+A proportional deduction from every balance leaves each holder's share of the remaining balances unchanged before redistribution. If the largest holder also receives most of the operator payments, its share can rise. [Trace the proceeds](../web3-network-coins/can-a-coin-keep-the-service-running.md#who-ends-up-with-the-coins) before crediting a policy with limiting concentration.
 
 ## Financial liquidity
 

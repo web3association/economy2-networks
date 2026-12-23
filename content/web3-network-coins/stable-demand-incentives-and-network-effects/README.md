@@ -12,7 +12,7 @@ A recurring charge on balances, or demurrage, makes this question pressing. It c
 
 Operators pay for equipment, electricity, connections and labour. If these bills are in pounds and rewards are fixed in coins, a lower coin price can force operators to sell more of their receipts, seek a larger payment or leave.
 
-In a fixed supply, every coin remains recorded somewhere, even if its owner can no longer access it. If many existing holders want to sell, the price at which others are willing to take their place may fall. What matters to the operator is the price available for the whole reward. [A high quoted price can conceal a funding gap](../../choosing-a-network/who-pays-and-who-gains-control.md#who-bears-a-fall-in-price).
+In a fixed supply, every coin remains recorded somewhere, even if its owner can no longer access it. If many existing holders want to sell, the price at which others are willing to take their place may fall. What matters to the operator is the price available for the whole reward. [A high quoted price can conceal a funding gap](../can-a-coin-keep-the-service-running.md#who-bears-a-fall-in-price).
 
 When committed coins determine votes, a lower price can reduce the cost of buying influence if enough votes are for sale. A price increase alone leaves existing voting weights unchanged. Check who can direct the votes, how long commitments last and how soon clients can [move their delegated authority](../responsibilities-goals-and-constraints.md#how-much-independence-does-committed-stake-buy).
 
@@ -31,6 +31,16 @@ Suppose a dealer offers that two-coin round trip for at most 200 coins. Even if 
 Each payment is brief. The need to be ready for many payments can last indefinitely. Take 100,000 transfers per year at 0.1 coin each. Paying the fees uses 10,000 coins over the year, counting each payment. If fees accrue evenly and users acquire each payment seven days in advance, average customer inventory for fees is 10,000 × 7 ÷ 365, about 192 coins. With twice as many transfers and purchase just one day in advance, the figure falls to 20,000 × 1 ÷ 365, about 55.
 
 This calculation counts coins waiting in customers' hands. It omits the stock that dealers, sponsors and operators need, the extra reserves for peaks and any coins kept for unrelated reasons. Faster settlement can reduce aggregate inventory or shift it to a more efficient intermediary. A larger payment flow alone gives no reliable estimate of the value of the outstanding stock.
+
+## How long does a service tie up coins?
+
+Imagine two networks each paying providers 10,000 coins a year. Assume activity is evenly spread and all providers can spend each reward as soon as they receive it.
+
+* **Computing.** Each overnight job costs ten coins. Customers buy and set aside the fee one day in advance. With 1,000 jobs over a year they hold about 10,000 ÷ 365 = 27.4 coins on average for that purpose. Paying from a dealer's existing stock can move almost all of that demand to the dealer.
+* **Storage.** Each year 100 new archives start a three-year contract. Once all three years overlap, 300 archives are active. Suppose the annual payment budget of 10,000 coins is shared across them. If each active contract requires a separate 50-coin supplier deposit, providers must keep 15,000 coins committed before counting any payments waiting to clear. If the same deposit covers a whole portfolio, ask what happens when many archives need replacing together.
+* **Social media.** A third service could pay its hosts the equivalent amount in ordinary money through subscriptions. Even a million additional readers create no direct demand for a network coin under those rules.
+
+The storage pledge can keep demand high for years even after new business stops. Suppose the first 100 contracts expire without renewal. Providers can release 5,000 coins, but the remaining 200 archives still need service. If several firms sell as commitments end, check what the remaining rewards can buy and [how to meet outstanding obligations](../can-a-coin-keep-the-service-running.md#does-the-reward-cover-the-promise). A smaller deposit can widen entry while reducing the amount available to compensate customers. Set it against the loss the network needs to cover.
 
 ## Too little demand
 

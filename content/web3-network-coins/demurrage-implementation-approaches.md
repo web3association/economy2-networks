@@ -28,7 +28,7 @@ Holders outside the contract keep the same number of coins unless another rule c
 
 * A grant pays until the allocation runs out. Establish what happens to the service afterwards.
 * Fees or subscriptions shift the cost to users or members. Check who can still join.
-* New coins reduce the share of the enlarged stock held by anyone receiving none of the issue. A suitably sized issue can give operators [the same ownership share as a uniform deduction](../choosing-a-network/who-pays-and-who-gains-control.md#could-issuing-coins-do-the-same-job). Fixed debts and account balances behave differently.
+* New coins reduce the share of the enlarged stock held by anyone receiving none of the issue. A suitably sized issue can give operators [the same ownership share as a uniform deduction](can-a-coin-keep-the-service-running.md#could-issuing-coins-do-the-same-job). Fixed debts and account balances behave differently.
 * A discount against an existing holding charge rewards a holder through forgone revenue. Compare the cost of that reduction with the cheapest credible bid for the same additional work.
 
 Rewards based on transaction counts can pay the same person to move coins back and forth. Paying for deposits in a market can attract liquidity that disappears before buyers arrive. A payment for successful conversion under specified conditions is easier to evaluate, though a supplier might still select only the easiest orders. Include refusals, stressed periods and independent test orders.

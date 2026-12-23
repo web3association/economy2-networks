@@ -4,7 +4,7 @@ description: "Compare the ways digital signatures could stop being reliable, the
 
 # Can an open network survive a loss of trust?
 
-Alice says she never approved the [two tokens paid to Bob for a loaf](../introduction/a-simple-worked-example.md). The operators can no longer establish whose instructions to recognise. The network splits. One group keeps the latest record, where Bob has the tokens. The other returns to an earlier record, where Alice has them. Both groups can run the software. Which of them can collect £2 from the issuer?
+Alice says she never approved the [two tokens paid to Bob for a loaf](../how-transfers-work/when-can-the-baker-spend-the-money.md#what-did-bob-earn). The operators can no longer establish whose instructions to recognise. The network splits. One group keeps the latest record, where Bob has the tokens. The other returns to an earlier record, where Alice has them. Both groups can run the software. Which of them can collect £2 from the issuer?
 
 Now suppose the same dispute affects who controls the community treasury, who can vote on its future and who can give the operators their next instruction. The community may have to rebuild the service on different terms.
 
@@ -41,7 +41,7 @@ For global stablecoin arrangements the [Financial Stability Board recommends](ht
 
 ## Can the network afford to carry on?
 
-Use the [100 members and 10,000 coins](../introduction/a-simple-worked-example.md#how-can-the-network-pay-for-its-work) from the holding charge example, worth £1 each. The treasury has already collected the coins. Keep the quantity fixed. Suppose cheaper planning brings a binding quote for the same year's service down from £10,000 to £6,000. In the two disrupted cases assume buyers still recognise the treasury's right to sell all its coins, but offer only 50p each. These are illustrative prices.
+Use the [100 members and 10,000 coins](../choosing-a-network/who-pays-and-who-gains-control.md) from the holding charge example, worth £1 each. The treasury has already collected the coins. Keep the quantity fixed. Suppose cheaper planning brings a binding quote for the same year's service down from £10,000 to £6,000. In the two disrupted cases assume buyers still recognise the treasury's right to sell all its coins, but offer only 50p each. These are illustrative prices.
 
 | Scenario | What the treasury can spend | Cost of the work | Result |
 | --- | ---: | ---: | --- |

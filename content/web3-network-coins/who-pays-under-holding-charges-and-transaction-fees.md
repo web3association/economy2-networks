@@ -81,7 +81,7 @@ The following table gives receipts in pounds. The first three tariffs collect al
 
 In the final row a mixed tariff collects 2,500 coins from transfers and 3,000 from balances. Multiply their sum by £0.50. The subscription alternative collects £5,000 in subscriptions and £2,500 from transfers. If 50 subscribers leave, it loses another £2,500.
 
-How much of the advantage comes from choosing pounds? At 50,000 transfers a fee fixed at 10p would still raise £5,000. Fixing just the mixed tariff's fee at 5p brings in £2,500 plus £1,500 from balances, or £4,000. If subscriptions and fees were both fixed in coins instead, their combined 7,500 coins would buy £3,750. These comparisons assume immediate payment at the stated rate. At 50p per coin a user needs twice as many coins to pay a fee fixed in pounds. [Test the price available when operators sell](../choosing-a-network/who-pays-and-who-gains-control.md#who-bears-a-fall-in-price).
+How much of the advantage comes from choosing pounds? At 50,000 transfers a fee fixed at 10p would still raise £5,000. Fixing just the mixed tariff's fee at 5p brings in £2,500 plus £1,500 from balances, or £4,000. If subscriptions and fees were both fixed in coins instead, their combined 7,500 coins would buy £3,750. These comparisons assume immediate payment at the stated rate. At 50p per coin a user needs twice as many coins to pay a fee fixed in pounds. [Test the price available when operators sell](can-a-coin-keep-the-service-running.md#who-bears-a-fall-in-price).
 
 ## Explore other rates and ownership outcomes
 
@@ -99,4 +99,4 @@ For a separate calculation, let a holder start with 1,000 coins, earn 4% in coin
 
 At £1.10 a coin the 988 are worth £1,086.80. Against a fixed stock of one million the owner's share falls from 0.1% to 0.0988%, despite gaining value in pounds. If the return comes from new issuance, include the new units in the denominator. If the owner also earns a treasury contract, include its receipts and the costs of doing the work.
 
-A holder paying 5% on 1,000 coins with no other earnings needs to buy back 50 coins to restore the balance. At £1.10 this costs £55, or 5% of what the original 1,000 would be worth at the **new** price. A large holder may be better placed to finance that purchase. [Follow the owner of 40% of a network](../choosing-a-network/who-pays-and-who-gains-control.md#who-ends-up-with-the-coins) to see how the same procurement decision can reverse the intended effect of the charge.
+A holder paying 5% on 1,000 coins with no other earnings needs to buy back 50 coins to restore the balance. At £1.10 this costs £55, or 5% of what the original 1,000 would be worth at the **new** price. A large holder may be better placed to finance that purchase. [Follow the owner of 40% of a network](can-a-coin-keep-the-service-running.md#who-ends-up-with-the-coins) to see how the same procurement decision can reverse the intended effect of the charge.

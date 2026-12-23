@@ -41,15 +41,20 @@ If the old operator disappears before disclosing the pending order, a copy of la
 
 ## Does a shared protocol make a provider replaceable?
 
-A social network makes the distinction visible. The [W3C ActivityPub standard](https://www.w3.org/TR/2018/REC-activitypub-20180123/) describes how independently run servers exchange activities. A writer can reach readers on other servers. Changing where that writer's account lives raises another question about who recognises the new address.
+A public protocol can help a shop reach customers through several apps. A switch can still fail at any of four points.
 
-[Mastodon's migration guide](https://docs.joinmastodon.org/user/moving/) describes a move initiated through the old account. Followers move automatically where their software supports the request. A writer can import a list of accounts they followed, with fresh approval where required. The writer can also download an archive of old posts and media. The documented import procedure cannot restore them as posts on the new account.
+| What changes? | What might stay under the old provider's control? | What would demonstrate a useful move? |
+| --- | --- | --- |
+| The app | The same host holds the records and can refuse a connection | The new app can use the account and carry out the tasks the customer chose it for |
+| The host | The old provider alone can redirect the account's name | An existing customer receives the next update and can reply after the old host has closed |
+| The identity provider | Other services may recognise only the previous provider's confirmation of identity | A replacement can establish who may act for the bakery, including after the loss of a device |
+| The network itself | Old and new networks may disagree over which orders bind a seller | A customer who stays behind can complete an accepted trade, obtain redress and place another order through an agreed connection |
 
-Now suppose the old server closes without notice. The writer cannot initiate that move. An alternative is to keep the same identity and change which server hosts it. The [AT Protocol migration guide](https://atproto.com/guides/account-migration) describes a route for someone who can update their identity independently and find a new host. Without a backup or another copy of the public record, the writer can recover the identity and still lose the old posts. [Services distributing those posts](https://atproto.com/specs/account) can decide separately which accounts to carry.
+A reader who withdrew permission to receive messages should stay free of them after a move. A customer who authorised a recurring charge should be able to check, renew or revoke it individually. Restoring every old permission from a backup can defeat a more recent choice.
 
-Try the move from a reader's point of view. Does the next post appear without a fresh search? Can the reader recognise the author, follow an old link and keep an account blocked? Restoring every connection indiscriminately could defeat a reader's choice to end contact. A writer who can change hosts but needs everyone to find them again still risks losing an audience built over years.
+Compare [moving the bakery's social account with and without the old host](../social-media-networks/can-i-change-apps-and-keep-my-audience.md). A publicly specified way to exchange messages, an archive of earlier posts and a way to resume contact each solve a different part of that move.
 
-A working protocol, a copy of the data and the ability to resume a relationship are three different achievements. A follower may reasonably want a choice about the new relationship. In payments, a customer who authorised the old service to make recurring charges deserves the same consideration. A portable account should let customers check, renew and revoke permissions individually.
+Changing networks can also mean deliberately leaving some former relationships behind. Where two communities disagree over acceptable conduct, continued contact may be the very thing one refuses. Preserve the evidence and remedies for unfinished business while allowing people to decline new interactions.
 
 ## Is a technically possible exit affordable?
 

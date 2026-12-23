@@ -1,14 +1,24 @@
 ---
-description: "Compare one operator, named independent operators and open participation against the same failure."
+description: "Decide which claims need one consistent answer and compare different ways of keeping that answer available."
 ---
 
-# Who should keep the record?
+# When do people need a shared record?
 
-Five bakeries need to settle invoices with the same mill. The mill disputes the date on a delivery receipt. One bakery also owns the payment service. The [power to block a rival's payments](who-should-own-the-network.md) calls for a different remedy from a dispute about a delivery date. Several computers can agree on the time a receipt entered a register. Someone still needs evidence of when the flour arrived.
+Two services carry the same post announcing the bakery's opening hours. One shows it immediately and the other ten minutes later. Readers can still use both. Now imagine two cinemas accepting the same [single-use ticket](one-ticket-five-cinemas.md) ten minutes apart. Each has checked the ticket. Between them they have sold one admission and provided two.
+
+The cinemas need a consistent decision on whether the ticket is still available, or an agreement about who bears the cost of exceptions. They can ask the issuer each time, allocate each ticket to one cinema before the showing or maintain a common record of admissions together. Asking the issuer puts one service in charge. Allocating tickets in advance lets each cinema keep its own records but limits the holder's choice. A decision that everyone must recognise and a record that everyone can update are different things.
+
+## What can a record settle?
+
+Timing can matter for a post too. A bakery might withdraw a private invitation. Its host can stop new deliveries but cannot make readers forget what they saw. Agree which changes other hosts must honour, how quickly and what to do when a copy remains available. Putting every post on a permanent public record could make the harm worse.
+
+Suppose five bakeries settle invoices with the same mill. The mill disputes the date on a delivery receipt. One bakery also owns the payment service. The [power to block a rival's payments](who-should-own-the-network.md) calls for a different remedy from a dispute about a delivery date. Several computers can agree on the time a receipt entered a register. Someone still needs evidence of when the flour arrived.
+
+The same limit applies to a [computing job](../distributed-computing/what-computing-work-should-earn-a-payment.md) or a [storage contract](../distributed-storage/will-the-archive-be-there-when-i-need-it.md). Agreement that the provider was paid cannot establish whether the result was useful or the archive can be recovered. Specify what the provider can demonstrate independently before deciding how to record it.
 
 ## When is a shared record worth keeping?
 
-If the only question is what the mill delivered to one bakery, signed receipts held by each can suffice. A neutral adjudicator can compare them. A transferable receipt raises a different issue. Two bakeries might present the same right to collect flour. Both need to know which transfer counts and whether the mill has already delivered. A single authoritative register, linked registers with a settlement agreement or one register maintained jointly can each answer that question.
+If the only question is what the mill delivered to one bakery, signed receipts held by each can suffice. A neutral adjudicator can compare them. A transferable receipt raises a different issue. Two bakeries might present the same right to collect flour. Both need to know which transfer counts and whether the mill has already delivered. A single authoritative register, linked registers with a settlement agreement or one register maintained jointly can each answer that question. Only transfers that can conflict need a decision about which comes first. The bakeries can settle two unrelated invoices independently.
 
 If only a daily net payment goes between the firms, compare exchanging invoices and settling the difference through a bank. The firms can keep individual prices private. If a receipt changes hands several times before collection and the mill must deliver immediately, waiting until evening can leave several buyers exposed. Establish the maximum value at risk during the delay and who guarantees it. Two [cooperatives settling the difference](can-separate-providers-work-together.md#how-much-must-change-hands) can owe £1,000 at the close of business and still need £9,000 of cover at noon.
 

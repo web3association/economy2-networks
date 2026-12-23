@@ -20,17 +20,21 @@ Would that help if the mill could simply refuse delivery? Suppose an independent
 
 [Compare who should keep the record](../choosing-a-network/who-should-keep-the-record.md) before choosing a technology. Several copies of a database can protect against a broken computer while leaving every decision with the same firm. Conversely, independent providers can accept one another's records under an agreement without sharing a single database.
 
-## Web 1.0 and the ability to publish
+## How much control can an open protocol give people?
 
-[One influential account of Web3](https://ethereum.org/web3/) describes the web in terms of reading, writing and owning. The labels help distinguish kinds of control. They overlap in practice.
+[One account of Web3](https://ethereum.org/web3/) associates Web 1.0 with reading, Web 2.0 with writing and Web3 with ownership. All three activities overlap. Even the [first web browser](https://www.w3.org/People/Berners-Lee/WorldWideWeb.html) included an editor. A bakery that controls its web address and keeps its own pages can change hosts without a shared ledger.
 
-A bakery can publish its prices on a website that customers mainly read. The bakery can also move its site to another host if it controls its web address and keeps a copy of the pages. Even the [first web browser, built in 1990](https://www.w3.org/People/Berners-Lee/WorldWideWeb.html), included an editor. Calling the early web read-only misses both the ability to publish and the independence that open standards can already provide.
+Consider what would let the bakery keep trading if a marketplace disappeared at midday. In each case require the replacement service to work by opening time tomorrow, keep private orders confidential and let a customer challenge a mistake.
 
-## Web 2.0 and participation
+| Arrangement | What can survive closure? | What must already be in place? |
+| --- | --- | --- |
+| [Public protocol](../understanding-networks/what-should-a-public-protocol-guarantee.md) | Another app can display the bakery's offers | The bakery can obtain its listings and prove its identity elsewhere |
+| Federation of providers | A customer on another service can still reach the bakery | The surviving providers recognise its address and have a route for delivering orders |
+| Evidence held independently by each party | Another shop can check that someone bought a loaf and wrote a review | The customer consented to reuse and the shop can check origin, corrections and [omitted complaints](../commerce-networks/can-buyers-trust-a-seller-who-changes-apps.md) |
+| Register run jointly by several warehouses | The next warehouse can refuse a receipt already used elsewhere | The warehouses agree on updates, honour the result and admit replacement shops |
+| Shared ledger open to independent operators | A new service can submit the next transfer even if the original providers will not help | Someone outside that group can include it in time and the warehouse accepts the result |
 
-A marketplace lets many bakers list goods, customers post reviews and both sides check their orders. A common operator can remove fraudulent listings, help customers recover accounts and settle disputes. Those benefits can justify entrusting it with the records.
-
-Now the bakery wants to leave. It can copy its product descriptions. Copying five hundred reviews presents a harder problem. Another service needs to know who wrote them, which authors consented to reuse and whether the bakery omitted complaints. A standard for exchanging reviews helps with the format. Independent evidence of their origin and rules about reuse do separate jobs.
+These arrangements can work together. A ledger that records a pledge against a receipt can leave the catalogue, private messages and complaints with the services people choose. If a federation can restore every right by tomorrow on equivalent terms, the extra work of maintaining a ledger needs another justification. If all its members can benefit by refusing the next entrant, test what an independent operator could accomplish without them.
 
 ## When can the same evidence be used twice?
 
@@ -99,7 +103,11 @@ What can the baker actually do with the flour? If the pledge locks the receipt u
 
 Opening the service to new applications need not change who validates transactions. A consortium can offer the same instruction. Opening validation matters separately if that consortium can block a legitimate use. Paying operators with [a coin of their own](../web3-network-coins/role-and-necessity-of-the-network-coin.md) requires a further decision.
 
-## Why Web3 networks matter for money
+## Where would a shared ledger help?
+
+A person can [follow the bakery's posts](../social-media-networks/can-i-change-apps-and-keep-my-audience.md) without asking every other subscriber to agree that the post exists. Two shops trying to sell the last loaf need one answer about availability, but the bakery can often supply it. If neither shop can obtain a trusted answer, a common reservation service may help. It still needs to hear from the baker when a loaf is damaged.
+
+For computing and storage, distinguish an exclusive right from the work it buys. A register that rejects overlapping bookings can prevent two brokers from confirming the same slot on the last available machine. The operator could still offer the machine outside the register. A common history helps settle disputes about the promise. [Checking that the supplier delivered](how-web3-networks-operate.md#what-can-operators-check-about-a-service) takes further evidence.
 
 A right to collect £1 presents much the same problem as a right to collect flour. [Follow the same £2 sale](from-physical-exchange-to-web3-exchange.md) to separate the transfer from what the recipient can obtain afterwards.
 

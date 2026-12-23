@@ -4,6 +4,18 @@ description: "Follow rewards, loans and charges to see who can buy more of the n
 
 # Can ownership pay for more ownership?
 
+Imagine a shop that runs the only directory through which other shops can reach the town's buyers. Keeping it running costs 1p an order including a reasonable return for the work, investment and risk. On 100,000 orders a year, a compulsory 5p access price leaves 4p × 100,000 = £4,000 above that cost. Could the owner use it to buy the next competing shop?
+
+## How can control spread between services?
+
+Suppose a competing shop would sell for £12,000. At unchanged prices and volumes, three years of the extra receipts cover the purchase. Assume for now no tax, interest or other spending. Halving the charge to 2.5p still leaves £1,500 a year, enough to buy that shop after eight years if its price also stays put. A price cut can delay consolidation while leaving the means to pay for it intact.
+
+The seller receives the money and may open an even better shop. The question is whether it can reach customers. If the buyer can put its new shop first in every search or deny the seller access, the acquisition can help it keep collecting the surplus. If customers can choose independent search services and trade through either shop, a new owner may earn more only by improving what it sells. Check the [cost of providing equivalent access](who-should-own-the-network.md#could-the-owner-afford-its-own-access-price), including the cost of connecting a new rival, before calling the 4p a rent.
+
+A social app could buy the service that delivers posts to rival apps. A computing broker could spend its commissions on the few machines able to complete the most demanding jobs. An archive host could buy the service through which others recover their records. Investment in more capacity can lower costs for everyone. Test whether an equally efficient rival can still get posts through, book machines or restore an archive at the same price and by the same deadline. If prices fall but rivals lose access, [separate control of the route to customers](who-should-own-the-network.md#how-can-control-of-infrastructure-be-limited) and check the outcome again.
+
+## Can the same thing happen without a directory fee?
+
 Suppose every bakery can pay in pounds. The network runs at cost, admits rivals on equal terms and pays every operator. Only the operators need coins. They pledge them against mistakes and can pay other people to supply them. One family owns a tenth of the coins.
 
 If the family can keep collecting a low-risk return after paying someone else to do the work, it can use the proceeds to buy more coins. Or it could buy the business that decides where to send every payment. A cheaper transfer solves neither problem.
@@ -101,7 +113,7 @@ Nothing fixes the price at 80p. A buyer expecting growth might pay more and a ca
 | Payments from the treasury | Nothing, if the owner wins them back | Competitive awards that beneficiaries do not decide |
 | Charges in pounds for a directory or gateway | Nothing | [Equal access terms](who-should-own-the-network.md#could-the-owner-afford-its-own-access-price) or a different controller |
 
-The charge ends the position in which ownership pays for more ownership by itself. Somebody has to keep putting in outside money, or accept a loss when the price adjusts. That is a real change and a limited one. A cap on each account's balance would be easy to avoid by opening more accounts. A cap on each owner needs a reliable way to identify them. Where a large share gives power over other people, limit that power directly.
+A charge that continues to exceed the return after prices, contracts and discounts adjust can force the family to find income elsewhere to keep its share. If those adjustments restore the full return, that conclusion falls away. A cap on each account's balance would be easy to avoid by opening more accounts. A cap on each owner needs a reliable way to identify them. Where a large share gives power over other people, limit that power directly.
 
 ## Which remedy reaches the advantage?
 

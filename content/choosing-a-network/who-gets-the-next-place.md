@@ -41,6 +41,20 @@ Keep £400 of fixed annual reservation costs and £3 of waiting at each peak. At
 
 A different answer is to change what the network records. If 80 invoices need only one net settlement, both groups fit comfortably. Keep itemised evidence with the firms. Determine whether the mill can dispute individual deliveries and [who carries the unpaid balance](can-separate-providers-work-together.md) before treating this as an equivalent service.
 
+## Is every scarce place alike?
+
+The payment example assumes a request uses one place and the cost of delay is known to the person making it. Changing either assumption changes the choice.
+
+**A job with a deadline.** A bakery needs [a forecast](../distributed-computing/can-a-different-provider-finish-the-job.md) by 5 am. It takes three uninterrupted hours on a particular machine and ten minutes to check the result. At midnight the supplier has five hours free before the deadline. A queue could give the first two hours to customers running short jobs that could have waited until morning. Three hours remain. Even if the bakery pays for those three, the checked forecast arrives ten minutes late.
+
+If the short jobs can move, let them run until 1.50 am and reserve the next three hours for the bakery. A second machine could be useful if the bakery can split the work or the shorter jobs can run there instead. Include the time to transfer inputs and combine the results. Compare the price of an advance reservation with the cost of losing occasional forecasts. A blanket priority for bakeries could displace a job with a greater cost of delay.
+
+**A place in a feed.** A relay may have enough capacity to deliver every public post. A reader may have time for only ten. Extra machines can relieve the first constraint while doing little about the second. An auction for the ten places would favour those able to pay for attention. A guaranteed place for every author could crowd out the very people the reader came to hear.
+
+Give the reader a choice of [how to select posts](../social-media-networks/who-decides-what-people-see.md), including how much space to give to paid recommendations. Test whether competing services can deliver posts that a reader has requested. A fair chance to reach willing readers can coexist with each reader ignoring almost every post.
+
+For the transfer, protect timely use where a missed delivery would cause serious harm. For the forecast, sell a reservation that can complete the job. For the feed, ask whose judgement the ranking should serve. Counting places alone hides all three differences.
+
 ## What if software places the orders?
 
 An automated buyer may reserve every cheap slot, abandon most of them and still save its owner money. A booking deposit refundable on use can make abandonment costly. It can also shut out a shop with a tight cash balance. Compare short reservations, cancellation deadlines and a small guaranteed allocation before requiring every customer to tie up funds.

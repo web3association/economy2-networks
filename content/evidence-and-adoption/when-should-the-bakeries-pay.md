@@ -64,11 +64,31 @@ Apply the first rule to every schedule. Each invoice needs one transfer. The sev
 
 With £20,000 of credit and timely payment, the seven-day offer still saves £1,233.90. With the delay and the extra fees, paying per order wins even if credit is available. That assumes the fallback still settles promptly at the quoted cost. If the same disruption delays it, reprice its advances and guarantees too.
 
+## Would a less regular schedule help?
+
+So far every bakery has waited the same number of working days between payments. Try an alternative. Line up the five bakeries in a fixed order. On each of the first two working days one bakery pays its entire outstanding bill. Nobody pays on the third day. Repeat, always taking the next bakery in the queue.
+
+Over 15 working days the five bakeries pay on days 1 and 8, 2 and 10, 4 and 11, 5 and 13, and 7 and 14 respectively. The pattern then repeats. Each bakery alternates waits of seven and eight days. Once established, the total just before payment cycles through 21, 19 and 24 days of deliveries. After the peak of 24 on a payment day, the bakery owing eight days pays. Another five days of deliveries across the group bring the total to 21. The next bakery pays seven, bringing tomorrow's total to 19. On the day without a payment, another five take it back to 24.
+
+The mill needs 24 × £800 = £19,200. There are 66 full cycles of 15 working days, then ten more working days with seven scheduled payments. Four bakeries need a closing bill on day 1,000. That gives 660 + 7 + 4 = 671 invoices.
+
+| Four years on the same terms | Every seven days | Alternating seven and eight |
+| --- | ---: | ---: |
+| Change and continuing service | £20,400 | £20,400 |
+| Invoices at £10 each | £7,190 | £6,710 |
+| Credit at 5.5% a year | £4,048 | £4,224 |
+| Total | £31,638 | £31,334 |
+| With lost transfer fees replaced | £35,566.10 | £35,266.90 |
+
+The alternative saves £480 on invoices and costs £176 more in credit. Ask for a price before accepting the seven-day offer. More than £304 in extra work and missed payments over four years, or £76 a year, would use up the entire gain. Replacing lost fees reduces that margin to £299.20 over four years because another 48 payments disappear. The new schedule leaves just £800 of spare credit instead of £1,600.
+
+If payments run five working days late, the alternative needs £39,200 of credit and costs £35,734 before replacing fees, or £39,666.90 after replacing them. A lender willing to offer £38,400 could still accommodate seven days but could no longer cover this alternative. Other intervals and payment dates may improve the result further.
+
 ## Which schedule should they choose?
 
-**Choose the staggered seven-working-day cycle if the bakeries pay on time.** It costs £31,638 over four years and needs £18,400 of credit at its peak, inside the lender's £20,000 limit. If the group has to replace the network's lost fees the cost rises to £35,566.10, still below £36,800.
+**With timely payment and £20,000 of credit, ask for the alternating schedule first.** Use it if the extra work, risk and cost of the smaller credit margin are worth less than the saving. If only fixed intervals are on offer, the staggered seven-day cycle costs least among the options that fit. It costs £31,638 over four years and needs £18,400 of credit at its peak, inside the lender's £20,000 limit. If the group has to replace the network's lost fees the cost rises to £35,566.10, still below £36,800.
 
-**Keep paying per order with the fallback, at £36,800, if bills are likely to run five working days late** and either of two things is true. The lender will not go beyond £20,000, when the cycle would need £38,400. Or the group must replace the lost fees, when the cycle would cost £39,966.10. If neither is true, the cycle still wins by £762.
+**Keep paying per order with the fallback, at £36,800, if bills are likely to run five working days late** and either of two things is true. The lender will not go beyond £20,000, when even the lowest weekly credit requirement reaches £32,000. Or the group must replace the lost fees, when every delayed schedule here costs more than the fallback. At £38,400 of credit without those extra fees, seven days still saves £762.
 
 A lender willing to provide £24,000 would make the ten-day cycle cheaper for groups that pay on time, at £30,720. Let a bakery without a payment record start by paying per order and join the cycle once it has one. Repeat the comparison if the price of credit, the number of orders or the cost of an invoice changes.
 

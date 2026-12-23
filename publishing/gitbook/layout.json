@@ -7,5 +7,10 @@
     "resources/sources-and-further-reading.md": [
       "[**"
     ]
+  },
+  "fragments": {
+    "Access, ownership and funding": "choosing-a-network",
+    "Payments and transferable rights": "how-transfers-work",
+    "Network coins": "web3-network-coins"
   }
 }

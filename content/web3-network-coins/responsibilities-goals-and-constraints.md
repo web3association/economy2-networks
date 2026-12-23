@@ -21,6 +21,22 @@ First decide [which jobs require a native coin](role-and-necessity-of-the-networ
 
 The first two jobs arise even when nobody issues a coin. The others depend on the chosen institutions and contracts. Combining roles can reduce the number of assets and agreements participants have to manage. It can also transmit a single failure across the service.
 
+## What does the network owe for ten coins?
+
+Imagine three services that each charge a fee of ten coins for a different job. Assume for the moment that one coin buys £1. Compare what the network must do before paying its suppliers.
+
+| Decision | Payment | Computing | Storage |
+| --- | --- | --- | --- |
+| What is measured? | The work of checking and recording the instruction | Reserved machine time or an agreed calculation | Space used, time retained and retrieval obligations |
+| What earns payment? | The agreed processing step, even for some failed requests | Being ready at the promised time or delivering an accepted result | Continued retention, with recovery priced separately if needed |
+| What can a deposit secure? | Compensation for breaching an agreed rule about conflicting instructions | Money towards reassigning a missed job | The cost of replacing a lost copy, if others survive |
+| What needs continuing funding? | Common software and work on disputes | Compatibility tests and a way to adjudicate rejected work | Replacement capacity and recovery tests |
+| Who needs a say? | People making and receiving payments as well as operators | Customers, independent suppliers and people affected by the use of the data | Depositors, providers and people whose records are held |
+
+Consider a supplier that charges eight coins for the work. If maintaining the common rules costs two coins per order, the whole receipt is committed. An additional reward of one coin for every ten coins held needs its own payer. Giving the supplier voting rights in proportion to its earnings could also let it raise the next fee. Specify who can challenge that decision before assigning the votes.
+
+Suppose the supplier puts up five coins, enough for a £5 emergency move today. If several customers are each shown the same five coins as protection, at most one £5 claim can be paid in full. Count how many failures can occur together. Then [check the pledge against the cost of replacing a supplier after a price fall](can-a-coin-keep-the-service-running.md#does-the-reward-cover-the-promise).
+
 ## What has the operator earned?
 
 An operator supplies hardware, connectivity, working time and a promise to be available. A payment per transfer rewards processing, including transfers that the operator may have generated itself. Some of the most valuable service is the capacity that stands ready during a failure. An operator paid only when the usual supplier fails may have to charge a high price on those few occasions. A retainer can pay for availability, with a separate fee for work performed. Check readiness by asking the backup to take live traffic under agreed conditions.
@@ -91,7 +107,7 @@ Return to the initial holdings. Suppose users other than the largest holder pay 
 
 There may be a good answer. A promise of future income can fund the initial build, or compensate someone for keeping funds available to meet losses. Compare what the promise raised, which losses holders still bear and the cost of a loan, a time-limited share of fees or a contract for the same guarantee. Paying for standby capacity can be justified even in a year without failures. A permanent claim after the work is complete and the risk has ended needs a separate justification.
 
-A uniform charge can likewise leave control unchanged or even [increase the largest share after spending](../choosing-a-network/who-pays-and-who-gains-control.md#who-ends-up-with-the-coins). If a minimum stake or the cost of running equipment leaves small operators dependent on a pool, reducing that barrier may do more than changing the charge. Measure beneficial ownership, delegated votes and control over access separately.
+A uniform charge can likewise leave control unchanged or even [increase the largest share after spending](can-a-coin-keep-the-service-running.md#who-ends-up-with-the-coins). If a minimum stake or the cost of running equipment leaves small operators dependent on a pool, reducing that barrier may do more than changing the charge. Measure beneficial ownership, delegated votes and control over access separately.
 
 Keep the same fee distribution for twenty years. If the largest holder saves all its rewards, each year it receives 2,000 times its fraction of the million coins. Its balance grows by 0.2% a year. After twenty years it has about 416,308 coins, or 41.63%. The other holders together have 16,308 fewer than at the start. Selling each year's reward to them instead would have left it with 40% and paid for twenty years of purchases.
 

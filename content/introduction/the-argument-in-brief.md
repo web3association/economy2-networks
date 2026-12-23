@@ -1,51 +1,47 @@
 ---
-description: "Start with a loaf of bread and work out who can trade, who gets paid and who can gain control."
+description: "Work out which rules people need to share, what providers can compete over and who can still prevent a change."
 ---
 
 # The argument in brief
 
-## 1. Decide what needs to be recorded
+## 1. Start with what people need from one another
 
-Alice buys bread for £2. Bob checks that her payment reached him and she cannot spend the same £2 again. Can he now [buy flour before eight](../how-transfers-work/when-can-the-baker-spend-the-money.md)? A reliable record can establish which account was credited. The answer still depends on when Bob can use the money, what the mill will accept and what the issuer will deliver. The payment record alone cannot show whether the bread arrived.
+A baker can leave a bad oven supplier without convincing anyone else to change ovens. Leaving the place where customers find the bakery is harder. A better app with no customers might be worth less than a poor one with thousands. The people already there give the service much of its [value to a newcomer](../understanding-networks/why-does-a-network-become-more-valuable.md).
 
-If Bob took two payments for one loaf, the parties need [enough evidence to put that right](../how-transfers-work/who-needs-to-see-a-payment.md). Bob needs no record of Alice's other shopping. If the mill transfers [a claim on flour in storage](../how-transfers-work/who-can-collect-the-flour.md), a lender with an earlier claim needs a say before the warehouse can release it.
+The operator may deserve a substantial return for bringing those people together. If it can keep charging them because nobody can reach them any other way, [the source of its income has changed](../understanding-networks/when-does-a-network-earn-economic-rent.md).
 
-## 2. Find the decision a single operator could abuse
+## 2. Identify the smallest agreement that would let a rival help
 
-A cooperative can keep a register, provide receipts and correct errors. The more suppliers join, the more valuable membership becomes to a bakery. Now suppose the largest bakery owns the register and can delay its rivals' sales. Leaving would mean losing customers. An enforceable duty to [let rivals reach those customers](../choosing-a-network/who-should-own-the-network.md) could be enough. A copy of the record lets a rival detect some abuses but gives it no way to complete the sale.
+A customer chooses to follow the bakery. An independent app needs a way to find its next post and respect that choice. It can decide how to present the post. A customer orders the last loaf. This time every shop needs to respect the bakery's answer about who reserved it.
 
-Suppose the owner sells the service for 6p. It wants 5p to let a rival connect. Both must spend another 3p serving the customer. Could the owner afford to pay [what it asks of the rival](../choosing-a-network/who-should-own-the-network.md#could-the-owner-afford-its-own-access-price)? If the answer is no, find out whether connecting a new firm really costs more and who can challenge the price.
+A [public protocol](../understanding-networks/what-should-a-public-protocol-guarantee.md) sets out the rules services can use to work together. Publish enough for an independent team to build a compatible service and test it. Keep private information with the people who need it. When several services have to honour one decision, [work out who can give it](../choosing-a-network/who-should-keep-the-record.md) and who can correct it.
 
-## 3. Decide who may keep the register
+## 3. Compare who can refuse
 
-Separate cooperatives can [agree to accept payments between them](../choosing-a-network/can-separate-providers-work-together.md) and settle the difference. Where everyone needs one record, several firms can maintain it together. Suppose three of five must vote to admit a new bakery. One firm cannot keep it out alone. Three can do so together. Agreeing which payment came first is a different problem. Two groups of three can share just one member. If that member approves two incompatible payments, each can appear to have the necessary support.
+A single marketplace may give the buyer one reliable guarantee and the seller immediate access to customers. If the marketplace refuses a shop, what happens to the shop's orders? Independent providers can [agree to recognise each other's instructions](../choosing-a-network/can-separate-providers-work-together.md). If all use the same list of approved sellers, the keeper of that list still has the last word.
 
-An open network lets new operators join under published conditions. To rely on it the bakery needs to know [how operators resolve competing records](../web3-networks/how-web3-networks-operate.md) and what prevents one participant claiming the influence of many by taking different names. [Compare the alternatives](../choosing-a-network/who-should-keep-the-record.md) with the same firms attempting to exclude a newcomer.
+Suppose the owner sells the whole service for 6p. It wants 5p to let a rival connect. Both firms have to spend another 3p serving the customer. Could the owner pay [what it asks of the rival](../choosing-a-network/who-should-own-the-network.md#could-the-owner-afford-its-own-access-price)? Check whether the extra charge covers extra work. Give the rival a way to challenge the decision in time to stay in business.
 
-## 4. Pay for the work
+If fair access is hard to enforce, separate control of the list from the businesses using it. A cooperative, public operator or independent contractor can still favour insiders. Test [who can change a rule or replace the operator](../governance-and-exit/who-can-change-the-rules.md). Where no group can reliably admit rivals, consider whether [open participation in maintaining a record](../web3-networks/introduction-to-web3.md) removes the obstacle.
 
-Computers, connections, maintenance and people to resolve disputes all cost something. A membership subscription can pay for standing capacity. A usage fee can decide [who gets a place when capacity runs out](../choosing-a-network/who-gets-the-next-place.md), although a better-funded customer may have less to lose from waiting. An open network may use a [coin of its own](../web3-network-coins/role-and-necessity-of-the-network-coin.md) to reward service or require operators to put value at risk. A quoted coin price does little for an operator who cannot pay an electricity bill on time.
+## 4. Pay for the work people depend on
 
-Now let the bakeries [combine orders on one bill](../evidence-and-adoption/when-should-the-bakeries-pay.md). The mill needs credit until payday. A network paid per transfer may lose the income that kept it available for everyone. Compare the savings with the work still needed at the busiest time.
+An empty shop still needs its address to work. A storage provider earns its keep during the months nobody asks for a file. A computer booked for a morning forecast may earn its fee by standing ready, even when the bakery cancels. Separate the cost of [keeping service available](../choosing-a-network/who-pays-and-who-gains-control.md) from the cost of the next request.
 
-## 5. Follow the payments back to control
+Subscriptions can finance standing capacity. A charge per use can cover extra work. A group of customers can buy capacity together. A [network coin](../web3-network-coins/role-and-necessity-of-the-network-coin.md) may let independent operators receive rewards or commit funds they can lose if they fail. Ask what the coin adds to an ordinary payment and a refundable deposit. Check that [real proceeds can cover the bills](../web3-network-coins/can-a-coin-keep-the-service-running.md).
 
-Suppose subscriptions cover every operating cost. The bakeries pay in pounds but operators need coins to guarantee their work. One family can lend its coins or commit them through an operator. If it earns 4% a year from other people's fees after paying for work and protection against loss, it can acquire more coins or buy a share of the directory.
+## 5. Follow the gains into the next decision
 
-[Demurrage](../web3-network-coins/the-case-for-demurrage.md) charges for the size of a balance and the time it is held. At 3% the family still keeps one coin a year for every hundred, assuming both rates apply to the opening balance. If everyone keeps an equal proportional issue of new coins, their shares stay the same. [Who pays the return and who can reinvest it](../choosing-a-network/can-ownership-pay-for-more-ownership.md) change the answer.
+If fewer people are needed to run a market, a shop might pay a lower fee. The owner could instead keep the saving and use it to buy the rival directory. A customer might gain a cheaper supplier through a purchasing agent while the company supplying the agent acquires influence over every order.
 
-Remove privileges and compare competitive terms for the same work and risk. Where ownership still finances further acquisitions at little risk or lets holders dictate terms by withholding coins, use the lowest predictable charge that curbs the advantage fairly. Protect ordinary reserves. Test [loans, staking and discounts together](../web3-network-coins/recommended-demurrage-implementation.md#can-two-losses-leave-a-gain). Return to zero if the advantage disappears another way or the harms outweigh the gains.
+[Trace who can buy more control](../choosing-a-network/can-ownership-pay-for-more-ownership.md). Act on the source of the advantage. A holding charge on coins can curb some low-risk gains from owning them. It reaches little of a compulsory listing fee collected in pounds. An independent directory will help little if the [same agent directs every sale](../choosing-a-network/what-could-superintelligence-change.md) to a preferred shop.
 
-The charge stops the coins from paying for more coins. It cannot stop someone spending other income on them or buying the directory. Those need [limits on votes, access and takeovers](../choosing-a-network/who-should-own-the-network.md#how-can-control-of-infrastructure-be-limited).
+## 6. Make the next interaction and the last promise work
 
-A charge on balances can keep the cost of making one more transfer low. A large customer may then leave its balance with an intermediary and pay indirectly through worse conversion terms. If the largest holder also runs most of the service, it can receive more coins than it pays. Calculate [what each group retains after the network spends](../choosing-a-network/who-pays-and-who-gains-control.md#who-ends-up-with-the-coins). Check [who appoints operators, approves software changes and can spend the treasury](../governance-and-exit/who-can-change-the-rules.md).
+Try a new provider before the familiar one closes. Can the next post or payment get through? Can someone [settle yesterday's complaint](../commerce-networks/who-refunds-the-buyer-when-an-order-fails.md)? Revoke a purchasing agent's authority and check that [earlier orders still count towards the spending limit](../governance-and-exit/can-i-stop-every-agent-and-still-buy-directly.md). Repeat with [the largest supplier and sponsor gone](../governance-and-exit/what-if-the-largest-operator-leaves.md).
 
-## 6. Keep a working way out
+## 7. Decide how much has to change
 
-Bob authorises software to spend up to £200. If one agent has committed £150 and another can still spend £50, [Bob has nothing free within his limit](../governance-and-exit/can-i-stop-every-agent-and-still-buy-directly.md). A usable way out lets him stop both agents, recognise prior commitments and buy directly.
+A different app may be enough. A change of host, a new access rule or a jointly maintained facility solves a different problem. Compare each with a repair to the existing service. For a mill waiting to be paid, supplier credit may beat [changing the payment network](../evidence-and-adoption/a-decision-for-the-bakeries.md).
 
-Ask an operator to leave, a wallet provider to refuse a payment and the issuer to stop redeeming. Can a small trader still finish the sale, recover its claim or pay another way? A move to another application helps only with the failures it bypasses. Try [moving a disputed balance](../governance-and-exit/can-users-really-switch-providers.md#which-claims-survive-the-move) before relying on the new service. Try it again with [the directory operator and a sponsor gone](../governance-and-exit/what-if-the-largest-operator-leaves.md) while an appeal is pending.
-
-## 7. Test the smallest useful change
-
-[Working services](../evidence-and-adoption/what-working-networks-deliver.md) show how widely a new payment method can spread. [Actual interruptions](../evidence-and-adoption/what-real-networks-show.md) show several ways a service can fail. Neither tells us how many of this mill's orders a new approach would save. [Compare the full cost over four years](../evidence-and-adoption/a-decision-for-the-bakeries.md), including missed deliveries and the cost of moving. A promise to release flour on account could beat a change of operator. [Expand the change](../evidence-and-adoption/which-network-should-we-choose.md) only if it protects existing claims and the additional benefits justify the cost.
+[Working services](../evidence-and-adoption/what-working-networks-deliver.md) show what people can do together. [Interruptions](../evidence-and-adoption/what-real-networks-show.md) show which dependencies survive. Count people who could not join, the cost of moving and any guarantee lost in the process. [Start where both sides can benefit](../evidence-and-adoption/how-can-an-open-network-get-started.md) and [choose the arrangement](../evidence-and-adoption/which-network-should-we-choose.md) whose advantages survive that comparison.

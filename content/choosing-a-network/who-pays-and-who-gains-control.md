@@ -1,91 +1,58 @@
 ---
-description: "Hold the service constant, compare ways to finance it and follow the receipts to the people who end up with power."
+description: "Separate the cost of serving each customer from the shared work and compare who pays for each."
 ---
 
 # Who pays and who gains control?
 
-Suppose an open network needs £10,000 a year to pay its operators and maintain the service. Its first grant of £30,000 covers three years at constant costs. Spending it more slowly buys time. It creates no income for year four. Should users pay for transfers, members subscribe, the network issue coins or holders pay for keeping them?
+A bakery pays to keep its catalogue online. A shop charges a commission for each order. Both rely on a common way to describe goods and send orders. Who pays to change the rules when a new kind of delivery becomes possible, investigate complaints about blocked orders and keep the service running if a large shop leaves?
+
+The shop could offer to do all three for free. If it alone decides who qualifies to join, its competitors may have to accept a worse position in every search result. A low bill for the common work can conceal a high price for reaching customers.
+
+## What work belongs in the common budget?
+
+Separate what each supplier sells from the work that others need in order to compete with it. Several hosts can each charge their own customers for storing photographs. They all benefit if a photograph published from one service can reach a willing reader on another. Each might prefer to wait for someone else to pay for testing compatibility.
+
+| Service | What one customer or provider can buy | What participants may need to fund together |
+| --- | --- | --- |
+| Social media | Hosting, a preferred feed or help moderating a group | Maintaining the protocol, testing delivery and keeping a route open when a host closes |
+| Commerce | A shopfront, delivery or a guarantee on a purchase | Catalogue standards, order recognition and appeals against exclusion |
+| Payments | A transfer or a guaranteed credit by a deadline | Settlement arrangements, continuity and a way to resolve disputed claims |
+| Computing | A reserved machine or a completed forecast | Rules for offers and cancellations, checking results and reassigning unfinished work |
+| Storage | Capacity, independent copies and a timed restore | Tests that another provider can recover an archive and a plan for replacing failed suppliers |
+
+Start by asking whether the parties can buy the work themselves. A bakery can arrange a second backup without asking every customer on the network to pay. If a provider's sudden closure would leave thousands of customers competing for the same replacement capacity, buying a guaranteed handover together may be cheaper. Test whether the replacement actually has room for everyone covered.
 
 ## Compare the same work
 
-Assume 100,000 transfers, 100 members, a million coins and a price of £1. Operators need pounds. Ignore collection costs and changes in behaviour in the first calculation. All the fees in this example go to the service. A payment for scarce space does not always do so. [Ethereum's fee specification](https://eips.ethereum.org/EIPS/eip-1559) destroys the base fee and distinguishes it from the priority fee. Counting the whole amount paid by users as an operator budget would overstate what is available.
+Suppose the network needs £10,000 a year after suppliers have been paid for their individual services. A £30,000 grant buys three years at constant costs. What pays for year four?
 
-| Funding rule | Starting receipts | Which assumption matters most? |
+Take a payment network with 100 members and 100,000 transfers a year. Suppose £6,000 maintains the common service and handles appeals, £2,000 buys standby cover and £2,000 pays for agreed improvements. All three sums are annual costs, including the price of keeping replacement capacity ready. The network still needs a reserve for unexpected bills. Assume for now that processing one more transfer costs almost nothing and that every pound collected reaches the common budget.
+
+| Funding rule | Annual receipts | What could defeat it? |
 | --- | ---: | --- |
-| One or more sponsors buy the service | £10,000 by contract | Whether funding can be withdrawn or used to dictate access |
-| Members subscribe | 100 × £100 | Whether low-volume members stay and new ones can join |
-| Members subscribe and users pay a smaller fee | 100 × £50 plus 100,000 × 5p | Whether customers keep paying for membership when trade falls |
-| Users pay per transfer | 100,000 × 10p | How many users switch, delay or combine payments |
-| Charge every balance for time held | 1,000,000 × 1% × £1 | Who carries the balances, which qualify and what a sale realises |
-| Collect from both users and holders | 100,000 × 5p plus 1,000,000 × 0.5% × £1 | Whether the two sources fail together |
-| Issue coins to the operators | 10,000 new coins if all can be sold for £1 each | What buyers will pay for the additional supply |
+| A sponsor or public authority buys access for everyone | £10,000 by contract | Renewal depends on accepting its choice of suppliers |
+| Ten large customers buy guaranteed capacity together | 10 × £1,000 | Their reservations leave too little room for others |
+| Members subscribe | 100 × £100 | Small members cannot afford to stay |
+| Members subscribe and users pay a smaller fee | 100 × £50 plus 100,000 × 5p | Trade and membership fall together |
+| Users pay per transfer | 100,000 × 10p | Customers delay or combine payments |
+
+At 2p a sale Bob's bakery would pay £10 on 500 sales and the network would raise only £2,000 in total. At 10p Bob pays £50 and the whole £10,000 is covered. A flat £100 subscription costs Bob twice as much. A business making 5,000 transfers saves £400 on the subscription. If both can choose the cheaper option, [the network can fall short even when either tariff alone pays every bill](../web3-network-coins/can-a-coin-keep-the-service-running.md#what-if-everyone-can-choose-the-cheaper-tariff).
 
 Let one group of customers replace 10,000 payments with 250 invoices. At 10p a transfer the service loses £975 each year before any savings on processing. [The bakeries' new payment dates](../evidence-and-adoption/when-should-the-bakeries-pay.md#who-pays-for-the-transfers-that-disappear) show when passing that loss back to the group changes the choice.
 
-A contract is an especially strong alternative if a few customers need reliable capacity and can commit in advance. Cap control rights separately from the amount subscribed. A sponsor might cover a public service more cheaply than charging a small fee on every message. If the sponsor demands a veto, publish the terms and test how long a reserve can fund alternative arrangements.
+With £50 subscriptions and a 5p fee, halving volume leaves £5,000 + £2,500 = £7,500 if all members stay. If 40 also leave, £3,000 + £2,500 leaves a £4,500 gap. Deferring all £2,000 of improvements still leaves £2,500 to find. A reserve can buy time to agree new terms. Spending the same reserve twice would leave the standby cover or next year's service unfunded.
 
-For the mixture of usage fees and a balance charge, charge 0.5% on all one million coins and 5p per transfer. If transaction count halves and the price and bands are unchanged, fees alone yield £5,000, the charge £10,000 and the mixture £7,500. Restore activity and let half the coins qualify for one fifth of their usual rate. The three amounts become £10,000, £6,000 and £8,000. A mixture covers part of the loss in either event. A reserve of £2,500 covers the mixed shortfall in either of these two cases, but the same shocks together leave only £5,500 and require £4,500.
+If each extra transaction uses scarce capacity, [price that cost separately](who-gets-the-next-place.md). At an extra 2p per payment, serving 100,000 payments costs a further £2,000. A fee of 12p now covers £12,000. A 2p fee with a £100 subscription also covers the bill if every member stays. A customer who has already subscribed now saves 10p on the next payment. Someone making just a few payments may find the subscription prohibitive.
 
-The £50 subscription and 5p fee bring in £7,500 at half volume if all members stay. Discounts on coins leave this budget untouched. But if 40 of the 100 subscriptions also lapse while 50,000 transfers remain, the result is £3,000 plus £2,500. Both mixtures now leave £4,500 to find. The useful distinction is which pair of losses is more likely and who must make up the difference.
+## Can someone else pay without taking control?
 
-A business providing one hundredth of the agreed membership income can still be responsible for most transactions. Offer several levels of advance purchase, let small users share a subscription or give them a usage-only tariff. Test whether enough large customers still commit when they too can choose that tariff. The [cost to each kind of customer](../web3-network-coins/who-pays-under-holding-charges-and-transaction-fees.md) can change how much the network earns.
+A contract is particularly attractive when a few customers need reliable capacity and can commit in advance. A university and several businesses could pay for spare computing capacity, then open unused hours to smaller customers. If the original buyers can reclaim it at any moment, sell those hours only to people able to pause or restart their work. [A bakery waiting for a forecast before dawn](../distributed-computing/can-a-different-provider-finish-the-job.md) may need a different promise.
 
-## What if everyone can choose the cheaper tariff?
+A public authority could buy access for people who cannot afford the membership fee. Compare the cost of collecting many small bills with administering that purchase. Set out who qualifies, protect participants' private records and let unsuccessful suppliers challenge the award. If a single funder can withdraw every year, price a handover before giving it responsibility for the directory as well.
 
-Separate the choice of account from a charge imposed by the whole network. Here a provider offers two accounts under contract and can identify which balances it holds on each tariff. The coin itself has no automatic deduction. Keep the service, price and yearly activity fixed. Consider two groups. The first makes most transfers. The second holds most coins. Everyone can choose either 10p a transfer or 5p a transfer plus 0.5% a year on the balance held. The coin is still worth £1.
+An advertiser might pay to reach people using a particular app. That can keep reading affordable. If the same sponsor pays for the common directory on condition that only its preferred apps appear, competing services lose their route to readers. Let apps choose how to pay their own bills while [keeping common discovery open to rivals](../social-media-networks/who-pays-to-keep-the-social-network-open.md).
 
-| Group | Annual transfers | Average coins held | At 10p only | At 5p plus 0.5% | Cheaper bill |
-| --- | ---: | ---: | ---: | ---: | ---: |
-| Frequent users | 80,000 | 200,000 | £8,000 | £4,000 + £1,000 | £5,000 |
-| Large holders | 20,000 | 800,000 | £2,000 | £1,000 + £4,000 | £2,000 |
-| Both groups | 100,000 | 1,000,000 | £10,000 | £10,000 | £7,000 |
-
-Each tariff covers the bill if used alone. Suppose everyone within each group has the same balance per transfer. Let everyone choose the cheaper tariff and income falls £3,000 short. If some people within a group would save more by choosing differently, total income falls further. For each customer, start with the first tariff and subtract the saving from switching if it is positive. Add those savings across customers. They are exactly the revenue shortfall if usage, balances, costs and prices stay fixed. An optional subscription faces the same problem if the big customers who save on it join while those who would pay more stay on a usage fee.
-
-If a trader can also keep most coins in an ordinary account and transfer only what is needed into the cheaper payment account just before each purchase, the balance charge may collect even less. A rule that prevents this could tie up funds or require intrusive monitoring. A small shop with only one provider may carry a larger share of the cost than a firm able to arrange automatic transfers.
-
-An optional plan can still succeed. At 5p a transfer, 60,000 additional transfers cover the £3,000 gap if the cost of handling them is negligible. At 2p of extra cost per transfer the contribution falls to 3p and 100,000 more are needed. If extra traffic would require new equipment, compare a smaller service, binding purchases of capacity or a sponsor willing to pay for access. Count only new transfers. A switch from the 10p tariff reduces income. A [comparison with capacity reservations](../web3-network-coins/the-case-for-demurrage.md#can-a-voluntary-charge-pay-for-itself) shows how paying for two different services could close the gap.
-
-## Who bears a fall in price?
-
-A fee of 0.10 coin is worth 10p at £1 and only 5p at 50p. Both a fixed coin fee and a charge on balances lose half their purchasing power. A 10p tariff collected at the current exchange rate would instead require 0.20 coin. Test whether that many transactions still go ahead. If the operator accepts coins, find out who meets the electricity bill when they fall in value.
-
-A quoted £1 price can also flatter the budget. Suppose buyers offer £1 for 2,000 coins and 80p for the next 8,000. Selling all 10,000 realises £8,400 before fees. At £20 an hour the shortfall leaves 80 hours of work unfunded. Offering more coins to close the gap may push the price down again. Seek binding bids or a funded commitment for essential costs.
-
-## Could issuing coins do the same job?
-
-Take a single collection date. Charging 1% of one million coins transfers 10,000 to operators, leaving the original holders 990,000. To give operators exactly 1% by issuing new coins, solve for an issue that equals 1% of the enlarged total. One million divided by 99 gives about 10,101.01 new coins. Issuing just 10,000 gives them 10,000 ÷ 1,010,000, or about 0.9901%.
-
-A holder starting with 100,000 and receiving no income now has 9.9% of the stock either way. Under collection the holder has 99,000 coins. Under issuance the holder keeps 100,000. If total market value stays at £1 million and sales leave prices unchanged, the new price under issuance is 99p and the operators receive £10,000 either way. A fixed obligation of 100,000 coins still falls due in full. The first holder must obtain 1,000 more coins and the second can pay immediately.
-
-A uniform percentage charge has a stronger case where a fixed supply is valuable, balances can be measured fairly and a predictable recurring cost has benefits beyond financing. Issuance avoids debiting millions of contracts and can be easier to account for. The equality in shares assumes identical recipients, universal coverage and no competing changes. It can [hold across repeated collections](../web3-network-coins/the-case-for-demurrage.md#would-issuing-coins-achieve-as-much) if earlier recipients face the same terms as everyone else. It gives no forecast of market value, exit or spending. Where the coin only pays operators, compare both rules with [paying them in an existing asset](../web3-network-coins/role-and-necessity-of-the-network-coin.md).
-
-## Who ends up with the coins?
-
-One owner starts with 400,000 of the million coins. A uniform 1% charge takes 4,000 from that owner and 6,000 from everyone else. The supply stays fixed. Let the treasury spend all 10,000. Assume the suppliers keep their receipts and no other coins move.
-
-| Share of the contracts paid to this owner's firms | Owner's final coins | Share of all coins |
-| --- | ---: | ---: |
-| None | 396,000 | 39.6% |
-| 40% | 400,000 | 40% |
-| 70% | 403,000 | 40.3% |
-| All | 406,000 | 40.6% |
-
-Destroying every coin collected would leave 396,000 out of 990,000, exactly 40%. The owner loses units but retains the same fraction and the network still needs to pay suppliers. Compare a narrower reform. Keep the subscriptions and remove voting power from balances. That can remove a veto immediately while letting the owner keep all 400,000 coins. Neither rule does the other's job.
-
-Even a productive firm doing valuable work can acquire more power. With a 0.2% rate on its entire opening balance and 1% on everyone else, this owner pays 800 of 6,800 collected. A little under 12% of spending now restores its entire position. For any fixed stock the break-even share of spending equals the owner's payment divided by the amount actually spent, assuming no other flows. If only half the receipts are spent, the required share doubles. Track the treasury's growing control as well.
-
-At £1 per coin the discount leaves the £10,000 programme £3,200 short. To fund the same work while keeping the discounted rate at one fifth of the ordinary rate, scale both by 10,000 ÷ 6,800. The rates are now about 1.4706% and 0.2941%. The owner pays about 1,176.47 coins and everyone else pays 8,823.53. Winning 11.76% of the spending still almost restores the owner's position, compared with 40% under a uniform rate. The larger bill now falls on the other holders. Their decision to stay or leave could change the calculation again.
-
-Coins passing through an exchange may belong to many customers. Firms with different names can answer to the same owner. Suppliers pay wages and sell coins for cash. Follow the flows as far as evidence allows and report uncertain ownership as a range. Measure control of delegated votes, transaction ordering and essential services separately. Removing a discount, opening procurement or limiting a veto may do more than raising the charge.
-
-## Can the owner buy the next part of the network?
-
-Suppose one family holding the 400,000 coins pays 4,000 in the first year and receives 6,000 from the network. The remaining 4,000 of the 10,000 collected go to others. With no other trades, the family ends with 402,000 out of one million. If it paid independent workers 3,000 coins to fulfil the contract, it has 399,000 left instead. A treasury's list of suppliers cannot establish what their owners kept or earned for work.
-
-Now suppose the family keeps the first 2,000 extra coins and buys a share in the common directory from an unrelated owner for that amount. Its coin balance is back at 400,000. It now owns a right to future directory income as well. The seller has the coins. Neither the coin distribution nor a rule against holding more than 40% of the coins reveals the new influence over access.
-
-Compare a rival who can borrow against the same future income on equal terms. If that rival can bid as much but the directory refuses to recognise its connection, focus on admission. If only existing owners can pledge their holdings to obtain finance on favourable terms, test competitive finance and an independent tender for operating the directory. Track the owners of the next contract as well as the next round of coins.
+Publish the cost and terms of each common service. Invite bids from providers that have no share in deciding the winner. Give users and small providers a way to [challenge fees and replace the operator](../governance-and-exit/who-can-change-the-rules.md). Test whether a large sponsor can still dictate terms by threatening to leave just before renewal.
 
 ## What has to survive the first grant?
 
@@ -97,8 +64,6 @@ If use falls, stop promising new work before spending the money needed for exist
 
 ## What result would change the choice?
 
-Assess [the advantage from ownership](can-ownership-pay-for-more-ownership.md) separately from the purchase of service. Use predictable demurrage where it fairly curbs persistent power to withhold coins or acquire more of the network at little risk after simpler changes. Include coins used only for staking, fees or collateral even with a balanced budget. Credit usable receipts against agreed work before setting fees. The comparisons that follow decide how to pay for outstanding costs.
+Prefer advance commitments for continuing work where members can make them without barring small participants. For an open service, compare usage fees, pooled purchases and explicit public support. A small group that benefits most from guaranteed access may willingly cover the standing cost if it can rely on the service when demand peaks. Check who would go without when all the guarantees are called at once.
 
-For known members with enforceable contracts, start with subscriptions or purchased capacity if they provide affordable access. For an open service, compare a modest usage fee with the cost of rationing demand another way. Where a few large holders benefit from continuous availability while small transfers are priced out, a balance charge could be preferable. Compare a subscription from major beneficiaries, issuance and a mixture first. A continuing subsidy has to be funded under every option.
-
-Protect payments in progress and set aside the cost of an [orderly withdrawal](../governance-and-exit/can-users-really-switch-providers.md). Do a calculation on historical balances before collecting anything. Test a uniform charge first so that the effect of a discount can be isolated. Add a single reduction only if it purchases measurable availability, useful lending or resilience more cheaply than paying directly and leaves no persistent low-risk gain from ownership across the combined positions. Compare operating costs, completion rates for small transfers, spreads, withdrawals and effective control after procurement. For a question about take-up, use [a bounded trial](../web3-network-coins/how-to-pilot-review-and-stop-a-holding-charge.md) if people can decline and operators can be paid throughout a reversal. The arithmetic rules out a guarantee of dispersion. It leaves the comparative behaviour of these designs open.
+Where continuing operation requires providers to earn or pledge [a network's own coin](../web3-network-coins/role-and-necessity-of-the-network-coin.md), compare [the same £10,000 programme funded through coins](../web3-network-coins/can-a-coin-keep-the-service-running.md). The need to pay a bill alone gives little reason to take on a new asset. Even a service that meets every bill can leave [its owners able to buy increasing control](can-ownership-pay-for-more-ownership.md).

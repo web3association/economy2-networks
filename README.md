@@ -1,8 +1,10 @@
 # Networks
 
-[Networks](content/overview.md) examines how people can pay one another and transfer rights through services they can afford, challenge and replace. The [contents](navigation.md) give the reading order. For a first reading, follow [a £2 payment](content/how-transfers-work/when-can-the-baker-spend-the-money.md) or [a warehouse receipt](content/how-transfers-work/who-can-collect-the-flour.md) through to the [choice of network](content/evidence-and-adoption/which-network-should-we-choose.md).
+[Networks](content/overview.md) examines how people can use shared digital infrastructure, change providers and prevent a few owners from controlling access to everyone else. The [contents](navigation.md) give the reading order.
 
-The [ownership comparison](content/choosing-a-network/can-ownership-pay-for-more-ownership.md) tests whether passive returns can finance further acquisitions. The [worked loans](content/web3-network-coins/recommended-demurrage-implementation.md#can-two-losses-leave-a-gain) trace what the lender, borrower and treasury keep. The [bakery comparison](content/evidence-and-adoption/a-decision-for-the-bakeries.md) tests five ways to pay per order and [four payment schedules](content/evidence-and-adoption/when-should-the-bakeries-pay.md) over four years.
+Follow [a bakery changing apps](content/introduction/a-simple-worked-example.md) or choose [social media](content/social-media-networks/can-i-change-apps-and-keep-my-audience.md), [commerce](content/commerce-networks/can-one-listing-reach-many-shopfronts.md), [payments and transferable rights](content/how-transfers-work/when-can-the-baker-spend-the-money.md), [computing](content/distributed-computing/can-a-different-provider-finish-the-job.md) or [storage](content/distributed-storage/will-the-archive-be-there-when-i-need-it.md). Compare [what these services share](content/understanding-networks/what-do-different-networks-need-to-share.md) and [when to change the arrangement](content/evidence-and-adoption/which-network-should-we-choose.md).
+
+The [ownership comparison](content/choosing-a-network/can-ownership-pay-for-more-ownership.md) tests whether passive returns can finance further acquisitions. The [network budget](content/web3-network-coins/can-a-coin-keep-the-service-running.md) and [worked loans](content/web3-network-coins/recommended-demurrage-implementation.md#can-two-losses-leave-a-gain) trace what suppliers, borrowers and the treasury keep. The [bakery comparison](content/evidence-and-adoption/a-decision-for-the-bakeries.md) tests five ways to pay per order and [five payment schedules](content/evidence-and-adoption/when-should-the-bakeries-pay.md) over four years.
 
 ## Editing
 
@@ -44,4 +46,4 @@ any external edits can be reviewed and reconciled with the Markdown source.
 
 ## Addresses
 
-The Web3 chapters retain their paths within the network sections. Before changing the host of a chapter, check links to the earlier Money address and the new address, including links to sections. Keep the earlier route available until the replacement works.
+The [layout settings](publishing/gitbook/layout.json) preserve the earlier group addresses for access, transfers and network coins. Pages that moved between groups can have a different address in the generated sites even where their source files have stayed in place. Check the exported navigation and links to sections before moving references from Money, especially the separate group for holding charges.

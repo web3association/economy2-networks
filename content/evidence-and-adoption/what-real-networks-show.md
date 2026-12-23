@@ -1,10 +1,33 @@
 ---
-description: "Trace a payment delay, a network restart, an order to exclude some banks, a loss of confidence in a token and a costly replacement to the decisions each can inform."
+description: "Trace cloud outages, lost access and interrupted payments to the decisions that could have limited the harm."
 ---
 
 # What happens when a network fails?
 
-A payment can fail because nobody processed it, the operator was told to refuse it or nobody would redeem what arrived. A replacement meant to prevent such failures can also cost years of work before it carries a single payment. Adding another operator can help with the first failure if the additional operator can continue independently. The others call for different evidence.
+A network can keep running while someone loses the ability to use it. Trace one missing result back to the first decision or service that prevented it. A second supplier helps only when it can act without the missing part.
+
+## Can a failure spread between independent suppliers?
+
+On 12 June 2025 a change to a quota policy spread to multiple Google Cloud regions. The regional services checking requests began to fail. In its [incident report](https://status.cloud.google.com/incidents/ow5i3PPK96RduMcb1SsW), Google describes how some customers also lost the monitoring they relied on to tell them what was happening.
+
+Suppose two firms offer the bakery the same forecast. Their machines are in different cities. If both firms need permission from the same failing service to start a new job, switching firms will do little. A reservation on an already running machine might work if its authorisation survives. A second reporting channel outside the affected service can tell Bob when to use that reservation. Paying for two idle machines would be wasteful if bypassing a single broken booking system solves the problem.
+
+That bakery example is hypothetical. The incident shows how a shared rule can interrupt services in different places. It gives no rate for [how often a replacement supplier would meet the bakery's deadline](../distributed-computing/can-a-different-provider-finish-the-job.md).
+
+## Can a nearby copy survive when a distant one fails?
+
+In [a separate incident reported in May 2024](https://cloud.google.com/blog/products/infrastructure/details-of-google-cloud-gcve-incident), a configuration error gave a customer's private cloud an unintended expiry date. It was deleted. Data backups kept in a different storage service in the same region survived. Restoring the applications, their access rules and the rest of the service took work over several days.
+
+Distance matters for a fire or flood. The authority to delete a copy matters for a mistaken instruction. A second copy nearby can survive that instruction if it has separate controls. Copies on other continents may all disappear if a single command can delete them. [Rehearse recovery](../distributed-storage/will-the-archive-be-there-when-i-need-it.md) with both failures separately. Check that protecting a copy from accidental deletion still lets the authorised person [end retention when required](../distributed-storage/can-i-afford-to-move-or-delete-my-records.md).
+
+## What if the old provider disappears before the move?
+
+Consider two further tests. Both are imagined failures. In each, compare a planned departure with an abrupt closure.
+
+* **A social host shuts down.** The bakery has exported every post. Its old host used to tell readers where to send replies. If only that host can announce a new address, an archive alone will not get tomorrow's reply through. Give the bakery a separately recoverable address and test whether an impostor can take it over. Check that a reader's earlier block still works [after the move](../social-media-networks/can-i-change-apps-and-keep-my-audience.md).
+* **A selling app closes.** The customer can show a receipt and the bank can confirm payment. The missing shop kept the only record of which parcel was returned. If the buyer's provider had acknowledged the return and reserved funds for refunds, it could resolve the complaint and recover its costs later. What was the price of that guarantee? Compare it with [the losses and work it prevents](../commerce-networks/who-refunds-the-buyer-when-an-order-fails.md).
+
+A second app can also fail to solve a payment problem. Nobody processed an instruction, the operator was told to refuse it or nobody would redeem what arrived. A proposed replacement can cost years of work before it carries a single payment. Each failure calls for different evidence.
 
 ## Can a working day end successfully after an outage?
 
@@ -38,7 +61,7 @@ The service itself kept working. What changed was who could use it. Belonging to
 
 Supporters see the reach of a shared service as its strength. One decision can put pressure on a government without the use of force. Critics see a dependency. Countries that had no say in the decision can be cut off by it, and others may expect the same treatment one day. Both views describe the same concentration of control.
 
-For a new network, list the governments able to instruct each operator, issuer and gateway. Then ask whether its users include people one of those governments may want to exclude. Connecting several services under different laws means no single government can close every route. It still gives each a veto over its own. An open network can keep recording transfers after one operator is told to stop, while an issuer or an exchange under orders can still refuse to pay out. [Whether a refusal is legitimate](../choosing-a-network/can-people-still-trade-when-a-provider-fails.md#when-is-a-refusal-legitimate) is a separate question from whether the network could resist it.
+For a new network, list the governments able to instruct each operator, issuer and gateway. Then ask whether its users include people one of those governments may want to exclude. Connections under different laws reduce the risk of a single order closing every route only if at least one route can operate independently. A single authority may still be able to reach an institution that every route needs. An open network can keep recording transfers after one operator is told to stop, while an issuer or an exchange under orders can still refuse to pay out. [Whether a refusal is legitimate](../choosing-a-network/can-people-still-trade-when-a-provider-fails.md#when-is-a-refusal-legitimate) is a separate question from whether the network could resist it.
 
 ## Can the record work while the payment asset fails?
 
@@ -65,4 +88,4 @@ The [Project Hamilton prototypes](../choosing-a-network/who-should-keep-the-reco
 | Charging holders keeps small payments affordable | Compare total user costs, entry and timely completion with subscriptions plus low fees, including people who leave | Recurring costs reappear in conversion terms or small traders lose their provider |
 | Treasury spending disperses control | Trace recipients, subsequent sales, delegation and the minimum coalition able to block entry before and after spending | The largest group receives more than it pays and becomes harder to replace |
 
-[Adoption figures and working services](what-working-networks-deliver.md) show what users can gain. These incidents identify failure mechanisms. They leave the relative frequency and the response to a new funding rule open. A service considering a change can start by [measuring its present performance and testing one proposed improvement](which-network-should-we-choose.md).
+[Adoption figures and working services](what-working-networks-deliver.md) show what users can gain. The incidents identify ways a service can fail. They leave the relative frequency and the response to a new funding rule open. Compare [how a new service could attract its first users](how-can-an-open-network-get-started.md) with [the best change to the existing one](which-network-should-we-choose.md).

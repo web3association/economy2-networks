@@ -1,10 +1,10 @@
 ---
-description: "How to pay for a launch, replace founders, check control and protect users if demand grows or declines."
+description: "Test whether a coin brings in independent operators, how they can stay after subsidies and what existing users can still claim."
 ---
 
-# How should the network develop?
+# How should a network with a coin develop?
 
-A new network can afford a generous service when a grant pays every bill. Its hardest decision may come two years before the grant runs out. Can it replace the subsidy without losing the customers and independent operators on whom it relies?
+A network can distribute thousands of coins and still depend on the same supplier for every job. [Once a coin has earned its place](role-and-necessity-of-the-network-coin.md), judge its distribution by the service people can obtain after the first subsidy ends. If it takes two years to recruit and pay a replacement, a three-year grant leaves just one year to decide how the service will continue.
 
 Genesis, growth and dispersion describe three problems. Genesis is the initial allocation of resources and authority. Growth tests whether more people will use and pay for the service as support is withdrawn. Dispersion is the effort to prevent lasting control by a few participants. It starts with the first allocation and may never be achieved. A small service can succeed indefinitely. A very large one may still rely on a founder's signature.
 
@@ -58,6 +58,14 @@ Before expanding an open network, show that independent operators can cover thei
 
 Higher activity can spread standing costs across more transfers. It also puts pressure on capacity and customer support. A growing business may submit one bundled payment for a hundred purchases. Another may split one handover across many instructions. Count completed trades, the cost per trade and the commitments customers renew at the unsubsidised price.
 
+**What does a launch reward buy?**
+
+Suppose a separate launch fund can spend 1,000 coins worth £1 each. A reward of 1% on 100,000 coins of eligible balances distributes all 1,000. A founder with 60,000 receives 600. The remaining 400 go to other holders. If the network needs buyers willing to hold coins while early suppliers sell, check how much extra buying the reward secures. Holders who would have kept their coins anyway can collect every payment.
+
+Alternatively offer 250 coins each for four suppliers to set up, accept a genuine customer and complete a handover from a rival. Check common ownership and shared facilities. Four new trading names on one operator's machines can leave the service dependent on its original supplier. Pay for a handover between genuinely independent providers if that is the missing benefit. If nobody can take the offered coins to a supplier, ask for the same bids in ordinary money.
+
+Now let a computing provider need £100 a month to stay and earn £80 from customers. At £1 a coin the launch reward covers twelve months of a £20 gap with £10 left. At 60p it covers seven and a half months. For a provider that must also spend £150 on setup, the reward at 60p covers setup alone. Agree an end date, obtain offers at the price customers will actually pay then and check whether a smaller service could support at least two independent providers. Do this before accepting contracts that run past that date.
+
 **When does the grant run out?**
 
 Suppose a £30,000 cash grant arrives before year one. The operators cost £10,000 a year. Start with a 10p fee paid entirely to the service, an annual capacity of 100,000 transfers and £5,000 of the grant reserved for closure. The figures are hypothetical and omit interest, inflation and collection costs.
@@ -107,7 +115,7 @@ Suppose a holder starts with 10,000 coins, receives a 2% return in coins and pay
 
 If the total stays at one million coins, the share falls from 1% to 0.9894%. Assume the 200 earned coins came from other users. A further 106 coins received for treasury work after collection would restore the original share. A holder able to buy replacements can also preserve it. If the supply changes, recalculate the share against the new total.
 
-For this sequence, a charge of 200 ÷ 10,200, about 1.96%, would exactly offset the 2% return in coin units. A charge of 2% on the opening 10,000 would also take 200. Neither rate stabilises purchasing power or limits a custodian's voting power. A high advertised yield may reward work or compensate for losses elsewhere. A large custodian might charge customers the full rate and retain a lower one for its pooled balance. Examine contracts, discounts and [where expenditure ends up](../choosing-a-network/who-pays-and-who-gains-control.md#who-ends-up-with-the-coins) before suggesting a higher general charge.
+For this sequence, a charge of 200 ÷ 10,200, about 1.96%, would exactly offset the 2% return in coin units. A charge of 2% on the opening 10,000 would also take 200. Neither rate stabilises purchasing power or limits a custodian's voting power. A high advertised yield may reward work or compensate for losses elsewhere. A large custodian might charge customers the full rate and retain a lower one for its pooled balance. Examine contracts, discounts and [where expenditure ends up](can-a-coin-keep-the-service-running.md#who-ends-up-with-the-coins) before suggesting a higher general charge.
 
 **Changing an inherited allocation**
 
@@ -124,6 +132,8 @@ If regular receipts exceed the operating bill, check the cost of restoring reser
 Suppose the 50,000 transfers now fall to 20,000 and only 60 customers will renew the £50 subscription. The service receives £2,000 + £3,000. Even £10,000 of available reserves above the exit fund buys only two years against a £5,000 annual gap. If moving everyone takes nine months and the gap accrues evenly, £3,750 of that £10,000 must cover trading while people move. Decide by month 15 at the latest, earlier if renewal is uncertain. Check whether smaller peak capacity can reduce costs, a neighbouring network can assume the work or shared settlement can replace the service entirely.
 
 If closure is best, stop selling access beyond the final date. Ring-fence outstanding claims, identify who owes redemption and who holds the records, honour or transfer existing contracts and provide a route for late disputes. Test migration with one customer whose payment is still pending. An empty transaction queue cannot establish that no claims remain.
+
+A storage contract paid in advance may run for years after the last new customer joins. Work out when providers can withdraw their deposits, who will fund the remaining copies and how customers can move records before access ends. Withdraw a requirement to buy coins for new work once an alternative works as well. Protect or settle outstanding commitments under the old terms before retiring the coin.
 
 ## Changing priorities over time
 

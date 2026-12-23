@@ -1,75 +1,53 @@
 ---
-description: "Work out what a baker can spend from a £2 sale, then compare ways to pay for the network and see who can end up owning it."
+description: "Follow a £2 loaf from the bakery's first announcement to the day it changes providers."
 ---
 
 # A simple worked example
 
-Alice buys a loaf from Bob for £2 at 7.55. Bob needs £2 for flour by eight. Assume the mill is next door, accepts pounds in cash or by bank transfer and has the flour ready.
+On Monday Bob tells his customers that the bakery will have twelve rye loaves for sale on Tuesday. Alice follows the bakery in one app and shops through another. She orders the last loaf for £2.
+
+By Friday Bob wants to leave the company that supplied his apps. It offers to send him a file of his posts, orders and receipts. What would he still need from it?
+
+## Will Alice hear from Bob again?
+
+Suppose 80 people have chosen to follow the bakery. Of those, 60 use the same app as Bob and 20 use another one. If Bob simply opens a fresh account elsewhere, all 80 may have to find him again. A list of names lets him send invitations. Each person must decide whether to accept.
+
+Now give the bakery an address that the two apps recognise. Bob signs in through his new app and publishes Wednesday's opening times. Alice's app can still find the announcement. If she has stopped following him in the meantime, that choice stands. Letting Bob change apps should preserve Alice's choice too.
+
+There is a harder case. Bob's old provider also runs the computer that stores his posts and tells other apps where to find them. If it closes tonight, [what else must Bob be able to move](../social-media-networks/can-i-change-apps-and-keep-my-audience.md)?
+
+## Who gets the last loaf?
+
+Two shops can show the same announcement to as many people as they like. They can also show the same loaf for sale. But suppose both take an order at 7.54. Only one buyer can collect it.
+
+Bob lets each shop ask the bakery to reserve the loaf. The bakery accepts Alice's request first and removes the last loaf from stock. The other shop receives a refusal before it takes money. If Alice's app loses the reply, it can check the original order number without ordering twice.
+
+The shops can choose different pictures, rank different products first and offer different delivery services. They need [one reliable answer about that loaf](../commerce-networks/can-one-listing-reach-many-shopfronts.md). Bob can supply it himself. Other shops need no access to his whole order book.
 
 ## Can Bob buy the flour?
 
-| Alice's payment | What Bob can use before eight | What he still needs |
-| --- | ---: | --- |
-| Two £1 coins handed over now | £2 | Nothing else |
-| Immediate bank credit with a 2p fee | £1.98 | 2p |
-| Card approval with payment tomorrow and no advance | £0 | £2 until tomorrow |
-| A promise to pay on Friday | £0 | £2 until Friday, or longer if Alice cannot pay |
+Alice pays £2 at 7.55. The mill next door will sell Bob flour for £2 before eight. Assume Bob has no other funds.
 
-Ignore the cost of baking the loaf and assume Bob has no other funds. In the last two cases the mill might let Bob take the flour and settle later. Who can pay the driver in the meantime? [Changing the payment method](../how-transfers-work/when-can-the-baker-spend-the-money.md) helps only if it changes what the right person can do in time.
-
-## What did Bob earn?
-
-Now Alice pays with two digital tokens. Their issuer promises to exchange each for £1. A separate network records the transfer and charges Bob 0.02 of its own coin for the work. A coin costs £1 today. Nobody promises to buy it for that price tomorrow. Ignore delays and exchange costs for now.
-
-| Account | Before the sale | After the sale |
+| What the payment service offers | What Bob can spend by eight | What he needs from elsewhere |
 | --- | ---: | ---: |
-| Alice's tokens | 2 | 0 |
-| Bob's tokens | 0 | 2 |
-| Bob's network coins | 10 | 9.98 |
-| Operator's network coins | 0 | 0.02 |
+| Immediate payment, no deduction | £2 | £0 |
+| Immediate payment with a 2p fee | £1.98 | 2p |
+| Approval now, money tomorrow | £0 | £2 |
 
-The issuer still owes £2 in total. The right to collect it has moved from Alice to Bob. The fee moved from Bob to the operator in a different asset.
+The first offer works if the mill accepts that form of payment. Bob could also agree to pay tomorrow. Then the mill is providing credit. Which is cheaper depends on what the mill has to pay today and [what the payment service guarantees](../how-transfers-work/when-can-the-baker-spend-the-money.md).
 
-If the issuer pays in full, replacing the 0.02 coin costs 2p and leaves Bob with £1.98. A cooperative that moved £2 between accounts and deducted 2p would leave him with the same amount. If the issuer can pay only 90p per token, Bob receives £1.80 and keeps £1.78 after the fee. A faster operator would not help if it relied on the [same issuer](../web3-networks/division-of-responsibilities.md).
+## Who will finish yesterday's work?
 
-## How can the network pay for its work?
+On Thursday Bob orders a forecast of how much to bake on Friday. The forecast needs his sales totals, which he can supply without naming Alice. He asks an independent firm to keep copies of his invoices as well.
 
-Suppose running the network costs £10,000 a year. It has 100 members who make 100,000 sales and hold one million coins between them. A 2p fee raises only £2,000. Here are three ways to cover the full cost, with Bob making 500 sales and keeping ten coins.
+The firm running the forecast stops work halfway through. Another can start again with the same totals and instructions. If the result comes [after the ovens are full](../distributed-computing/can-a-different-provider-finish-the-job.md), Bob has lost most of its value.
 
-| Source of the £10,000 | Calculation | What Bob pays in a year |
-| --- | --- | ---: |
-| A fee on every sale | 100,000 × 0.10 coin | 50 coins, or £50 |
-| Equal subscriptions | 100 members × £100 | £100 |
-| A charge of 1% a year on coins held | 1,000,000 × 1% | 0.1 coin, or 10p |
+The invoices can wait until next week. But when Alice disputes a second £2 entry, Bob must [recover the original order and its payment](../distributed-storage/will-the-archive-be-there-when-i-need-it.md). A list of file names will do him little good.
 
-The last charge is called **demurrage**. It looks cheapest for Bob because other people hold more coins for longer. A business keeping 2,000 coins for wages pays 20. If a wallet service holds coins on Bob's behalf, it may add the cost to his bill.
+## Would changing apps save Bob money?
 
-Each choice has a weakness. Change one thing at a time and see how much of the £10,000 is left.
+Suppose Bob pays 10p per completed order. A second app offers equivalent support for 6p. At 500 orders a year he could save 500 × 4p, or £20. Assume moving once costs him £15 in staff time. He gains £5 in the first year and £20 in each later year at the same volume.
 
-| What changes | Fee | Subscriptions | Holding charge |
-| --- | ---: | ---: | ---: |
-| Half the sales disappear | £5,000 | £10,000 | £10,000 |
-| The coin falls to 50p | £5,000 | £10,000 | £5,000 |
-| Half the members leave but the coins stay | £10,000 | £5,000 | £10,000 |
-| Half the coins qualify for a rate of 0.2% | £10,000 | £10,000 | £6,000 |
+Now let the old supplier control the only directory the new app can use to reach those buyers. It charges the new app 5p per order, which the app passes on. Bob would pay 11p, spending £5 more each year even before the £15 move. Both apps might follow the same published rules perfectly.
 
-The third row assumes the remaining members make all the sales. A fee quoted in pounds would survive the fall in the coin's price, but each sale would cost Bob twice as many coins. The [full comparison](../web3-network-coins/who-pays-under-holding-charges-and-transaction-fees.md) follows more kinds of user and combines the changes.
-
-## Who can buy more of the network?
-
-Now assume subscriptions pay every operating cost and Bob's customers pay in pounds. An operator still has to set aside coins to guarantee it will do the work. A family supplies 100 of them. Users pay enough in fees for the family to keep four coins a year after all costs. Assume it does no work, can withdraw immediately and bears negligible risk.
-
-| Annual charge on the opening balance | Coins after a year |
-| --- | ---: |
-| None | 104 |
-| 3% | 101 |
-| 5% | 99 |
-| 5%, with the coins left idle | 95 |
-
-At 3% the family still ends with more coins than it started with, for doing nothing. At 5% it slowly loses ground, though it does better than an owner who offers no service. [Follow this for twenty years](../choosing-a-network/can-ownership-pay-for-more-ownership.md) to see how the shares change.
-
-**Where do the collected coins go?**
-
-Suppose one owner has 400,000 of the million coins. A 1% charge takes 4,000 from that owner and 6,000 from everyone else. If all 10,000 go to other people for work, the owner is left with 396,000, or 39.6%. If the owner's firm wins 4,000 of them and keeps the lot, its share returns to 40%.
-
-A charge can stop coins from paying for more coins. It cannot stop the owner from [buying more with other income](../choosing-a-network/can-ownership-pay-for-more-ownership.md#what-can-a-holding-charge-not-stop) or winning the contracts it pays for. [Whether to charge](../web3-network-coins/the-case-for-demurrage.md) and [who awards the work](../governance-and-exit/who-can-change-the-rules.md) are separate decisions.
+If keeping the directory running really costs 5p per order and that work was absent from the 6p offer, Bob may have been getting a good deal. If the owner can do it for 1p and [charges only rivals the extra 4p](../choosing-a-network/who-should-own-the-network.md#could-the-owner-afford-its-own-access-price), cutting the access price to 1p brings the new app's total to 7p. At 500 orders the 3p saving covers exactly the £15 move in year one and saves £15 a year thereafter. To decide, follow the cost of doing the work and who controls the price.

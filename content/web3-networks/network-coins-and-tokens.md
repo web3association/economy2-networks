@@ -35,6 +35,19 @@ A different approach is to deploy a program that keeps balances. [Ethereum's ERC
 
 A standard facility reduces the work each issuer must repeat. A separate program gives an issuer scope to add features such as a membership test or a holding charge. That flexibility introduces another set of rules to examine, including any power to replace the program.
 
+## What has the bakery bought?
+
+Imagine four offers from companies selling computing time. Each displays a balance of ten units.
+
+| Balance | What spending a unit obtains | What if the company closes? |
+| --- | --- | --- |
+| The network's own coin | Whatever providers offer in exchange, plus any uses under the protocol | The bakery may still pay another firm if it controls the coins and others accept them |
+| A transferable token issued on an existing network | The rights the issuer promises to whoever holds the token | Transfers can continue after the issuer stops supplying the service |
+| Ten prepaid credits with a company | One standard hour per credit under that company's terms | A replacement provider needs to agree to honour the unused credits |
+| Ten confirmed bookings | A specified machine at a particular time on each booking | The customer needs replacement capacity or a remedy for a missed booking |
+
+The last two promises could be recorded as tokens or kept in ordinary accounts. A credit that buys any spare hour can be worth little at five in the morning if every suitable machine is booked. The company that sold a confirmed booking owes something more specific. Ask whether another operator accepts the obligation, who pays it and whether the bakery can recover its place in time.
+
 ## Fungible and non-fungible tokens
 
 Units are **fungible** when one can substitute for another on the same terms. A general admission ticket can be interchangeable with another ticket for the same performance yet admit only one person. Divisibility is a separate property.
@@ -75,7 +88,7 @@ An upward deviation needs a route in the other direction. If traders can obtain 
 
 ## What can holders recover in a rush to redeem?
 
-When a provider issues its own claim payable at face value on demand, keep the whole amount in accessible settlement money, separate from loans, investments and the provider's own assets. [Reconcile charges on the backing and the claim](../web3-network-coins/recommended-demurrage-implementation.md#what-backs-a-payment-balance). Providers can compete to offer accounts and payments. They can finance loans separately with committed funds. The cost is losing a source of finance that borrowers may rely on. Arrange replacement commitments before conversion and honour loans already made.
+When a provider issues its own claim payable at face value on demand, keep the whole amount in accessible settlement money, separate from loans, investments and the provider's own assets. [Check which payment balances need that backing](../how-transfers-work/when-can-the-baker-spend-the-money.md#what-backs-a-payment-balance) and [count the charge on a custodial balance once](../web3-network-coins/recommended-demurrage-implementation.md#what-backs-a-payment-balance). Providers can compete to offer accounts and payments. They can finance loans separately with committed funds. The cost is losing a source of finance that borrowers may rely on. Arrange replacement commitments before conversion and honour loans already made.
 
 A wallet that merely instructs a bank to pay from Bob's existing account has issued no extra promise to redeem. Bob still relies on the bank and any protection for its deposits. If the wallet instead owes Bob £100 whatever happens to the bank, ask what it has set aside and how he can reach it when the bank cannot pay.
 

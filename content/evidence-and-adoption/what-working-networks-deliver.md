@@ -1,8 +1,52 @@
 ---
-description: "Compare prices, coverage, access and usable payments as providers connect, compete and admit new users."
+description: "Compare contact between readers, access to customers, usable payments, completed jobs and recovered files."
 ---
 
 # What do working networks deliver?
+
+The bakery gains little from a network with a million customers if none of its customers can reach it. To compare two arrangements, start with the same people trying to do the same thing. Count who gets through, on what terms and how the result changes when the provider changes.
+
+| What is often counted | What would tell the bakery more? | Who might disappear from the count? |
+| --- | --- | --- |
+| Followers transferred | People who chose to keep following and can receive the next post | Readers whose app could not process the move |
+| Sellers listed | Orders fulfilled, paid for and still profitable after returns | Sellers who could not afford delivery or advertising |
+| Payments processed | Customers able to complete a purchase and sellers able to spend the proceeds by the deadline | Anyone refused before submitting a payment |
+| Machines available | Accepted jobs completed on time per pound spent, including retries | Customers with sensitive work or uncommon equipment needs |
+| Data stored | Complete archives recovered and usable by the promised time at the agreed price | Customers priced out of a full restore |
+
+## Who benefits when social networks connect?
+
+A reader can follow a bakery on another server and later lose that connection because the two servers stop exchanging messages. Does cutting the link make the community safer? It can reduce unwanted contact while disrupting entirely welcome conversations.
+
+[A study of 214 decisions to cut connections](https://arxiv.org/pdf/2404.02109) between January 2021 and August 2022 examined 661 accounts that had previously communicated across the affected boundaries. Comparing them with similar accounts, the researchers estimated that people on the blocked side posted less. They found no clear corresponding effect on the toxicity of the messages people posted.
+
+The comparison concerns accounts with prior contact. It cannot tell us how many people who usually read silently avoided abusive messages. Nor does a fall in posts distinguish a person discouraged from speaking from one who continued the conversation elsewhere. For [a choice about moderation](../social-media-networks/who-decides-what-people-see.md), measure harmful exposure, lost wanted contact and the time it takes to resolve mistakes as well as changes in posting.
+
+## Could sellers reach buyers without surrendering the shopfront?
+
+An integrated marketplace can change its rules while retaining one checkout and guarantee. The [European Commission's account of Amazon's 2022 commitments](https://ec.europa.eu/commission/presscorner/api/files/document/print/da/speech_22_7850/SPEECH_22_7850_EN.pdf) describes limits on using non-public seller data in retail decisions, equal treatment in selecting the featured offer and a second offer where price or delivery differs sufficiently. A seller could benefit from fairer placement even if every customer stayed with the same marketplace. A new shopping app would still need an independent way to reach those sellers.
+
+India's Open Network for Digital Commerce (ONDC) addresses the second problem by linking [seller applications](https://www.ondc.org/pages/seller-network-participants.html) with independent [buyer applications](https://www.ondc.org/pages/buyer-network-participants.html). India's [Ministry of Commerce and Industry](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2204664&lang=8&reg=20) reported over 116,000 live retail sellers on 9 December 2025. It also describes support for businesses entering the market. This establishes participation at scale. It leaves open how many sellers won repeat business through a second app and whether they earned more after support ended.
+
+Suppose a shop keeps £1.20 per order after all costs on one marketplace. A second route cuts commissions by 30p but adds 20p of support and delivery work. The shop keeps £1.30. If sales fall from 100 to 90 because customers lose a valued guarantee, £117 replaces £120. It needs at least 93 orders to do better, since 92 × £1.30 is £119.60. If the original 100 buyers can stay and the new route attracts extra custom, the calculation changes again. Subtract any extra standing cost of running both shops and count buyers switching between them only once.
+
+Compare a change in [who can list](../commerce-networks/can-one-listing-reach-many-shopfronts.md) with a change in how offers are ranked on the existing service. Track the same sellers, including those who withdraw, through changes in discounts, delivery terms and complaints. A fall in charges might pass to buyers, accrue to sellers or fund the next intermediary.
+
+## Can people share machines without a common marketplace?
+
+In [November 2010](https://home.cern/the-lhc-enters-a-new-phase/) CERN reported that the Worldwide Large Hadron Collider Computing Grid handled over a million jobs a day across more than 140 independent centres in 34 countries. Participating institutions [pledge capacity](https://wlcg.web.cern.ch/reporting/) for computing and storage. This is a working alternative to paying each supplier for each job. Institutions with a continuing common purpose can agree in advance who will stand ready.
+
+A bakery cannot assume that those institutions would accept its forecast. A market where [providers bid for a lease](https://akash.network/docs/learn/core-concepts/providers-leases/) addresses a different problem, finding a willing supplier for a customer outside the group. A bid tells us what capacity might cost. Compare [the cost of getting the result](../distributed-computing/what-computing-work-should-earn-a-payment.md) after data transfer, checks, missed deadlines and idle reserved capacity. Repeat the comparison for a year of predictable work and for a single busy morning.
+
+## Can a storage reward buy reliable retrieval?
+
+In September 2024 [Filecoin reported](https://filecoin.io/blog/filecoin-news-94) that more than 60 providers exceeded 90% successful retrieval of public data in Spark's measurements. In May none had crossed that threshold. The report links the improvement to efforts to use retrieval results in decisions about allocating storage incentives.
+
+That is a count of providers above a threshold. It gives neither the chance of recovering a particular customer's files nor the proportion of all stored data that could be recovered quickly. The tested providers, their software and the mix of requests could have changed. The figures alone cannot isolate the effect of a financial incentive. Compare the same providers and requests either side of a rule change with similar providers whose rewards were unaffected.
+
+Suppose ten files are needed to reconstruct the bakery's records and a first request for each succeeds independently 95% of the time. The chance of getting all ten on the first attempt is 0.95 multiplied by itself ten times, about 60%. This illustration uses invented probabilities. A shared outage invalidates the independence assumption. More time for retries can improve the result. Pay attention to [complete restores by the deadline](../distributed-storage/will-the-archive-be-there-when-i-need-it.md).
+
+## Who keeps a saving on payments?
 
 A cheaper way to accept payments is valuable to a shop. It might mean that the service uses fewer resources, that another party now pays or that a rival has forced the operator to accept a smaller margin. Those explanations point to different reforms. We can put some limits on each by looking at working services.
 

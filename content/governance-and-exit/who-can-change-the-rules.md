@@ -25,6 +25,21 @@ A supplier risks losing money if the network admits members who cannot pay. A sh
 
 A contract with a single operator can provide stronger accountability than a formally open vote if an independent party can order performance. Conversely, where the authority itself is excluding a group, putting a second committee under that authority leaves the original problem in place.
 
+## Who decides whether a service can connect?
+
+Consider a proposed change to the [public protocol](../understanding-networks/what-should-a-public-protocol-guarantee.md). Every shop must now be able to acknowledge an order within one second. The largest operator already offers this service. A village shop normally takes three seconds and promises collection tomorrow. Where could it challenge the rule?
+
+| Decision | Reason to give someone the job | How that person could obstruct a rival | A way to challenge it |
+| --- | --- | --- | --- |
+| Maintain the standard | Keep the meaning of an accepted order consistent | Require every supplier to adopt a feature only one firm sells | Give applicants and customers a right to propose an alternative and receive a reasoned decision |
+| Certify compatibility | Save each shop from checking every partner | Delay a rival's tests or charge it more for the same assessment | Publish test cases, fees and deadlines and recognise independent assessors who pass the same checks |
+| Run the directory or gateway | Keep addresses current and orders moving | Ignore a certificate or put rivals at the back of the queue | Compare actual connections and waiting times and authorise a replacement to enforce a ruling |
+| Hear appeals | Resolve disputes even when the parties refuse to cooperate | Depend on the supplier under review for the next appointment | Protect funding during the term, disclose conflicts and allow a separate body to replace a conflicted reviewer |
+
+One second might matter when two buyers are competing for the last loaf. A customer placing tomorrow's order may prefer a wider choice of shops. A smaller provider could propose a separate class of orders with a longer wait advertised before purchase. If the short deadline prevents conflicting sales, require a demonstration that the alternative does too. Measure completed sales and mistaken confirmations, including orders lost when slower providers disappear.
+
+For a small group, four permanent bodies could cost more than the service. Members could adopt published rules, run each other's tests and appoint an outside reviewer only on a challenge. If every large provider uses the same consultant to write the standard, conduct the tests and select the reviewer, four separate names would offer little extra protection. Publish who appoints, pays and can remove each decision maker.
+
 ## Who can get a decision carried out?
 
 Follow the proposed fee from the first request to the first bill. Who can put an alternative on the agenda? Who controls the figures used to judge it? Who changes the software, who actually collects the fee and who can order a refund? A vote to admit a rival achieves little if the operator alone can issue the credentials needed to trade.
@@ -41,7 +56,7 @@ Changing the threshold redistributes the power to act and the power to prevent a
 
 [A study of voting in three Ethereum applications](https://www.sciencedirect.com/science/article/pii/S2096720924000216) found that on 1 March 2022 the eight largest delegate addresses in Compound together held over half the delegated voting power. The corresponding numbers were eleven in Uniswap and eighteen in the Ethereum Name Service. These are votes over the applications. They give no such authority over Ethereum itself.
 
-How often did large voters want a different result? For each proposal the researchers grouped the largest delegates accounting for at least 90% of voting rights and compared their votes with the rest. The two groups favoured different outcomes on just six of 84 Compound proposals. Shared interests could explain agreement. So could a reluctance to put forward proposals expected to fail. Ballots alone cannot distinguish those explanations.
+How often did large voters want a different result? For each proposal the researchers [grouped the largest delegates accounting for at least 90% of voting rights](https://tik-db.ee.ethz.ch/file/50acff05a942df61096c150a44f79dda/Decentralized_Governance.pdf#page=9) and compared their votes with the rest. The two groups favoured different outcomes on just six of 84 Compound proposals. Shared interests could explain agreement. So could a reluctance to put forward proposals expected to fail. Ballots alone cannot distinguish those explanations.
 
 Publish the smallest groups able to pass and block a decision, the alternatives refused a vote and the outcomes of challenges. Count addresses and estimate independent decision-makers separately. One owner can use many addresses and a custodian can act for many owners. Where control is uncertain, show how much the result depends on who can direct those votes.
 
@@ -57,15 +72,15 @@ Suppose a firm offers to operate all five gateways for £7,500 a year. Two indep
 
 An independent second supplier may also make future bids cheaper by keeping a rival able to take over. A third firm maintained solely on paper adds little. Require a live handover of a small share of business. Test whether it can expand in time. Separate evaluation of bids from authorisation of payment and publish common ownership, subcontracting and reasons for exceptions. Allow losing bidders to challenge an award without disclosing customer records.
 
-Separate questions remain about [who retains payments after the treasury spends](../choosing-a-network/who-pays-and-who-gains-control.md#who-ends-up-with-the-coins) and who can decide the next award. A supplier can dominate operations without holding many coins. A large holder can lose influence over procurement without selling any.
+Separate questions remain about [who retains payments after the treasury spends](../web3-network-coins/can-a-coin-keep-the-service-running.md#who-ends-up-with-the-coins) and who can decide the next award. A supplier can dominate operations without holding many coins. A large holder can lose influence over procurement without selling any.
+
+## What if the replacement needs the old operator's consent?
 
 Suppose members vote to replace the directory operator. The old operator hands over a list of names. It alone can approve a new connection and it still receives every access fee. Ask the successor to admit a rival, apply a correction and collect the next fee without the previous operator's permission. Give any affected customer a way to contest a mistaken move.
 
 Agree who can recognise the result and carry out those steps before granting the contract. Separate payment for work already done from permission to decide future admissions. Where an independent body can enforce the handover in time, a single supplier may remain the cheapest arrangement. Otherwise keep the necessary records and power to recognise a successor outside that supplier's exclusive control.
 
-## What if the replacement needs the old operator's consent?
-
-A vote to replace a supplier has little force if that supplier alone can change the directory, pay the successful bidder or transfer the open complaints. Test the powers together. [Replace the largest operator](what-if-the-largest-operator-leaves.md) during a dispute over fees. Ask the rival that won the appeal to accept a payment from an existing customer on the first morning.
+[Replace the largest operator](what-if-the-largest-operator-leaves.md) during a dispute over fees. On the first morning, pay the successful bidder, transfer the open complaints and ask the rival that won the appeal to accept a payment from an existing customer.
 
 A substitute that needs the same owner's credit or software licence may change little. Follow [what owners can acquire with recurring income](../choosing-a-network/can-ownership-pay-for-more-ownership.md) and disclose common interests among lenders, bidders and reviewers. Require a decision maker without an interest in the award and a means to carry out an adverse ruling.
 

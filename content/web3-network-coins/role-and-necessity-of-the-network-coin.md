@@ -10,6 +10,22 @@ A [network coin](../web3-networks/network-coins-and-tokens.md) is a unit the pro
 
 Start with a service that people need. Decide [who should keep its record](../choosing-a-network/who-should-keep-the-record.md) before choosing how to pay them. An existing network might already do the work. An application using it can pay its fees without creating another coin.
 
+## What would fail if the coin disappeared?
+
+Keep the same operators, rights to join, records and service standards. Pay in existing money, replace the coin deposit with a refundable bond and give users a choice of payment providers. Which promise can the network no longer keep?
+
+* A [social network](../social-media-networks/who-pays-to-keep-the-social-network-open.md) can carry a post between independent hosts paid by their customers. If only one dealer supplies a coin required for delivery, that dealer could block a post by refusing to sell. If funding a common directory is the only gap, compare pooled purchases of that service.
+* A [marketplace](../commerce-networks/who-refunds-the-buyer-when-an-order-fails.md) might keep a seller's deposit to cover refunds. If an independent custodian can settle claims under the agreed rules and a second can replace it, a deposit in the buyer's currency avoids needing to sell a volatile asset precisely when an order fails.
+* A payment network that admits competing operators may still depend on one institution to settle their earnings. If that institution can prevent a rival from earning at all, a coin that operators can obtain and spend without it can change who is able to offer a service. Test the same option using an existing network's coin first.
+
+**Can independent providers enforce their bargain?**
+
+Suppose several services will pay any provider that meets a public test for keeping a copy of an archive. Each provider must post a deposit and can lose it for failing specified checks. If a consortium of incumbent hosts must approve each deposit and payment, it can exclude a cheaper supplier without ever challenging its results.
+
+A shared ledger could accept a newcomer's deposit, check the agreed evidence, credit the reward and enforce a loss without asking those hosts. With a native coin the protocol itself can settle payment and enforce the deposit. This removes the need to get a separate issuer to honour either decision. This case is strongest where suitable existing assets share that veto, participants can actually obtain and use the coin independently and suppliers have no control over who may submit evidence. A common buyer purchasing capacity under open tender or a contract on an existing network might deliver all three benefits at lower cost.
+
+[Filecoin's design for provider commitments](https://spec.filecoin.io/systems/filecoin_mining/miner_collaterals/) puts both an initial pledge and some rewards at risk. [Akash describes providers committing its coin during active bids and leases](https://akash.network/docs/learn/core-concepts/providers-leases/). These are ways to tie a balance to a supplier's undertaking. Neither tells us how much protection a particular customer can obtain, whether another asset would work as well or how to settle a disagreement over [the quality of a computing result](../distributed-computing/what-computing-work-should-earn-a-payment.md).
+
 ## The role of the network coin
 
 Five decisions often get bundled together. Separating them makes it possible to replace one arrangement without losing the others.

@@ -1,9 +1,41 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1260" height="312" viewBox="0 0 1260 312" role="img" aria-labelledby="title desc">
-<title id="title">One payment, three decisions</title><desc id="desc">The operator records a transfer, the issuer redeems the claim and a separate budget pays for the network.</desc>
-<rect width="1260" height="312" rx="22" fill="#102e34"/>
-<g font-family="Helvetica Neue,Arial,sans-serif">
-<g stroke="#6fafa0" stroke-width="3" fill="none"><path d="M273 158 H345 M345 65 V248 M345 65 H402 M345 158 H402 M345 248 H402"/></g>
-<g fill="#adedd5"><circle cx="345" cy="158" r="7"/><circle cx="402" cy="65" r="6"/><circle cx="402" cy="158" r="6"/><circle cx="402" cy="248" r="6"/></g>
-<g fill="#eafbf6"><text x="56" y="147" font-size="87" font-weight="650">£2</text><text x="58" y="195" font-size="29">One sale</text></g>
-<g font-size="27" fill="#9ddec4" font-weight="600"><text x="431" y="74">Operators</text><text x="431" y="167">Issuer</text><text x="431" y="258">Funding</text></g>
-<g font-size="30" fill="#f7fffe"><text x="630" y="75">Who records the transfer?</text><text x="630" y="168">Who owes the baker £2?</text><text x="630" y="259">Who keeps the service running?</text></g></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 434" width="1200" height="434" role="img" aria-labelledby="title desc">
+  <title id="title">One bakery, five networks</title>
+  <desc id="desc">The bakery reaches readers through social media, takes orders through shops and receives payments. It also hires computing capacity to forecast demand and stores the records of its sales.</desc>
+  <rect width="1200" height="434" rx="22" fill="#102e34"/>
+  <g stroke="#689c97" stroke-width="3" fill="none">
+    <path d="M292 217H433M387 217V75Q387 57 405 57H433M387 137H433M387 217V359Q387 377 405 377H433M387 297H433"/>
+  </g>
+  <g fill="none" stroke="#9ee9cb" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M80 151l21-44h142l21 44zM80 151v10a23 23 0 0 0 46 0v-10 10a23 23 0 0 0 46 0v-10 10a23 23 0 0 0 46 0v-10 10a23 23 0 0 0 46 0v-10M126 151l9-44m37 44v-44m46 44-9-44"/>
+    <path d="M92 184v89h160v-89M84 273h176M114 273v-67h40v67M175 206h57v44h-57z"/>
+    <path stroke="#f4cd88" d="M187 237c-4-9 8-21 18-21s15 6 15 12-9 11-19 11c-7 0-10 0-14-2zm13-19 5 7m5-8 4 6"/>
+  </g>
+  <g fill="#1d484b" stroke="#83cbb6" stroke-width="2">
+    <circle cx="465" cy="57" r="31"/><circle cx="465" cy="137" r="31"/><circle cx="465" cy="217" r="31"/><circle cx="465" cy="297" r="31"/><circle cx="465" cy="377" r="31"/>
+  </g>
+  <g fill="none" stroke="#b7f6da" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M451 44h28q3 0 3 3v16q0 3-3 3h-14l-11 8v-8h-3q-3 0-3-3V47q0-3 3-3zM456 52h18m-18 7h11"/>
+    <path d="M448 130h34l-3 19h-28zM455 130l6-10m14 10-6-10m-10 17v5m12-5v5"/>
+    <path d="M455 279v6m10-6v6m10-6v6m-20 24v6m10-6v6m10-6v6m-28-28h6m-6 10h6m-6 10h6m24-20h6m-6 10h6m-6 10h6M453 285h24v24h-24zM461 293h8v8h-8z"/>
+    <ellipse cx="465" cy="367" rx="15" ry="6"/>
+    <path d="M450 367v20c0 8 30 8 30 0v-20m-30 10c0 8 30 8 30 0"/>
+  </g>
+  <g font-family="Helvetica Neue,Arial,sans-serif" font-size="33" font-weight="600">
+    <text x="172" y="330" text-anchor="middle" fill="#f4faf5" font-size="40">Bakery</text>
+    <text x="465" y="229" text-anchor="middle" fill="#b7f6da">£</text>
+    <g fill="#a9ebcf">
+      <text x="524" y="68">Social media</text>
+      <text x="524" y="148">Commerce</text>
+      <text x="524" y="228">Payments</text>
+      <text x="524" y="308">Computing</text>
+      <text x="524" y="388">Storage</text>
+    </g>
+    <g fill="#f4faf5" font-weight="400">
+      <text x="790" y="68">Reach readers</text>
+      <text x="790" y="148">Take orders</text>
+      <text x="790" y="228">Receive money</text>
+      <text x="790" y="308">Forecast demand</text>
+      <text x="790" y="388">Keep records</text>
+    </g>
+  </g>
+</svg>
