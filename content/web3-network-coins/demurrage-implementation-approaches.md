@@ -33,9 +33,9 @@ Holders outside the contract keep the same number of coins unless another rule c
 
 Rewards based on transaction counts can pay the same person to move coins back and forth. Paying for deposits in a market can attract liquidity that disappears before buyers arrive. A payment for successful conversion under specified conditions is easier to evaluate, though a supplier might still select only the easiest orders. Include refusals, stressed periods and independent test orders.
 
-## Periodic network coin tax
+## Periodic holding charge
 
-A recurring percentage deduction on balances is also called demurrage or a holding charge. The term "network coin tax" here describes a network rule. It leaves open who approves it, who gets the proceeds and whether any public authority has a claim on them.
+A recurring percentage deduction on balances is called demurrage or a holding charge (sometimes described in older drafts as a "network coin tax", though it is a protocol rule rather than a government levy and leaves open who approves it and who receives the proceeds). Distinguish it from **state rent**—a cost-reflective recurring fee per byte of persistent ledger storage regardless of balance value—and from **capped continuous issuance** to the treasury, which reproduces the same ownership-share transfer on non-money network coins without breaking balance-invariant smart contracts.
 
 **Proportional treatment**
 
@@ -83,7 +83,7 @@ A network can calculate charges when an account is next used. That saves repeate
 
 One way to do this at scale is to keep a running total for all accounts on the same effective rate. In the mill example the network can reduce that total from 1,000 to 1,000 × √0.97 at six months and credit the difference to the treasury in one operation. A transfer within the group leaves the total intact. A payment into or out of the group changes the amount subject to the next reduction. Store the last update time for each account so the wallet can work out its part of the total on demand.
 
-Reconcile the example at year end. With no further payments the two accounts have 970 and the treasury has 30. If the treasury pays out its first six months' receipts immediately to another charged account, the balance subject to the next deduction returns to 1,000. The second collection is again about 15.11. Using unrounded amounts, annual receipts are now 2 × 1,000 × (1 − √0.97), about 30.23. The supplier also pays on what it received. Account for these payments, changes of rate and rounding before treating the treasury credit as spendable. A discrepancy of less than one small unit per wallet can still add up across millions of wallets.
+Reconcile the example at year end. With no further payments the two accounts have 970 and the treasury has 30. If the treasury pays out its first six months' receipts immediately to another charged account, the balance subject to the next deduction returns to 1,000. The second collection is again about 15.11. Using unrounded amounts, annual receipts are now 2 × 1,000 × (1 − √0.97), about 30.23—and under continuous block-by-block spending, receipts approach 1,000 × (−ln 0.97), about 30.46 (or about 51.29 at a 5% effective rate). The supplier also pays on what it received. Note also that once a network introduces multiple discount tiers, mid-period rate changes, paused disputed accounts or UTXO-style accounting, a single running total breaks down and requires per-tier decay indices and bespoke contract support—a major practical reason why capped continuous issuance is simpler for non-money network coins. Account for these payments, changes of rate and rounding before treating the treasury credit as spendable. A discrepancy of less than one small unit per wallet can still add up across millions of wallets.
 
 **Removing collected coins from supply**
 

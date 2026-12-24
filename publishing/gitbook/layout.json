@@ -1,8 +1,4 @@
 {
-  "embeds": [
-    "https://docs.google.com/spreadsheets/d/18uxCbSpag4xotIpxdNlbZk4fKwn_1rIwg65Pod3__xs/edit?gid=0#gid=0",
-    "https://docs.google.com/spreadsheets/d/1M6G4NXRzf_ECmqUrcjCrB5RITkoSHTgsB55l8L3w6ZY/edit?usp=sharing"
-  ],
   "spaceBefore": {
     "resources/sources-and-further-reading.md": [
       "[**"

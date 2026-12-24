@@ -33,6 +33,15 @@ Suppose Bob still has access to his old account. In [Mastodon's migration proced
 
 Now close the original host without warning. Bob can no longer send that instruction. The [AT Protocol migration guide](https://atproto.com/guides/account-migration) describes a different possibility. If Bob already has independent authority to update where his account is hosted, he can point the same identity at a willing replacement. He still needs a copy of his records and media to restore old material. [Services that distribute posts](https://atproto.com/specs/account) decide independently which accounts they carry.
 
+Different open protocols trade off hostile-exit portability, key recovery, discovery costs and private communication differently:
+
+| Protocol family | How identity works | What survives a hostile host closure? | Main trade-off |
+| --- | --- | --- | --- |
+| ActivityPub (e.g. Mastodon) | Tied to a server domain | Only an exported archive; automatic follower migration needs the old host's cooperation | Strong local server autonomy, but fragmented global replies and fragile hostile exit |
+| AT Protocol (e.g. Bluesky) | Portable decentralised identifier (DID) pointing to a data host | Identity, follower graph and signed post repository can move if Bob controls his recovery key | Full-network relays and app views are costly to run and tend to re-centralise; public-only repositories |
+| Nostr | Cryptographic keypair published across independent relays | Posts and audience survive as long as any relay carries Bob's signed events | Trivial multi-homing, but a lost or stolen key cannot be rotated and spam pushes relays towards paid access |
+| Federated encrypted messaging (e.g. Matrix) | Server-hosted account with end-to-end encrypted rooms | Room history survives on other members' servers if they remain online | Suited to private communities, not public global discovery |
+
 For a bakery, even an ordinary web address it controls can help. It can publish a new contact there and ask customers to check it. That may suffice for a village shop. A writer whose readers follow thousands of accounts could lose years of work if every reader had to discover the change independently.
 
 ## Who authorises a move when the old host is gone?

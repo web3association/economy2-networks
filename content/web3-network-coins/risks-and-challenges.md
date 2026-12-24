@@ -50,7 +50,7 @@ A person expecting a fixed balance may reasonably dispute a deduction. Show accr
 
 Suppose one million coins at £1 face a simple 1% charge. Receipts initially buy £10,000 of work. Raise the rate to 1.25%. With no exemptions, the break-even sale price is £10,000 ÷ 12,500 = 80p. If the treasury can sell only at 70p on average, receipts are £8,750. Even if the price holds at £1, an exemption for one fifth of the stock leaves 1.25% on 800,000, just 10,000 coins. Any price fall would then reduce purchasing power below the starting figure.
 
-These are sensitivity tests. Price movements can reflect wider demand or a loss of confidence unrelated to the charge. Compare firm bids, actual sales, changes in eligibility and alternative networks over the same period. Include operators who leave before bills fall due. A cheaper coin can reduce what it costs to acquire voting or validation power where enough is for sale. Check who can obtain that power at the relevant scale.
+These are sensitivity tests. Price movements can reflect wider demand or a loss of confidence unrelated to the charge. Compare firm bids, actual sales, changes in eligibility and alternative networks over the same period. Include operators who leave before bills fall due. A cheaper coin also cuts the pound value of staked collateral protecting a self-secured proof-of-stake network: if demurrage compresses staked market value far below the value of external tokens, stablecoins and bridges secured on the ledger, corrupting consensus can become profitable even if the attacker's stake is slashed—the [security-budget versus velocity trilemma](responsibilities-goals-and-constraints.md#how-much-independence-does-committed-stake-buy). Check who can obtain consensus or voting power at the relevant scale.
 
 **Who can use a reduction?**
 
@@ -75,6 +75,14 @@ A wrapper issues a receipt for coins under its control. Deposit 1,000 and issue 
 A receipt promising a fixed **share** of the pool avoids that particular race. Each of 1,000 receipts for an equal share now redeems for 970 ÷ 1,000 = 0.97 coin. A market can trade receipts in fixed numbers if it updates the price per receipt. A lender still valuing each at one coin overstates the collateral. A bridge can lock coins on one network and issue receipts on another. If the link fails, can both sides still calculate the same redemption value? If they cannot, limit new promises until the backing can be checked.
 
 If a provider issues 2,000 claims against the same 1,000 coins, the underlying bill is still 30. The volume of claims traded can grow much faster than the charged stock. Directly charging claims too would require authority over issuers, rules for crediting what was collected already and a decision about identical claims issued elsewhere. Compare restricting the guarantee to what the provider can honour. No extra rule on the coin can establish what a separate issuer owns.
+
+**Custodial and synthetic evasion**
+
+Two market workarounds can erode a holding charge while concentrating control. First, speculators can hold full price exposure to the coin through **off-chain synthetic derivatives** (such as stablecoin-margined perpetual futures or contracts for difference) without holding a single on-chain coin or paying the treasury. Second, centralised exchanges can pool user coins, subsidise the holding charge out of trading spreads or lending income and advertise **"0% holding-charge accounts"**—pulling retail users out of self-custody into centralised custodians and undermining decentralisation.
+
+**Tax, accounting and regulatory friction**
+
+Real-world tax and accounting rules add practical friction rarely visible in protocol diagrams. Under UK, US and EU tax regimes, swapping out of a floating network coin and back in to avoid a holding charge typically triggers a taxable capital-gains disposal and cost-basis tracking on every trade. Continuous balance decay also creates accounting ambiguity for businesses reconciling ledgers and determining whether continuous coin shrinkage counts as a deductible business expense or a capital loss. Meanwhile, custodians promising fixed par redemption or networks distributing fee shares to coin voters can trigger banking, e-money or securities regulation. Price these compliance burdens explicitly alongside the protocol tariff.
 
 **Contracts that expect an unchanged balance**
 

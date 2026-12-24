@@ -10,7 +10,7 @@ Find a group that already needs to deal with one another. Identify the missing c
 
 ## Can the first participants afford to wait?
 
-Return to [the mill and five bakeries](../understanding-networks/why-does-a-network-become-more-valuable.md#who-will-move-first). Each bakery places 1,000 orders a year. The new provider charges the mill 4p per order instead of 10p. While both accounts are needed the mill pays another £100 a year in staff time. One bakery has joined. A second can save £25 in work at an annual cost of £10, but only if the mill also joins.
+Return to [the mill and five bakeries](../understanding-networks/why-does-a-network-become-more-valuable.md#who-will-move-first) (the earlier 1,000-order-per-bakery scenario rather than the 2,000-order four-year supply contract). Each bakery places 1,000 orders a year. The new provider charges the mill 4p per order instead of 10p. While both accounts are needed the mill pays another £100 a year in staff time. One bakery has joined. A second can save £25 in work at an annual cost of £10, but only if the mill also joins.
 
 Give the mill and the second bakery an agreement that takes effect when both accept. The mill saves 2,000 × 6p less £100, or £20 a year. The bakery saves £15. Now suppose the bakery has to spend £45 once to adapt its till. It expects only two more years at its present premises. Ignore interest for this example.
 
@@ -23,6 +23,10 @@ Give the mill and the second bakery an agreement that takes effect when both acc
 Coordinating a date solved one problem. Sharing the installation cost solved another. The mill could pay between £15 and £40 without either party losing. At either end someone is indifferent, so a small risk of delay could still put them off. If the till costs £75, their £70 saving cannot cover it. A third customer, a cheaper connection or a longer commitment would need to change the figures.
 
 The £25 is a gain to these two participants. Some of the saving is lost fee income elsewhere. Before contributing public money, count the work saved, extra equipment, consequences for customers left behind and any reduction in the cost of the old service. A grant can decide who pays. It cannot make an extra hour of work disappear.
+
+Also test two forces that change this calculation in practice: **incumbent countermeasures** and **cheaper software integration**. An established provider rarely sits still—it can offer targeted loyalty rebates tied to exclusivity, bundle till hardware or working-capital credit, throttle external bridges or offer to buy the challenger. Conversely, as [superintelligence lowers the cost of adapting tills and running parallel accounts](../choosing-a-network/what-could-superintelligence-change.md#does-cheap-switching-end-the-advantage-of-size), smaller groups can cross the switching threshold sooner whenever access remains open.
+
+Real launches show five distinct cold-start patterns: **regulatory mandates** that force incumbents to connect together (Brazil's Pix, EU SEPA Instant, UK Open Banking); **niche or single-player utility** where a tool pays for itself before network effects arrive (email, or dollar stablecoins in high-inflation corridors); **crisis-driven migration waves** (such as users leaving X for Bluesky); **subsidy-funded surges** that contract when support tapers (ONDC retail orders and Web3 liquidity mining); and **slow voluntary launches** when incumbents keep their existing customers (US FedNow). Match the launch strategy to the actual barrier rather than assuming subsidies alone create durable adoption.
 
 ## Which route gives people a reason to join?
 

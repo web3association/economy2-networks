@@ -21,7 +21,13 @@ Start with no unpaid orders. Count one invoice each time a bakery settles. Bill 
 | Each every seven working days, staggered | 719 | £18,400 | £31,638 |
 | Each every ten working days, staggered | 504 | £24,000 | £30,720 |
 
-For every row add £1,200 for the change, four years of £4,800 for eligibility checks, matching deliveries, default cover and a second route, £10 per invoice and four years at 5.5% of peak credit. Ignore discounting and assume the lender's price includes final collection. A lender charging for daily borrowing would need the daily amounts instead. With a constant five-day cycle, spreading payments across the week reduces the peak but leaves average borrowing across a full cycle unchanged.
+For every row add £1,200 for the change, four years of £4,800 for eligibility checks, matching deliveries, default cover and a second route, £10 per invoice and four years at 5.5% of peak credit. Ignore discounting and assume the lender's price includes final collection.
+
+Check three crucial sensitivities before relying on these totals:
+
+* **Revolving credit priced on daily drawn balances:** Real commercial credit lines typically charge a small commitment fee on undrawn capacity (say 0.5% a year) plus interest (5.5%) only on the **average daily balance actually drawn**. Because staggering weekdays leaves average borrowing unchanged (about £12,000 across the cycle), the four-year cost of All on Friday drops to £33,200 and One each weekday drops to £33,076.80—shrinking the four-year saving from £1,720 to just **£123.20** (£30.80 a year). Staggering then mainly helps meet a hard credit ceiling rather than saving large sums of interest.
+* **Lower automated invoice fees:** The table prices each weekly bank settlement at £10 even though matching and dispute handling are already paid separately. If automated bank settlement costs **£1 per invoice** instead of £10 (keeping 5.5% peak credit), four-year totals reverse completely: One each weekday wins at **£24,044**, ahead of seven days (£25,167), All on Friday (£25,800) and ten days (£26,184).
+* **Offsetting working-capital gain for the bakeries:** Moving from instant payment to five- or ten-day credit transfers working capital from the mill to the five bakeries. Counting 100% of the mill's borrowing cost while counting 0% of the bakeries' avoided overdrafts or deposit interest overstates the group's true net cost—for example, if bakeries earn or save 4% on £20,000 of extra cash held during a five-day delay, they gain £3,200 over four years, cutting the group's net delay cost from £4,400 to £1,200 and overturning the per-order preference even when lost fees are replaced.
 
 ## Why might a longer wait cost less?
 
@@ -86,9 +92,9 @@ If payments run five working days late, the alternative needs £39,200 of credit
 
 ## Which schedule should they choose?
 
-**With timely payment and £20,000 of credit, ask for the alternating schedule first.** Use it if the extra work, risk and cost of the smaller credit margin are worth less than the saving. If only fixed intervals are on offer, the staggered seven-day cycle costs least among the options that fit. It costs £31,638 over four years and needs £18,400 of credit at its peak, inside the lender's £20,000 limit. If the group has to replace the network's lost fees the cost rises to £35,566.10, still below £36,800.
+**With timely payment, £10 invoices and a hard £20,000 peak credit line priced on the limit, the staggered seven-day cycle costs least among regular schedules** (£31,638 over four years, or £35,566.10 if the group replaces lost network fees). The alternating seven-and-eight-day pattern saves a further £304 over four years on £4 million of flour (0.0076%), so use it only as a sensitivity check unless extra administration, bank-holiday clashes and the tighter £800 credit margin cost less than £76 a year. Under realistic **£1 automated invoice fees**, staggered weekly settlement (£24,044) wins cleanly instead.
 
-**Keep paying per order with the fallback, at £36,800, if bills are likely to run five working days late** and either of two things is true. The lender will not go beyond £20,000, when even the lowest weekly credit requirement reaches £32,000. Or the group must replace the lost fees, when every delayed schedule here costs more than the fallback. At £38,400 of credit without those extra fees, seven days still saves £762.
+**Keep paying per order with the fallback, at £36,800, if bills are likely to run five working days late** and either of two things is true: the lender will not go beyond £20,000 (when even staggered weekly peak credit reaches £32,000), or the group must replace lost fees and the bakeries' offsetting working-capital savings do not cover the gap. At £38,400 of credit without those extra fees, seven days still saves £762.
 
 A lender willing to provide £24,000 would make the ten-day cycle cheaper for groups that pay on time, at £30,720. Let a bakery without a payment record start by paying per order and join the cycle once it has one. Repeat the comparison if the price of credit, the number of orders or the cost of an invoice changes.
 

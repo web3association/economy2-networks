@@ -28,7 +28,9 @@ Now put the £9,000 of outgoing instructions in the morning and the £8,000 of i
 
 | Arrangement | Who waits or supplies funds? | What can go wrong? |
 | --- | --- | --- |
-| Settle each instruction first | The sender supplies funds throughout the day | The mill waits if the settlement service closes or runs short of capacity |
+| 24/7 prefunded real-time settlement | Each cooperative keeps funds ready in a shared settlement account before sending | Ties up intraday liquidity; a small cooperative can run short during a morning surge |
+| Settle each instruction first (scheduled hours) | The sender supplies funds throughout the day | The mill waits if the settlement service closes or runs short of capacity |
+| Frequent intraday batching with liquidity-saving offsets | Cooperatives offset matching payments several times a day | Smaller exposure than end-of-day netting, but still requires cover between cycles |
 | Advance against a deposit | The paying cooperative sets aside funds in advance | A £3,000 deposit leaves £6,000 exposed at noon unless someone limits the advances |
 | Limit the outstanding amount to £3,000 | Later customers wait until funds arrive or the cooperative adds cover | £6,000 of morning business may miss its deadline |
 | Guarantee the excess | A guarantor promises to cover up to £6,000 beyond the deposit | Several members may call on the same guarantor at once |
@@ -39,9 +41,11 @@ The calculation assumes the deposit is accessible on failure, the agreement perm
 
 With six providers, a separate two-way connection for each pair means 6 × 5 ÷ 2 = 15 connections. Ten providers require 45. One shared service with ten connections can do the routing. At £1,000 per connection each year, it saves £35,000 before paying for the shared service, any backup and the work of agreeing the rules.
 
-If common software cuts the cost per direct connection to £200, 45 direct connections cost £9,000. Ten connections at the same new price now leave only £7,000 for the shared service before its cost advantage disappears. At £12,000 for that service and its backup, the first comparison favours the hub and the second favours direct exchange. These figures assume every pair needs to exchange payments and each connection costs the same to maintain. A small provider may instead buy access through an existing member. Count the new dependence on that member.
+If common software cuts the cost per direct connection to £200, 45 direct connections cost £9,000. Ten connections at the same new price now leave only £7,000 for the shared service before its cost advantage disappears. At £12,000 for that service and its backup, the first comparison favours the hub and the second favours direct exchange. These figures assume every pair needs to exchange payments and each connection costs the same to maintain. Separate **technical routing** from **legal governance**: even when direct messaging is cheap, ten providers still struggle to negotiate and update 45 bilateral liability, dispute and settlement contracts, which is why interoperable systems usually combine direct or hub routing with one **multilateral rulebook**. A small provider may instead buy access through an existing member. Count the new dependence on that member.
 
-The [BIS Innovation Hub's 2024 Nexus design](https://www.bis.org/publications/nexus-enabling-instant-cross-border-payments) sets out how domestic instant payment systems could connect under common rules. It addresses oversight, revenue and operations alongside technical compatibility. The design supports treating interconnection as a serious option. It supplies no estimate of the costs for these cooperatives.
+The [BIS Innovation Hub's 2024 Nexus design](https://www.bis.org/publications/nexus-enabling-instant-cross-border-payments) sets out how domestic instant payment systems could connect across borders under common rules. Crossing jurisdictions adds currency conversion, differing finality laws and separate sanctions regimes on top of domestic routing. Nexus addresses oversight, revenue and operations alongside technical compatibility. The design supports treating interconnection as a serious option. It supplies no estimate of the costs for these domestic cooperatives.
+
+Interoperability also introduces a real trade-off in **fraud detection**. One integrated platform sees both buyer and seller histories across every transaction and can spot coordinated scams quickly. Separate providers see only their own customers unless they share risk signals under strict privacy limits—a design tension to weigh alongside the benefits of switching.
 
 ## Can all five bakeries pay after the mill moves?
 

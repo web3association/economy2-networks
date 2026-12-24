@@ -14,7 +14,7 @@ A network can use its coin to price a request, reward an operator, require a dep
 
 | Use | Who needs the coin? | What happens if a participant sells? |
 | --- | --- | --- |
-| Paying for a transfer | A sender, recipient or sponsor | If the fee goes to an operator who sells it, the next fee payer can buy the same coin. Destroying the fee removes that possibility |
+| Paying for a transfer | A sender, recipient or sponsor | If the fee goes to an operator who sells it, the next fee payer can buy the same coin. Destroying the fee removes those specific coins from circulation |
 | Paying an operator | Whoever supplies the reward, unless the protocol creates new coins | The operator may need to sell immediately to pay bills |
 | Staking | A participant who commits coins under the rules for maintaining the record | The participant may have to wait to withdraw or give up future rewards |
 | Voting by holdings | Someone seeking influence under that voting rule | Whether influence moves with the coin depends on when votes are counted and what authority has been delegated |
@@ -88,7 +88,9 @@ An upward deviation needs a route in the other direction. If traders can obtain 
 
 ## What can holders recover in a rush to redeem?
 
-When a provider issues its own claim payable at face value on demand, keep the whole amount in accessible settlement money, separate from loans, investments and the provider's own assets. [Check which payment balances need that backing](../how-transfers-work/when-can-the-baker-spend-the-money.md#what-backs-a-payment-balance) and [count the charge on a custodial balance once](../web3-network-coins/recommended-demurrage-implementation.md#what-backs-a-payment-balance). Providers can compete to offer accounts and payments. They can finance loans separately with committed funds. The cost is losing a source of finance that borrowers may rely on. Arrange replacement commitments before conversion and honour loans already made.
+When a provider issues its own claim payable at face value on demand, keep the whole amount in accessible settlement money, separate from loans, investments and the provider's own assets. [Check which payment balances need that backing](../how-transfers-work/when-can-the-baker-spend-the-money.md#what-backs-a-payment-balance) and [count the charge on a custodial balance once](../web3-network-coins/recommended-demurrage-implementation.md#what-backs-a-payment-balance). Providers can compete to offer accounts and payments. They can finance loans separately with committed funds.
+
+In practice, non-bank issuers face a sharp institutional bottleneck: truly risk-free settlement money means **central-bank reserves**, yet central banks rarely grant master accounts to private stablecoin issuers. Issuers must therefore choose between **uninsured commercial-bank cash deposits** (exposed to bank failure) and **segregated short-term sovereign bills or overnight repo** (insulated from commercial-bank failure and earning interest that pays issuer operating costs, at the price of minor settlement friction when markets close). Under 0%-yield narrow reserves, users must instead pay explicit account or transfer fees. Arrange replacement commitments before conversion and honour loans already made.
 
 A wallet that merely instructs a bank to pay from Bob's existing account has issued no extra promise to redeem. Bob still relies on the bank and any protection for its deposits. If the wallet instead owes Bob £100 whatever happens to the bank, ask what it has set aside and how he can reach it when the bank cannot pay.
 
@@ -102,7 +104,7 @@ Eligibility matters too. Under [Circle's USDC terms for holders outside the Euro
 
 In a [2023 study of 68 stablecoins](https://www.bis.org/publications/paper-141-will-real-stablecoin-please-stand-up), researchers at the Bank for International Settlements found that every one departed from its target at some point in their observations. The size and duration of the departure matter to a trader.
 
-[Federal Reserve researchers](https://www.federalreserve.gov/econres/notes/feds-notes/in-the-shadow-of-bank-run-lessons-from-the-silicon-valley-bank-failure-and-its-impact-on-stablecoins-20251217.html) report that USDC traded as low as 86 cents during the [March 2023 bank disruption](../evidence-and-adoption/what-real-networks-show.md#can-the-record-work-while-the-payment-asset-fails) and recovered to a dollar when redemptions resumed. A holder selling 100 at that low would have obtained 86 US dollars before costs. That calculation tells us neither how many holders had to sell nor what a future issuer will pay.
+[Federal Reserve researchers](https://www.federalreserve.gov/econres/notes/feds-notes/in-the-shadow-of-bank-run-lessons-from-the-silicon-valley-bank-failure-and-its-impact-on-stablecoins-20251217.html) report that USDC traded as low as 86 cents during the [March 2023 bank disruption](../evidence-and-adoption/what-real-networks-show.md#can-the-record-work-while-the-payment-asset-fails) and recovered to a dollar when US regulators backstopped Silicon Valley Bank's uninsured deposits and redemptions resumed. Notice the distinction from the fire-sale illustration above: USDC did not depeg because Circle had to dump illiquid investments (its ~80% short-term US Treasury bills stayed liquid and intact), but because 3.3 billion US dollars of its **cash reserves** sat as uninsured deposits inside a failing commercial bank. A holder selling 100 at that low would have obtained 86 US dollars before costs. That calculation tells us neither how many holders had to sell nor what a future issuer will pay.
 
 ## Network coins and tokens as money
 

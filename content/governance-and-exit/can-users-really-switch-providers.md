@@ -29,7 +29,7 @@ For a first transfer to a replacement address, let the sender check the destinat
 
 Bob could give every customer his new details. He would have to keep the old account working until the last customer made the change. A service that redirects incoming payments can spare him that wait. It needs authority to act on his request and a way to correct a mistaken redirection. If providers are obliged to cooperate and can be held to that obligation, this can be enough.
 
-The [UK Current Account Switch Service dashboard](https://www.currentaccountswitch.co.uk/media/verb2etj/cass-dashboard-q3-2026.pdf) reports 411,384 switches in the third quarter of 2026, with 99% completed within seven working days. By then it had redirected 201.1 million payments since launch. These figures show that providers can coordinate a move on a large scale. They tell us little about people who could not open a replacement account or what would happen if the old provider disappeared.
+The [UK Current Account Switch Service dashboard](https://www.currentaccountswitch.co.uk/media/verb2etj/cass-dashboard-q3-2026.pdf) reports 411,384 switches in the third quarter of 2026, with 99% completed within seven working days. By then it had redirected 201.1 million payments since launch. That reliability rests on two institutional foundations: regulatory participation requirements across banks and the bank-funded Current Account Switch Guarantee, which automatically reimburses customers for any interest or charges caused by a switching error. These figures show that providers can coordinate a move on a large scale. They tell us little about people who could not open a replacement account or what would happen if the old provider disappeared.
 
 ## Which claims survive the move?
 
@@ -62,7 +62,7 @@ Suppose Bob saves £15 a month with the new provider. Set-up costs £60. He need
 
 A shared transfer service that removes three hours of work and the interruption for £30 would reduce the cost to £60 + £20 + £30 = £110. The saving now covers the cost in month eight. Ask whether the fee is available to a one-person business, how a customer without a smartphone moves and who assists a person who cannot read an automated notice.
 
-Bob could also keep both providers. If the old service costs £5 a month to retain, he saves £10 a month while it remains open. With the original £140 set-up and labour bill and no interruption, he breaks even in month fourteen. Keeping a second route may be worthwhile sooner if it protects a valuable order. It offers little protection when both providers depend on the same directory and that directory has failed.
+Bob could also keep both providers. If he keeps the old service for just a two-month overlap at £5 a month (£10 extra) while checking that every customer has moved, he avoids the £120 interruption and recovers his £150 total switching cost in month ten. Keeping both providers permanently at £5 a month instead reduces his monthly saving to £10, pushing break-even to month fourteen—still worthwhile if a second route protects a valuable order. Watch for commercial barriers designed to defeat multi-homing, such as exclusivity clauses, price-parity rules that forbid offering lower prices on a rival app or retroactive volume rebates that penalise splitting orders. A second route also offers little protection when both providers depend on the same directory and that directory has failed.
 
 ## How can a network demonstrate a working exit?
 
@@ -79,6 +79,8 @@ Now let the operator of the directory leave at the same time as the sponsor of t
 Pay for another team only where staff time limits the move. Otherwise expand the shared service or agree a temporary route for the affected payments. Test the transfer of a refund and a contested balance for each customer group. A transfer that works for ordinary accounts can still leave the most disputed cases with the provider that failed.
 
 ## Who pays up to the moment of transfer?
+
+Some open networks fund operations or curb passive accumulation through a recurring holding charge (demurrage) on balances of their native coin. On such a network, switching wallet providers should neither double-charge the customer nor let repeated transfers dodge the fee.
 
 A wallet holds 1,000 coins for a customer. Under a simple 2% annual charge it owes ten after half a year. Transfer the remaining 990 with a receipt identifying the settlement time. On identical terms, another half year on 990 costs 9.90. The customer keeps 980.10. A single annual deduction on 1,000 would have left 980. Repeatedly switching providers should confer no advantage.
 

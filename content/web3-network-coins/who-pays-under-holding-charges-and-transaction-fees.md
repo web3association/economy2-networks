@@ -52,10 +52,10 @@ If customers can use a subscribing business without joining, the frequent user's
 
 A network can vary the subscription by the size of the business it serves. In its [2023 tariff decision](https://www.bankofengland.co.uk/paper/2023/rtgs-chaps-tariff-consultation-response), the Bank of England aimed to recover half the cost of CHAPS through a participation fee based on the value each direct participant had sent over an earlier 12-month period. The other half would come from a charge per payment. Using past business lets each participant know the fixed bill in advance. It can leave a shrinking business paying for last year's scale. CHAPS has identifiable participants. An open network would also have to decide how to charge a newcomer or a firm moving transfers to a new account.
 
-The [European Central Bank's July 2026 pricing guide](https://www.ecb.europa.eu/paym/target/coco/shared/docs/ecb.pricingcoco_target_2026_v3.0.en.pdf) gives a bank with one settlement account a choice. Under the payment order fees in section 3.2, option A costs €400 a month plus 80 cents per order. Option B costs €5,000 plus 60 cents for each of the first 10,000 orders, then 50 cents for each of the next 25,000.
+The [European Central Bank's July 2026 pricing guide](https://www.ecb.europa.eu/paym/target/coco/shared/docs/ecb.pricingcoco_target_2026_v3.0.en.pdf) gives a bank with one settlement account a choice. Under the payment order fees in section 3.2, option A costs €400 a month plus 80 cents per order. Option B costs €5,000 a month plus 60 cents for each of the first 10,000 orders in the month, then 50 cents for each of the next 25,000.
 
-* At 10,000 orders, A costs €8,400 and B costs €11,000.
-* At 20,000 orders, A costs €16,400 and B costs €5,000 + €6,000 + €5,000 = €16,000.
+* At 10,000 orders a month, A costs €8,400 and B costs €11,000.
+* At 20,000 orders a month, A costs €16,400 and B costs €5,000 + €6,000 + €5,000 = €16,000.
 
 If the two banks can each choose a plan, together they pay €24,400 for these orders. Applying A to both would have yielded €24,800 and applying B to both €27,000. The published schedule lets us calculate the incentives. Estimating actual revenue requires the distribution of orders across accounts and the applicable billing groups.
 
@@ -85,17 +85,18 @@ How much of the advantage comes from choosing pounds? At 50,000 transfers a fee 
 
 ## Explore other rates and ownership outcomes
 
-The first spreadsheet below uses US dollars. Its opening example assumes 1,000 nodes, each a computer running the network software, at 1,000 dollars per node per year. To raise one million dollars at two cents per transaction requires 50 million transactions, or ten per user for five million users. With ten million chargeable coins at 100 dollars each, a 0.1% charge would meet the same bill if the whole stock qualified and sales realised the quoted price.
+Using the same £10,000 annual budget, 100,000 transfers and one million chargeable coins at £1 each, vary the holding charge rate alongside the transfer fee needed to close the budget before discounts or selling costs:
 
-For the smaller network above, multiply one million chargeable coins by the rate and by the realised price per coin. At £1, 0.1% raises £1,000 and 1% raises £10,000 before discounts or costs. To cover £10,000 using the 0.1% charge, add 9p per transfer at 100,000 transfers. No rate here estimates what holders would accept.
+| Annual holding charge | Receipts from 1 million coins at £1 | Remaining gap for 100,000 transfers | Required transfer fee | Annual bill for bakery (2,000 coins, 50 transfers) | Annual bill for frequent user (20 coins, 200 transfers) |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| 0.0% | £0 | £10,000 | 10p | £5.00 | £20.00 |
+| 0.1% | £1,000 | £9,000 | 9p | £6.50 | £18.02 |
+| 0.5% | £5,000 | £5,000 | 5p | £12.50 | £10.10 |
+| 1.0% | £10,000 | £0 | 0p | £20.00 | £0.20 |
 
-[Open the comparison spreadsheet](https://docs.google.com/spreadsheets/d/18uxCbSpag4xotIpxdNlbZk4fKwn_1rIwg65Pod3__xs/edit?gid=0#gid=0)
+No rate here predicts what holders will accept once prices and wallet behaviour respond. Separate the number of coins held, their quoted value in pounds and the owner's share of total supply.
 
-The second spreadsheet explores returns and appreciation. Distinguish the number of coins, their purchasing power and the owner's share of the stock. In the second sheet's low scenario, start with one million coins at one US dollar each. The 0.5% deduction takes 5,000 coins. A 0.1% return on the remaining 995,000 adds 995. That leaves 995,995 coins and costs 4,005 dollars to restore the original balance at that price. Without a top-up, multiply again by 0.995 × 1.001 to reach about 992,006 coins after year two. At 1.01 dollars each, those coins are worth about 1,001,926 dollars. The owner has fewer coins and more dollars of quoted value. Finding the change in ownership share also requires the total supply in each year.
-
-For a separate calculation, let a holder start with 1,000 coins, earn 4% in coins from another holder and then pay 5% on the whole balance. The result is 1,000 × 1.04 × 0.95 = 988 coins. If both percentages apply only to the opening balance, the result is 990. State the order and the base.
-
-[Open the comparison spreadsheet](https://docs.google.com/spreadsheets/d/1M6G4NXRzf_ECmqUrcjCrB5RITkoSHTgsB55l8L3w6ZY/edit?usp=sharing)
+Let a holder start with 1,000 coins, earn 4% in coins from another holder and then pay 5% on the whole balance. The result is 1,000 × 1.04 × 0.95 = 988 coins. If both percentages apply only to the opening balance, the result is 990. State the order and the base.
 
 At £1.10 a coin the 988 are worth £1,086.80. Against a fixed stock of one million the owner's share falls from 0.1% to 0.0988%, despite gaining value in pounds. If the return comes from new issuance, include the new units in the denominator. If the owner also earns a treasury contract, include its receipts and the costs of doing the work.
 

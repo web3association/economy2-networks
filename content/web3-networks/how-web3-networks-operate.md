@@ -31,7 +31,7 @@ A request can fail before it reaches the network, wait for space, fail a validit
 
 ## Wallets and authorisation
 
-A wallet lets someone inspect a balance and authorise instructions. In a simple arrangement, whoever controls the credentials for an address can authorise transfers under the asset's rules. Alice can keep the credentials herself, entrust them to a provider or use an arrangement that needs more than one approval.
+A wallet lets someone inspect a balance and authorise instructions. Most open ledgers use **public-key cryptography**: Alice keeps a secret **private key** that produces a verifiable **digital signature**, while anyone can check that signature against her public address without ever learning the secret key. Alice can keep the key herself, entrust it to a provider or use a programmable wallet that requires more than one approval—or issues scoped **session keys** with spending caps for [automated agents](../governance-and-exit/can-i-stop-every-agent-and-still-buy-directly.md) that her root key can revoke immediately.
 
 Suppose Alice needs her own approval and that of a second signer. That can prevent an unauthorised payment if one signer is compromised. It also lets either signer block every payment. Requiring two of three approvals can tolerate the absence of one person. It gives any two acting together the capacity to act against the third. Two devices managed by the same firm may give one firm both approvals.
 
@@ -39,7 +39,7 @@ A valid authorisation proves only what the rule checks. A transaction can satisf
 
 ## What if every operator agrees and Alice still disputes the payment?
 
-Return to the loaf. Everyone agrees that Bob received the two tokens. Alice says she never approved that instruction. Suppose the usual digital check no longer establishes who sent it. A thousand copies of the transfer preserve what the network accepted. None supplies a second account of what Alice agreed to.
+Return to the loaf. Everyone agrees that Bob received the two tokens. Alice says she never approved that instruction. Suppose the usual digital signature check no longer establishes who sent it—whether because someone stole her private key or because a deeper cryptographic failure broke signatures across the network. A thousand copies of the transfer preserve what the network accepted. None supplies a second account of what Alice agreed to.
 
 Three questions can have different answers. Did the network agree on a history? Did the person entitled to spend approve this transfer? Does anyone owe a remedy? Waiting for more confirmations may resolve a disagreement over the first question while doing nothing about the other two.
 
@@ -76,7 +76,7 @@ Requiring every shop to store every past transaction can make independent verifi
 **Consensus** gives participants a way to settle on a history. In a group of known institutions, membership can determine who participates. An open network needs some other basis for allocating influence. Giving every new account a vote would allow one participant to create more votes simply by opening more accounts.
 
 * In [Bitcoin's proof-of-work design](https://bitcoin.org/bitcoin.pdf), participants choose between valid competing histories by the accumulated computational work behind them. Producing that work consumes resources. A recipient gains confidence as more work builds on the block containing the payment, under assumptions about how much work follows the rules and how proposals reach participants.
-* In [Ethereum's proof-of-stake design](https://ethereum.org/developers/docs/consensus-mechanisms/pos/), validators commit the network coin and vote on checkpoints in the history. Finality depends on votes representing at least two-thirds of the relevant stake across checkpoints. Specified conflicting votes put committed funds at risk. A transfer can appear in a block before that block becomes final.
+* In [Ethereum's proof-of-stake design](https://ethereum.org/developers/docs/consensus-mechanisms/pos/), validators commit the network coin and vote on periodic **checkpoints** (agreed milestone blocks) in the history. Finality depends on votes representing at least two-thirds of the relevant stake across checkpoints. Specified conflicting votes put committed funds at risk. A transfer can appear in a block before that block becomes final.
 
 Each design places weight on a resource that can be concentrated or delegated. Work requires equipment and energy. Stake requires access to capital. Both can allow participants to pool their resources and employ the same operator. Count who actually directs the activity and how readily those supplying resources can switch.
 
@@ -114,7 +114,7 @@ A network therefore needs both **safety**, so participants avoid incompatible se
 
 Imagine the mill offers its final sack for £20. Two bakeries offer to buy. Whoever can determine which order goes first can favour a customer, seek a priority payment or buy the sack on its own account. Every instruction could be valid. [Ethereum's discussion of value from transaction ordering](https://ethereum.org/developers/docs/mev/) explains how the opportunity can arise on a programmable network.
 
-A rule that awards the sack to the highest bidder favours willingness and ability to pay. A draw among eligible orders received in the same interval can protect smaller buyers but requires a way to prevent one buyer entering many times. A queue based on arrival at a designated server gives that server power over timing. Choose the allocation rule to match the purpose of the sale. Check who can omit an order before the rule applies.
+A rule that awards the sack to the highest bidder favours willingness and ability to pay. A draw among eligible orders received in the same interval can protect smaller buyers but requires a way to prevent one buyer entering many times. A queue based on arrival at a designated server gives that server power over timing. Choose the allocation rule to match the purpose of the sale. Check who can omit an order before the rule applies—modern open protocols counter single-proposer censorship with **forced inclusion lists** (requiring block builders to include valid pending transactions) and encrypted transaction pools that hide order details until sequencing is fixed.
 
 ## Incentivising node operation
 
@@ -143,7 +143,9 @@ At twelve sales the saving over separate payments is 24p − 4p = 20p. At twenty
 A **rollup** processes transactions together and submits batches to an underlying blockchain for settlement. The service that orders them, often called a **sequencer**, can tell Bob quickly that it has included his payment. He needs to know what happens if that service stops before publishing the batch.
 
 * In an [optimistic rollup](https://ethereum.org/developers/docs/scaling/optimistic-rollups/), the proposed result stands unless successfully challenged within a set period. Someone needs the data, time and incentive to check it. A withdrawal to the underlying network may have to wait through that period.
-* A [rollup using validity proofs](https://ethereum.org/developers/docs/scaling/zk-rollups/) supplies evidence that the underlying network checks before accepting the result. This can remove the wait for challenges. Producing the evidence and getting it accepted still take time and money.
+* A [rollup using validity proofs](https://ethereum.org/developers/docs/scaling/zk-rollups/) supplies a compact cryptographic proof (vastly cheaper to verify than re-running every transaction) that the underlying network checks before accepting the result. This can remove the wait for challenges. Producing the proof and getting it accepted still take time and money.
+
+Check two further dependencies before trusting a rollup: **data availability** and **upgrade keys**. If transaction data are published to the underlying ledger, users can reconstruct balances and force an exit even if the sequencer vanishes; if data sit off-chain (a *validium*), withholding them can trap funds despite validity proofs. Likewise, many live rollups retain upgradeable bridge contracts controlled by a small security council—so check whether an admin committee can still change the rules faster than users can withdraw.
 
 Compare both with an intermediary that keeps a private record and settles only its net obligations. Publishing data and checking batches can justify the extra cost where customers would otherwise lose access to their balances. Ask who can submit a delayed payment, obtain the records, complete a withdrawal and change the rules for doing so. A separate dealer offering immediate cash takes on some of that delay for a price.
 

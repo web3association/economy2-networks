@@ -78,6 +78,10 @@ What matters to the operator is the price at the time of payment. A schedule iss
 
 A forecast that transfers will grow by 10% gives little reason to issue 10% more coins. The same user might rely on a wallet that replenishes its balance after every transaction. [Average inventories can shrink as traffic increases](stable-demand-incentives-and-network-effects/README.md#transaction-demand-is-short-term-demand).
 
+**Burn-and-mint equilibrium**
+
+Several service networks (including wireless and computing markets) pair a fiat-priced tariff with **burn-and-mint equilibrium (BME)**. Users burn enough network coins at the current exchange rate to buy non-transferable usage credits priced in pounds or dollars (say 10p per transfer), while the protocol mints a governed periodic emission to reward verified operators. When real usage fees burned match minted rewards, supply stabilises while users enjoy predictable fiat fees. The design still carries two sharp risks: it relies on reliable price oracles to convert burned coins into credits, and if usage falls below the fixed minting schedule, net supply expands while prices drop—potentially triggering a downward spiral in operator pay unless minting caps or adjusts downwards cleanly.
+
 ## Can holders direct issuance towards useful work?
 
 Stellar once authorised new lumens at an annual rate of 1%. Account holders could nominate a recipient, with votes weighted by their balances. Eligible recipients needed support from at least 0.05% of the supply. The [Stellar Development Foundation's proposal to end issuance](https://stellar.org/blog/foundation-news/our-proposal-to-disable-inflation) explains why a vote intended to support development also encouraged holders to pool their votes and divide the proceeds among themselves.

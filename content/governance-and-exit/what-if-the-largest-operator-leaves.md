@@ -14,10 +14,12 @@ Before awarding the contract, give a replacement the limited authority it will n
 
 | Task | What has to exist before the dispute? | How to test it without the departing operator |
 | --- | --- | --- |
-| Keep taking orders | An up-to-date independent record of valid addresses, outstanding orders and cancellations | Accept a payment sent to an old address and match a late reply to one order |
+| Keep taking orders | An up-to-date independent record of valid addresses, open-source or escrowed software, separate domain control and cancellations | Accept a payment sent to an old address and match a late reply to one order |
 | Connect the rival | An enforceable decision and a directory that other providers will recognise | Have an existing customer pay the rival and collect a refund without changing provider |
 | Hear complaints | Independent case records, contact routes and a reviewer able to order a remedy | Move a disputed fee and an unresolved refund without disclosing unrelated payments |
-| Pay for the change | Funds accessible without the departing firm's signature or software | Pay the interim team, reimburse a customer and show what remains for others |
+| Pay for the change | Bankruptcy-remote, ring-fenced funds accessible without the departing firm's signature or software | Pay the interim team, reimburse a customer and show what remains for others |
+
+In real operator failures, legal freezes often block handovers faster than missing servers: an insolvency administrator can freeze accounts, domains and proprietary code while staff with undocumented operational knowledge leave. Hold continuity reserves in bankruptcy-remote accounts outside the departing operator's estate, keep domain registration and protocol code under open licences or software escrow and document procedures through live drills.
 
 Where an old and a new directory disagree, designate one for each address at each time. Quarantine conflicting instructions, contact the customer independently and offer a funded temporary route. Do not give the new operator general access to historic purchases. If no other provider recognises the replacement, test a contract with a different directory or transfer the shared function to an independently governed body. More copies of the same file will not settle who has authority.
 
@@ -37,7 +39,7 @@ A change of address can be enough to redirect orders. Other services also have t
 
 That assumes all three can obtain the missing updates, recognise the same accounts and honour changes to permissions. If the departing provider had the only copy, extra capacity cannot recover it. Rehearse a [change of host and delivery service](../social-media-networks/can-i-change-apps-and-keep-my-audience.md) with a post withdrawn during the interruption. Check for unwanted delivery as well as lost messages.
 
-**Recovering an archive.** Suppose a replacement has room for 12 terabytes of records but can retrieve and check only 2 terabytes a day from a surviving copy. Restoring everything takes six days. A four-day deadline needs at least 3 terabytes a day, end to end. A second destination helps only if the surviving source can supply both fast enough. Compare the cost of extra transfer capacity with the cost of keeping [a usable independent copy](../distributed-storage/will-the-archive-be-there-when-i-need-it.md) ready in advance.
+**Recovering an archive.** Suppose a replacement has room for a shared network archive of 12 terabytes of records across the 1,000 businesses, but can retrieve and check only 2 terabytes a day from a surviving copy. Restoring everything takes six days. A four-day deadline needs at least 3 terabytes a day, end to end. A second destination helps only if the surviving source can supply both fast enough. Compare the cost of extra transfer capacity with the cost of keeping [a usable independent copy](../distributed-storage/will-the-archive-be-there-when-i-need-it.md) ready in advance.
 
 A small set of invoices might be needed tomorrow while older records can wait. Ask the customer to use those invoices from the replacement service before counting them as recovered. Keep permissions intact. List any promises the slower restoration would break, who owes compensation and which funds they can draw on.
 
@@ -62,7 +64,7 @@ Only £1,500 of the £3,000 then remains. At £5,000 a year that lasts 3.6 month
 ## Which offer keeps the promises?
 
 * **Fund the handover in advance.** Another £750 just covers the original directory and support forecast. The combined failure needs £2,250. Add the cost of a delay and any temporary forwarding left out of the bids. Test access to the reserve during the dispute itself.
-* **Buy continuing cover.** A second supplier already paid to take over for three months could remove £1,250 of the shortfall if it covers the whole monthly gap for that period. That leaves £500 in the original case, or a £1,000 gap in the combined failure. Deduct any extra premium or shared costs still due. Check whether both suppliers need the same staff.
+* **Buy continuing cover.** A second supplier already paid to take over for three months could remove £1,250 of the shortfall if it covers the whole monthly gap for that period. That leaves £500 in the original case, or a £1,000 gap in the combined failure. Weigh the recurring multi-year retainer for standby cover against self-insuring through a larger liquid, bankruptcy-remote reserve. Deduct any extra premium or shared costs still due. Check whether both suppliers need the same staff.
 * **Transfer or close the service.** If no credible offer is funded, arrange a transfer while enough time and money remain. Protect outstanding claims and pay for notices, corrections and final withdrawals. Keep the closure fund available for its agreed purpose. Never promise another nine months by spending it twice.
 
 Publish the interim operator's powers, the expiry date and the result of the rival's appeal. Invite bids to replace the interim service, including from a member body or public operator under the same constraints. A rescue that leaves the sponsor's subsidiary controlling entry indefinitely has changed little.

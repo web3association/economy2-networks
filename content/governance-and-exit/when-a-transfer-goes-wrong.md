@@ -32,7 +32,7 @@ Bob has handed over [the loaf](../web3-networks/how-web3-networks-operate.md). A
 | --- | --- | --- |
 | An entry with a cooperative | A reviewer empowered by the membership agreement | Whether the cooperative can pay Bob while restoring Alice's balance |
 | A redeemable token | The issuer or another party bound by the redemption terms | Which claimant is entitled to redeem and who pays for any additional remedy |
-| A native coin held directly, with no redemption promise | Any process the participants have agreed to recognise | There may be no debtor to reimburse Alice and no authority that can compel a correction |
+| A native coin held directly, with no redemption promise | Any process the participants have agreed to recognise | There may be no debtor to reimburse Alice and no authority that can compel a correction—though programmable smart-contract wallets (using time-locked vaults, daily spending limits and social-recovery guardians) can still stop unauthorised drains before finality without reintroducing a custodian |
 
 A merchant's separate guarantee could apply to any of the three. Check who funds it and whether it covers many disputed payments at once. If Bob keeps two tokens and Alice gets two back, someone else has to supply two more or accept the cost of new issuance. A replacement wallet on its own cannot pay that bill.
 
@@ -44,7 +44,9 @@ The [UK Payment Systems Regulator's May 2025 policy statement](https://www.psr.o
 
 The [regulator's December 2026 dashboard](https://www.psr.org.uk/information-for-consumers/app-scams-reimbursement-dashboard/) covers reported, closed Faster Payments claims. From 7 October 2024 to 30 June 2026 about 362,300 of 528,400 claims fell within the reimbursement rules. Providers returned 89% of the money lost on the covered claims. That percentage measures money. It cannot tell Bob his chance of receiving a refund on time, how much people lost outside the rules or whether the mill still had flour when funds arrived.
 
-Sharing the bill gives both providers a reason to prevent losses. An equal split could still under-reward prevention by the party best able to act. Compare how often each could have prevented a loss, how often it delayed genuine payments and what happened to customers it refused to serve. A payment between two wallets controlled directly by their users may have no equivalent pair of providers. A buyer who needs that protection could choose a guarantor, pay through a service that holds funds until delivery or decline the trade.
+Sharing the bill gives both providers a reason to prevent losses. An equal split could still under-reward prevention by the party best able to act. Compare how often each could have prevented a loss, how often it delayed genuine payments and what happened to customers it refused to serve.
+
+Compare this push-payment model with **card networks and chargebacks**. Card fees (including interchange) are higher than instant bank transfers partly because they bundle buyer protection, chargeback arbitration and statutory credit-card joint liability (such as section 75 of the UK Consumer Credit Act). Moving to irreversible instant push payments cuts merchant fees, but shifts fraud and non-delivery risk onto buyers—requiring separate reimbursement schemes (such as UK APP rules or Brazil's Pix MED). Conversely, card chargebacks expose small sellers to "friendly fraud" (buyers disputing genuine deliveries) and sudden rolling reserves. A direct self-custody payment between two wallets has neither pair of providers; a buyer needing protection there can use a guarantor, smart-contract escrow or programmable vault limits, or decline the trade.
 
 ## Who should carry a loss?
 
@@ -52,7 +54,7 @@ Suppose 10,000 transfers produce twenty unrecoverable mistakes of £200 each. Al
 
 A recipient check costs 8p per transfer and prevents fifteen of the twenty mistakes. Holding administration at £1,000, the new bill is £800 for checks, £1,000 for the remaining mistakes and £1,000 to handle cases. The total falls to £2,800.
 
-If the check also wrongly blocks 50 genuine orders at £30 of harm each, the wider cost rises to £4,300. The advantage falls from £2,200 to £700. At 74 blocked orders it disappears, since 74 × £30 = £2,220. The fund could still report a saving of £2,200 if none of those traders could claim for the interruption.
+If the check also wrongly blocks 50 genuine orders at £30 of harm each, the wider cost rises to £4,300. The advantage falls from £2,200 to £700. At 74 blocked orders it disappears, since 74 × £30 = £2,220. Note also that holding administration fixed at £1,000 hides two offsetting operational shifts: resolving 50 false-positive blocks adds support work, while fewer real mistakes cut claim work—and **risk-tiered checks** (such as verifying only first-time payees or unusually large transfers, like UK Confirmation of Payee) avoid adding 8p or 50p to every repeat £2 loaf. The fund could still report a saving of £2,200 if none of those traders could claim for the interruption.
 
 That comparison values each unrecovered mistake as a full loss to participants and holds behaviour constant. A payment to another member might be a transfer within the group. It can still leave one household unable to pay rent. Separate compensation due under the rules, processing costs, losses to those affected and any value recovered. A 50p levy that balances a fund may itself make small sales uneconomic.
 

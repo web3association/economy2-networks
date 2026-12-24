@@ -25,7 +25,9 @@ Imagine Alice gives Bob a copy of her ticket and goes to another cinema with the
 | Accept some tickets offline | Keep a local record and reconcile later | Two cinemas can admit against one ticket and the organiser needs a budget for conflicts |
 | Allow a named transfer before entry | Cancel the first ticket and issue a replacement for Bob | A service must be available to transfer it and handle lost credentials |
 
-The first entry in a register can still be the wrong admission. A person who copied a ticket could arrive before its owner. Keep evidence of authorised transfers, set a time by which a steward can admit a wrongly excluded person and state which costs the organiser will cover if the hall is full. A refund may mean little once a unique performance is over.
+The first entry in a register can still be the wrong admission. A person who copied a ticket could arrive before its owner. Cryptography alone stops someone forging an unissued ticket, and rotating short-lived codes can deter static screenshots, yet neither stops a valid holder double-spending one ticket across two disconnected doors—only a shared online state or venue-specific assignment resolves that conflict. Keep evidence of authorised transfers, set a time by which a steward can admit a wrongly excluded person and state which costs the organiser will cover if the hall is full. A refund may mean little once a unique performance is over.
+
+Organisers also sometimes look to shared ledgers to enforce **secondary-market resale price caps** against scalping. A protocol rule can cap the on-chain transfer price, but cannot prevent a reseller from transferring the ticket at face value while collecting an extra cash side-payment—or selling the whole wallet holding the ticket—off-chain. Enforcing non-resale or face-value resale depends on identity checks at the door or an organiser-controlled refund-and-reissue queue, not merely a shared ledger.
 
 ## Can the door stay open during an outage?
 

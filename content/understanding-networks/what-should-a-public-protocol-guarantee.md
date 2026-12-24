@@ -21,7 +21,7 @@ Consider four different freedoms.
 | Independent operation | Run a service and answer to its own customers | A connection to the other providers its customers need |
 | Fair access | Connect on terms it can check and challenge | The ability to replace whoever sets or enforces those terms |
 
-A public protocol can support proprietary and open-source apps alike. An openly licensed working example lowers the cost of getting started. A second implementation built from the written rules exposes ambiguities that two copies of the same code could share. A standard defined in practice by whatever one program happens to do leaves its maintainer considerable power.
+A public protocol can support proprietary and open-source apps alike. Check patent and intellectual-property terms as well: a published specification encumbered by restrictive patent licences can still block independent implementations. An openly licensed working example lowers the cost of getting started. A second implementation built from the written rules exposes ambiguities that two copies of the same code could share. A standard defined in practice by whatever one program happens to do leaves its maintainer considerable power.
 
 The [ActivityPub standard, section 2](https://www.w3.org/TR/activitypub/#conformance), allows a server to implement the rules for exchanging messages with other servers, the rules for communicating with a user's app or both. Two cooperating servers therefore tell us very little about which apps a person can choose. Ask separately whether a person can [move their account to another host](../social-media-networks/can-i-change-apps-and-keep-my-audience.md).
 
@@ -60,3 +60,10 @@ Suppose a new version makes reservations expire after five minutes. An older app
 Identify the version on each accepted order and honour that commitment until it expires. For new orders, let both services confirm which terms they support. Reject incompatible requests before taking payment. Publish a change, its cost and test cases early enough for small providers to respond. Fund help with migration where the common benefit justifies it. Set a date to close the old route and check who would still lose access.
 
 Keeping every old version indefinitely can make changes unaffordable. Urgent faults may require stopping new orders sooner. Provide a separate way to inspect earlier commitments, collect goods and settle claims. If the largest app alone can force a change by refusing the existing rules tomorrow, the network still needs an answer to [who can change the rules in practice](../governance-and-exit/who-can-change-the-rules.md).
+
+## Why can open protocols still stall or re-centralise?
+
+Two real-world pressures favour integrated platforms even when a public protocol is free to implement.
+
+* **Protocol ossification.** Updating a standard used by hundreds of independent providers can take years of committee negotiation, whereas one integrated firm can ship new checkout flows, dispute safeguards or fraud controls in weeks. Design the protocol with a minimal, stable core and room for optional extensions so routine improvements do not require universal consensus.
+* **Spam and deliverability moats.** Open email protocols (SMTP) allow anyone to run a mail server, yet a handful of large inbox providers now filter most messages to fight spam and phishing. New independent servers are routinely blocked or sent to spam folders, pushing senders back towards the largest hosts. As [superintelligence makes convincing fake messages and accounts cheaper](../choosing-a-network/what-could-superintelligence-change.md#how-many-of-the-participants-are-real), open networks need transparent sender-reputation appeals and independent verification routes so abuse prevention does not become a quiet barrier to entry.

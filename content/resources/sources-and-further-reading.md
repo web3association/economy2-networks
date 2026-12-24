@@ -60,7 +60,7 @@ Paragraphs 6.439 to 6.444 distinguish customers deterred by data transfer charge
 
 [**Private cloud deletion**](https://cloud.google.com/blog/products/infrastructure/details-of-google-cloud-gcve-incident) **(2024) and [Regional service interruptions](https://status.cloud.google.com/incidents/ow5i3PPK96RduMcb1SsW) (2025), Google Cloud**
 
-Two provider reports describe [why physical distance alone can mislead](../evidence-and-adoption/what-real-networks-show.md). Backups in the same region helped one recovery. In another incident a change in policy reached services across many regions.
+Two provider reports describe [why physical distance alone can mislead](../evidence-and-adoption/what-real-networks-show.md). In the 2024 UniSuper incident, a shared control-plane error deleted both geographic regions simultaneously, and restoration relied on independent backups kept with an additional third-party provider outside Google Cloud alongside Google Cloud Storage. In the 2025 incident a change in policy reached services across many regions.
 
 ## Access, competition and cost
 
@@ -160,7 +160,7 @@ Explains why a cooperative owned by its member banks had to exclude some of them
 
 [**Model Law on Warehouse Receipts**](https://uncitral.un.org/en/mlwr) **(2024), UNCITRAL and UNIDROIT**
 
-Chapters II–V separate the receipt, transfer, rights in the goods and delivery. Compare the model offered to legislators with [a baker's purchase on credit](../how-transfers-work/who-can-collect-the-flour.md) and the rules actually in force where the goods are stored.
+Chapters II–V separate the receipt, transfer, rights in the goods and delivery. Compare the model offered to legislators with [a baker's purchase on credit](../how-transfers-work/who-can-collect-the-flour.md) and enacted statutes such as the UK [Electronic Trade Documents Act 2023](https://www.legislation.gov.uk/ukpga/2023/38/contents/enacted), which recognises exclusive electronic control of warehouse receipts without mandating a single central registrar.
 
 [**United States Warehouse Act regulations, 7 CFR part 869**](https://www.govinfo.gov/content/pkg/CFR-2026-title7-vol7/xhtml/CFR-2026-title7-vol7-subtitleB-chapVIII.html) **(2026), US Department of Agriculture**
 
@@ -274,9 +274,9 @@ The project describes [replacing coins removed by a charge](../web3-network-coin
 
 [**The Natural Economic Order, Part IV**](https://www.community-exchange.org/docs/Gesell/en/neo/part4/1.htm) by Silvio Gesell
 
-The proposal to attach a cost to holding money inspired the network question. Financing operators and changing a seller's bargaining position are separate tests. The [two original spreadsheets](../web3-network-coins/who-pays-under-holding-charges-and-transaction-fees.md#explore-other-rates-and-ownership-outcomes) model possible charges and returns. They illustrate assumptions about behaviour. Comparing live networks requires observations of what participants do.
+The proposal to attach a cost to holding money inspired the network question. Financing operators and changing a seller's bargaining position are separate tests. The [worked rate comparisons](../web3-network-coins/who-pays-under-holding-charges-and-transaction-fees.md#explore-other-rates-and-ownership-outcomes) model possible charges and returns under stated assumptions. Comparing live networks requires observations of what participants do.
 
-[**High-level recommendations for global stablecoin arrangements (2023), Financial Stability Board**](https://www.fsb.org/2023/07/high-level-recommendations-for-the-regulation-supervision-and-oversight-of-global-stablecoin-arrangements-final-report/)
+[**High-level recommendations for global stablecoin arrangements**](https://www.fsb.org/2023/07/high-level-recommendations-for-the-regulation-supervision-and-oversight-of-global-stablecoin-arrangements-final-report/) **(2023), Financial Stability Board**
 
 Recommendation 9 covers redemption rights. Compare those terms with the [proposed backing for immediately spendable claims](../how-transfers-work/when-can-the-baker-spend-the-money.md#what-backs-a-payment-balance).
 
