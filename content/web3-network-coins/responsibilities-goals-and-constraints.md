@@ -61,9 +61,11 @@ Now suppose customers can move 20,000 votes to another operator before the decis
 
 Doubling the coin price doubles the quoted value of the stake. It leaves the firm's instructions unchanged. What matters is who can act, how soon clients can redirect their stake, what simultaneous losses they face and whether the firm itself bears those losses. If the clients bear them all, a larger penalty may do little to discipline the firm unless it expects to lose clients, face a claim or suffer some other loss itself.
 
-**The security-budget versus velocity trilemma**
+**Could a charge weaken the network's security?**
 
-In a self-secured proof-of-stake network, safety against a one-third halt or two-thirds double-spend depends on the **real market value of staked native coins** exceeding the profit an attacker could extract by corrupting the ledger—which scales with all **external tokens, stablecoins, lending pools and cross-chain bridges** riding on that ledger. That creates a sharp design tension: a network cannot simultaneously (1) compress coin holding balances near zero through just-in-time conversion and holding charges, (2) drive passive returns on staking to zero or below and (3) secure vastly larger external token values solely with its own native coin. If staked market value shrinks to £500,000 while £100 million of pound tokens sit on the ledger, corrupting consensus can pay even if the attacker's stake is destroyed. Networks resolve this trilemma by inheriting security from a larger base ledger (as a rollup), relying on federated or legally enforceable recourse for real-world token issuers, using proof of work or accepting that a self-secured base coin must retain enough monetary or security value to protect what rides on it—directly bounding how aggressively holding charges can shrink demand.
+A network secured by its own coin needs an attacker to lose more than the attack could earn. The possible gain grows with everything the ledger carries, including tokens issued by others and funds held in lending pools or bridges to other networks. Suppose the stake is worth £500,000 and the ledger carries £100 million of pound tokens. An attack could pay even if the attacker lost the entire stake.
+
+A holding charge can lower the value of the coins at stake. So can sending rewards to the treasury instead of to stakers. Before doing either, check whether the stake that remains is enough. If it falls short, compare using a larger network's security, limiting the value carried, relying on issuers with enforceable duties to correct fraud or keeping more value in the coin.
 
 ## How many independent operators are there?
 
@@ -77,7 +79,7 @@ Repeat the calculation for the decision that matters. For an outage, group opera
 
 ## Who can change the rules?
 
-Coin holders have reason to protect the value of their asset. They can also raise entry costs or direct contracts to firms they own. Weighting votes by fees paid gives high-volume intermediaries more influence. Giving one vote per registered customer means deciding who qualifies, preventing [synthetic Sybil accounts generated cheaply by superintelligence](../choosing-a-network/what-could-superintelligence-change.md#how-many-of-the-participants-are-real), handling linked firms and preserving privacy.
+Coin holders have reason to protect the value of their asset. They can also raise entry costs or direct contracts to firms they own. Weighting votes by fees paid gives high-volume intermediaries more influence. Giving one vote per registered customer means deciding who qualifies, how to handle several linked firms, how to detect [fake accounts as they become cheaper to create](../choosing-a-network/what-could-superintelligence-change.md#how-many-of-the-participants-are-real) and whether customers can participate privately.
 
 Separate routine decisions from changes that redistribute rights. The operators could adjust capacity under a published budget. A new charge on existing balances might require separate consent, notice and an opportunity to leave with outstanding commitments honoured. A second group with a veto can guard against self-dealing and can also stop a necessary repair. Specify which urgent repairs may proceed temporarily, who reviews them and when the authority ends.
 
@@ -107,9 +109,11 @@ Change one condition. Suppose the smaller holders sell 20,000 of their newly iss
 
 An unchanged share can still preserve an incumbent's veto indefinitely. A separate question is whether owners can draw income from users without doing any work.
 
-Return to the initial holdings. Suppose users other than the largest holder pay 10,000 coins a year in fees on a fixed supply. Of these, 8,000 pay operators and 2,000 go to holders in proportion to their opening balances. On live programmable ledgers, **maximal extractable value (MEV)**—rents captured by ordering, inserting or front-running transactions—creates an identical flow of real-valued returns to stakers even if protocol issuance is zero and base fees are burned, and favours large pools with specialist block builders over solo validators. The 40% holder receives 800 every year while it keeps that share, even if it provides no service. It could sell the 800 each year and keep its original balance. Measuring ownership alone would miss the continuing transfer. If users can buy the same service for 8,000 coins, what do they gain by paying the other 2,000?
+Return to the initial holdings. Suppose users other than the largest holder pay 10,000 coins a year in fees on a fixed supply. Of these, 8,000 pay operators and 2,000 go to holders in proportion to their opening balances. The 40% holder receives 800 every year while it keeps that share, even if it provides no service. It could sell the 800 each year and keep its original balance. Measuring ownership alone would miss the continuing transfer. If users can buy the same service for 8,000 coins, what do they gain by paying the other 2,000?
 
-The most direct remedy for passive fee and ordering rents is **protocol-level capture**—burning base fees and auctioned ordering rents (**MEV-burn**) or routing them to the treasury so validators receive only competitive pay for work and genuine slashing risk, rather than trying to claw those rents back later through a holding charge on every user.
+Income from choosing the order of transactions, known as **maximal extractable value (MEV)**, can work in the same way. If it is shared among stakers, passive holders gain even when the network issues no new coins.
+
+The most direct remedy is to pay operators a competitive price for their work and real exposure to loss, then send the rest to the treasury to spend on work by others. [Destroying it would still pass the gain to holders](../choosing-a-network/can-ownership-pay-for-more-ownership.md#does-destroying-fees-remove-the-passive-gain).
 
 There may be a good answer. A promise of future income can fund the initial build, or compensate someone for keeping funds available to meet losses. Compare what the promise raised, which losses holders still bear and the cost of a loan, a time-limited share of fees or a contract for the same guarantee. Paying for standby capacity can be justified even in a year without failures. A permanent claim after the work is complete and the risk has ended needs a separate justification.
 

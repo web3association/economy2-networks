@@ -6,9 +6,9 @@ description: "Work out why a mill and its customers can all gain by switching pa
 
 A mill would like to join a cheaper payment service if enough bakeries use it. The bakeries would like to join if they can pay the mill. Each side has a reason to wait for the other.
 
-A **network effect** occurs when one person's participation changes what others gain from taking part. A friend joining a messaging service gives you someone to talk to: a **direct** (same-side) network effect. A mill joining a trading network gives buyers another place to buy flour: an **indirect** (cross-side) network effect, even though it can also make competing mills less likely to win an order.
+A **network effect** occurs when one person's participation changes what others gain from taking part. A friend joining a messaging service gives you someone to talk to, a **direct** effect. A mill joining a trading network gives buyers another place to buy flour, an **indirect** effect. It can also make other mills less likely to win an order.
 
-Whether an owner can turn those effects into lasting power often turns on **single-homing** versus **multi-homing**. If customers routinely use several apps at once (multi-homing), a rival can reach them directly. If one side stays with a single provider (single-homing), that provider becomes a bottleneck for everyone on the other side who needs to reach them.
+Whether an owner can turn those effects into lasting power depends partly on how many services people use. If customers use several apps, known as **multi-homing**, a rival can reach them directly. If each customer uses only one, known as **single-homing**, sellers have to go through that app to reach them.
 
 ## Who will move first?
 

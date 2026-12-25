@@ -38,14 +38,14 @@ The [Bank of England's account of UK card payments](https://www.bankofengland.co
 
 If a provider reports settlement within a second, start its clock when Alice tries to pay. Stop Bob's when the mill can use the proceeds. Count customers who could never start the clock as well as payments that were delayed.
 
-Check which kind of **finality** the payment has reached before treating it as settled:
+Check what kind of **finality**, or protection against reversal, the payment has reached.
 
-* **Deterministic finality:** once settled under the rules, a transfer cannot be undone without breaking the protocol's core security assumptions (common in central-bank settlement systems and many proof-of-stake ledgers).
-* **Probabilistic finality:** reversal grows less likely as more blocks or confirmations accumulate (as in proof-of-work networks), so a merchant weighs confirmation wait time against transaction value.
-* **Soft confirmation versus base-layer finality:** a batching service or rollup can promise sub-second confirmation while base-layer settlement waits minutes for a validity proof or days for a challenge window.
-* **Legal finality:** technical irreversibility on a ledger does not by itself prevent a court or insolvency administrator from ordering restitution or clawing back a disputed transfer.
+* **Under the network's rules.** Once final, a transfer cannot be undone unless those rules or the security behind them fail. Many proof-of-stake ledgers work this way.
+* **By growing confidence.** On proof-of-work networks such as Bitcoin, reversal becomes less likely as more blocks are added. A shop weighs the wait against the value of the sale.
+* **By a service's promise.** A service that groups transfers into batches may confirm within a second, while the network beneath it takes minutes or days to settle.
+* **Under the law.** A record nobody can change does not stop a court or insolvency administrator ordering money back.
 
-Crossing a border adds another layer of delay and cost: correspondent-bank chains tie up pre-funded accounts, apply foreign-exchange spreads and cross differing settlement hours and finality laws. Compare linked domestic instant rails (such as Project Nexus) with [shared digital tokens across borders](../web3-networks/from-physical-exchange-to-web3-exchange.md#international-digital-payments) before assuming domestic speed carries abroad.
+Crossing a border adds time and cost. Money may pass through several banks that hold funds in advance, charge for exchange and keep different hours. Compare [linking countries' instant payment systems](../choosing-a-network/can-separate-providers-work-together.md) with [using shared digital tokens](../web3-networks/from-physical-exchange-to-web3-exchange.md#international-digital-payments).
 
 ## Can the bank move less money?
 
@@ -55,7 +55,7 @@ Suppose Alice's bank owes Bob's bank £102 across many orders, including this lo
 
 ## What did Bob earn?
 
-Now Alice pays with two digital tokens, transferable claims on an issuer. Their issuer promises to exchange each for £1. A separate network records the transfer and charges a fee of 0.02 of its own network coin (the asset the ledger uses to pay operators). Here Bob covers that 0.02 fee as a merchant-sponsored or forwarding charge so Alice can pay an exact £2. A coin costs £1 today. Nobody promises to buy it for that price tomorrow. Ignore delays and exchange costs for now.
+Now Alice pays with two digital tokens, transferable claims on an issuer. Their issuer promises to exchange each for £1. A separate network records the transfer and charges Bob 0.02 of its own coin for the work, so Alice pays exactly £2. A coin costs £1 today. Nobody promises to buy it for that price tomorrow. Ignore delays and exchange costs for now.
 
 | Account | Before the sale | After the sale |
 | --- | ---: | ---: |
@@ -78,7 +78,10 @@ Suppose a new wallet tells Bob he can withdraw £100 at any time. First ask who 
 
 For a new payment balance redeemable on demand at face value, keep one accessible unit of the promised settlement asset for every unit owed. Reconcile the total across wallets, protect the assets from the provider's other creditors and arrange who can honour withdrawals during an outage. Keeping a network coin worth £100 today cannot guarantee £100 tomorrow. Even backing in pounds can fail Bob's deadline if the only institution holding it is closed.
 
-Full backing ties up funds. A lender with diverse customers can often meet withdrawals from cash coming in while lending part of its deposits at interest. That can reduce the price of payments, at the cost of relying on borrowers, access to emergency funds and protection against the lender failing. Distinguish three real-world tiers of protection: **central-bank settlement money** (no commercial-bank default risk), **insured bank deposits** (protected up to statutory caps such as £120,000 per eligible person per firm under the UK Financial Services Compensation Scheme from December 2025) and **safeguarded e-money wallets** (which segregate customer funds without statutory deposit insurance and can still freeze during an insolvency). Where people already have a bank account with safeguards they accept, a new network can offer access to that account. Where it creates a separate promise of immediate redemption, keep the risk of its own lending with people who [commit their funds for the term](../web3-networks/network-coins-and-tokens.md#what-can-holders-recover-in-a-rush-to-redeem).
+Full backing ties up funds. A lender with diverse customers can often meet withdrawals from cash coming in while lending part of its deposits at interest. That can reduce the price of payments, at the cost of relying on borrowers, access to emergency funds and protection against the lender failing.
+Compare what protects different kinds of money. Money held at a central bank carries no risk of a commercial bank failing. In the UK, bank deposits are [protected up to £120,000](https://www.fscs.org.uk/what-we-cover/deposit-limits/) per eligible person at each firm. An electronic money firm must instead [safeguard customers' money](https://www.fca.org.uk/consumers/using-payment-service-providers), but customers may have to wait for it and lose some if the firm fails.
+
+Where people already have a bank account with safeguards they accept, a new network can offer access to that account. Where it creates a separate promise of immediate redemption, keep the risk of its own lending with people who [commit their funds for the term](../web3-networks/network-coins-and-tokens.md#what-can-holders-recover-in-a-rush-to-redeem).
 
 A wallet displaying the market value of a coin makes no promise to buy it by displaying a price. If the issuer charges holders over time, [check that a custodian passes on the charge only once](../web3-network-coins/recommended-demurrage-implementation.md#what-backs-a-payment-balance).
 

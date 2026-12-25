@@ -24,7 +24,7 @@ Agree the time zone, how recurring orders use later allowances and whether refun
 
 ## How much can Bob spend when he presses stop?
 
-Assume the ceiling covers all commitments, including Bob's own purchases, and that each provider's authority is already bounded against that £200 budget (rather than granting each an uncoordinated £200 limit, which would expose Bob to £350 if one provider became unreachable after a £150 order). Count confirmed debts and amounts that could still bind him. Count a reservation and the order that used it only once.
+Assume the ceiling covers all commitments, including Bob's own purchases, and that each provider can commit only what the others have left. If each had its own £200 limit, an order for £150 and an unreachable provider could expose Bob to £350. Count confirmed debts and amounts that could still bind him. Count a reservation and the order that used it only once.
 
 | State after an order for £150 | Already committed | Still at risk elsewhere | Safe for Bob to spend |
 | --- | ---: | ---: | ---: |
@@ -35,16 +35,16 @@ Assume the ceiling covers all commitments, including Bob's own purchases, and th
 
 A stop request alone frees nothing. A deadline can release a reservation only if the seller can no longer accept an old instruction or demand payment afterwards. If a seller accepted in time but its reply is late, reconcile that order first. A provider can guarantee to meet any excess from its own funds. Two orders may still arrive and two suppliers may still need paying.
 
-There is a hard distributed-systems trade-off here: no network can guarantee a single strict £200 cross-provider ceiling, uninterrupted offline ordering and zero risk of excess debt simultaneously. Making a shared budget binding requires a clear **liability rule**: every seller or provider that wants to bind Bob must obtain a live, cryptographically signed, unrevoked reservation token before accepting an order, and any seller that extends offline credit without one bears the excess loss itself.
+Providers need live contact with one another to share one limit exactly. Dividing the budget between them in advance keeps the total safe when one is offline, but can leave part of it unused. A shared limit also needs a rule about who bears an excess. For example, a seller could have to obtain a live, signed reservation before accepting an order. One that accepts an order without it would bear the excess itself.
 
-Compare two enforcement architectures for revocation and direct use:
+Compare two ways to withdraw an agent's permission.
 
-* **Provider-mediated mandates** (such as card tokens or Open Banking consents) rely on account providers honouring a stop instruction via an independent telephone or in-person route. They fit commercial credit contracts well, but can lag when a provider is unreachable or slow to reconcile.
-* **Cryptographic session keys and capability tokens** (used in smart-contract wallets and open protocols) let Bob's **root key** atomically revoke every delegated agent key on the shared ledger and transact directly without any provider's cooperation, provided the base layer is not congested. For **chained sub-agent delegation**—where Bob's purchasing agent hires a logistics sub-agent—attenuated capability chains ensure that revoking the parent key or letting a short lease expire automatically cuts off every downstream sub-agent, while pre-agreed cancellation caps bound sub-contract exit fees.
+* **Through a provider.** Permissions to use a card or bank account rely on the account provider to act on a stop instruction. They fit ordinary credit contracts but can lag when the provider is slow or unreachable.
+* **Through keys Bob controls.** A programmable wallet can give each agent a limited key while Bob keeps the main one. He can cancel every agent's key and pay directly without a provider's help, as long as the network can process his instruction. If one agent hires another, cancelling the first should cancel the second too. Short expiry dates and agreed cancellation fees limit what either can still commit.
 
-Give Bob an independent telephone, in-person or root-key route to stop new orders, see which providers have confirmed and place a direct order without reactivating an agent. Require fresh authority to raise a ceiling or restart after expiry. On a move to another service, carry over debts and cancellations. Never restore a mandate from an old copy when a more recent withdrawal might be missing.
+Give Bob an independent telephone, in-person or main-key route to stop new orders, see which providers have confirmed and place a direct order without reactivating an agent. Require fresh authority to raise a ceiling or restart after expiry. On a move to another service, carry over debts and cancellations. Never restore a mandate from an old copy when a more recent withdrawal might be missing.
 
-A strict £200 ceiling also cannot stop **adversarial manipulation (prompt injection)** inside the limit: a malicious product listing, invoice or web page can embed hidden instructions that trick an agent into authorising a £190 payment to an attacker. Pair aggregate limits with payee allow-lists, per-merchant caps and explicit human confirmation for any new recipient or changed bank details. [Resolve the disputed order](when-a-transfer-goes-wrong.md#what-changes-when-an-agent-acts) separately.
+A £200 ceiling cannot stop a bad purchase within the limit. A product listing, invoice or web page can hide instructions that trick an agent into paying an attacker £190, known as **prompt injection**. Combine the ceiling with approved payees, a limit for each seller and Bob's own confirmation of any new recipient or changed bank details. [Resolve the disputed order](when-a-transfer-goes-wrong.md#what-changes-when-an-agent-acts) separately.
 
 ## What happens to a running job?
 

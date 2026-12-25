@@ -85,18 +85,17 @@ How much of the advantage comes from choosing pounds? At 50,000 transfers a fee 
 
 ## Explore other rates and ownership outcomes
 
-Using the same £10,000 annual budget, 100,000 transfers and one million chargeable coins at £1 each, vary the holding charge rate alongside the transfer fee needed to close the budget before discounts or selling costs:
+The first spreadsheet below uses US dollars. Its opening example assumes 1,000 nodes, each a computer running the network software, at 1,000 dollars per node per year. To raise one million dollars at two cents per transaction requires 50 million transactions, or ten per user for five million users. With ten million chargeable coins at 100 dollars each, a 0.1% charge would meet the same bill if the whole stock qualified and sales realised the quoted price.
 
-| Annual holding charge | Receipts from 1 million coins at £1 | Remaining gap for 100,000 transfers | Required transfer fee | Annual bill for bakery (2,000 coins, 50 transfers) | Annual bill for frequent user (20 coins, 200 transfers) |
-| --- | ---: | ---: | ---: | ---: | ---: |
-| 0.0% | £0 | £10,000 | 10p | £5.00 | £20.00 |
-| 0.1% | £1,000 | £9,000 | 9p | £6.50 | £18.02 |
-| 0.5% | £5,000 | £5,000 | 5p | £12.50 | £10.10 |
-| 1.0% | £10,000 | £0 | 0p | £20.00 | £0.20 |
+For the smaller network above, multiply one million chargeable coins by the rate and by the realised price per coin. At £1, 0.1% raises £1,000 and 1% raises £10,000 before discounts or costs. To cover £10,000 using the 0.1% charge, add 9p per transfer at 100,000 transfers. No rate here estimates what holders would accept.
 
-No rate here predicts what holders will accept once prices and wallet behaviour respond. Separate the number of coins held, their quoted value in pounds and the owner's share of total supply.
+[Open the comparison spreadsheet](https://docs.google.com/spreadsheets/d/18uxCbSpag4xotIpxdNlbZk4fKwn_1rIwg65Pod3__xs/edit?gid=0#gid=0)
 
-Let a holder start with 1,000 coins, earn 4% in coins from another holder and then pay 5% on the whole balance. The result is 1,000 × 1.04 × 0.95 = 988 coins. If both percentages apply only to the opening balance, the result is 990. State the order and the base.
+The second spreadsheet explores returns and appreciation. Distinguish the number of coins, their purchasing power and the owner's share of the stock. In the second sheet's low scenario, start with one million coins at one US dollar each. The 0.5% deduction takes 5,000 coins. A 0.1% return on the remaining 995,000 adds 995. That leaves 995,995 coins and costs 4,005 dollars to restore the original balance at that price. Without a top-up, multiply again by 0.995 × 1.001 to reach about 992,006 coins after year two. At 1.01 dollars each, those coins are worth about 1,001,926 dollars. The owner has fewer coins and more dollars of quoted value. Finding the change in ownership share also requires the total supply in each year.
+
+For a separate calculation, let a holder start with 1,000 coins, earn 4% in coins from another holder and then pay 5% on the whole balance. The result is 1,000 × 1.04 × 0.95 = 988 coins. If both percentages apply only to the opening balance, the result is 990. State the order and the base.
+
+[Open the comparison spreadsheet](https://docs.google.com/spreadsheets/d/1M6G4NXRzf_ECmqUrcjCrB5RITkoSHTgsB55l8L3w6ZY/edit?usp=sharing)
 
 At £1.10 a coin the 988 are worth £1,086.80. Against a fixed stock of one million the owner's share falls from 0.1% to 0.0988%, despite gaining value in pounds. If the return comes from new issuance, include the new units in the denominator. If the owner also earns a treasury contract, include its receipts and the costs of doing the work.
 

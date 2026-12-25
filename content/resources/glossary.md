@@ -16,7 +16,9 @@ A bakery can change its app while keeping the same host, sell through several se
 | Blind signature | A signature given without seeing what is signed. A bank can use one to issue digital cash it cannot later trace to a withdrawal. |
 | Blockchain | A ledger that groups updates into linked blocks. |
 | Bridge | An arrangement for recognising or moving value between networks. One network may record a claim on assets held on another. |
+| Burning | Destroying coins so that nobody can use them again. Everyone who still holds the coin then owns a larger share of the supply. |
 | Capacity | How much work a service can undertake in a given time or how much space it can supply. A reservation commits part of that capacity. |
+| Chargeback | A reversal of a card payment through the bank that issued the card. It may follow a dispute about whether goods arrived. |
 | Clearing | Working out what each party owes before settling those obligations. |
 | Collateral | An asset pledged to meet a specified obligation if the party responsible fails to perform. |
 | Commitment | An obligation someone has taken on, including one they have yet to pay. A promise to buy flour can reduce the amount available for the next order before any money moves. |
@@ -32,6 +34,7 @@ A bakery can change its app while keeping the same host, sell through several se
 | Double spending | Attempting to use the same unit or exercise the same exclusive right more than once. |
 | Economic rent | The part of a return above what is needed to keep a resource in its present use. Exclusive control of access can sustain a rent even when rivals could do the work as efficiently. |
 | Economies of scale | A fall in average cost as output grows, for example when more shops share the cost of maintaining a directory. |
+| Erasure coding | Splitting a file into pieces so that any sufficiently large group of them can rebuild it. It needs less space than keeping several full copies. |
 | Escrow | An arrangement under which a third party or program holds assets until specified conditions are met. |
 | Federation | Independently operated services that exchange messages under common rules while retaining authority over their own users and policies. |
 | Feed | A selection of posts presented to a reader. Different services can rank the same material differently. |
@@ -54,6 +57,7 @@ A bakery can change its app while keeping the same host, sell through several se
 | Liquidity | The ability to obtain a payment asset or sell a position in the amount required, on time and at an acceptable cost. |
 | Liquidity pool | Assets committed under rules that let others exchange one asset for another at stated or calculated prices. |
 | Mandate | The actions a person or program is authorised to take for someone else, including any limits. |
+| Maximal extractable value (MEV) | Profit available to whoever can choose, add or order the transactions in a block. |
 | Native coin | A network's own coin, issued and managed under its rules. That coin might also be used to operate another service. |
 | Net settlement | Discharging obligations after offsetting amounts owed in opposite directions under an agreement. |
 | Network | Participants able to interact under shared rules. A digital network can be run by one organisation or by many independent providers. |
@@ -71,6 +75,7 @@ A bakery can change its app while keeping the same host, sell through several se
 | Portability | The ability to take something useful to a replacement service, such as an address, a history of completed orders or a job another supplier can run. |
 | Proof of stake | A method in which influence over the record depends partly on assets committed under the rules. Misconduct may lead to loss. |
 | Proof of work | A method that uses demonstrated computational work to help choose among competing histories. |
+| Prompt injection | Hiding instructions in material an automated agent reads so that it acts against the person it works for. |
 | Protocol | Rules that participants follow to exchange messages and act on them. A public specification allows people to inspect the rules. |
 | Redemption | Obtaining what an issuer promises in return for a claim. Selling the claim to another holder is a separate transaction. |
 | Relay | A service that passes messages or updates between participants, such as changes to posts from different hosts. |

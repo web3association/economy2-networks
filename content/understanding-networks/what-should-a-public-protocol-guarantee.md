@@ -21,7 +21,7 @@ Consider four different freedoms.
 | Independent operation | Run a service and answer to its own customers | A connection to the other providers its customers need |
 | Fair access | Connect on terms it can check and challenge | The ability to replace whoever sets or enforces those terms |
 
-A public protocol can support proprietary and open-source apps alike. Check patent and intellectual-property terms as well: a published specification encumbered by restrictive patent licences can still block independent implementations. An openly licensed working example lowers the cost of getting started. A second implementation built from the written rules exposes ambiguities that two copies of the same code could share. A standard defined in practice by whatever one program happens to do leaves its maintainer considerable power.
+A public protocol can support proprietary and open-source apps alike. Check for patents too. Anyone may be able to read a specification that they need the owner's permission to use. An openly licensed working example lowers the cost of getting started. A second implementation built from the written rules exposes ambiguities that two copies of the same code could share. A standard defined in practice by whatever one program happens to do leaves its maintainer considerable power.
 
 The [ActivityPub standard, section 2](https://www.w3.org/TR/activitypub/#conformance), allows a server to implement the rules for exchanging messages with other servers, the rules for communicating with a user's app or both. Two cooperating servers therefore tell us very little about which apps a person can choose. Ask separately whether a person can [move their account to another host](../social-media-networks/can-i-change-apps-and-keep-my-audience.md).
 
@@ -61,9 +61,9 @@ Identify the version on each accepted order and honour that commitment until it 
 
 Keeping every old version indefinitely can make changes unaffordable. Urgent faults may require stopping new orders sooner. Provide a separate way to inspect earlier commitments, collect goods and settle claims. If the largest app alone can force a change by refusing the existing rules tomorrow, the network still needs an answer to [who can change the rules in practice](../governance-and-exit/who-can-change-the-rules.md).
 
-## Why can open protocols still stall or re-centralise?
+## Why can an open protocol still fall behind?
 
-Two real-world pressures favour integrated platforms even when a public protocol is free to implement.
+Two pressures can favour an integrated platform even when anyone can use the protocol.
 
-* **Protocol ossification.** Updating a standard used by hundreds of independent providers can take years of committee negotiation, whereas one integrated firm can ship new checkout flows, dispute safeguards or fraud controls in weeks. Design the protocol with a minimal, stable core and room for optional extensions so routine improvements do not require universal consensus.
-* **Spam and deliverability moats.** Open email protocols (SMTP) allow anyone to run a mail server, yet a handful of large inbox providers now filter most messages to fight spam and phishing. New independent servers are routinely blocked or sent to spam folders, pushing senders back towards the largest hosts. As [superintelligence makes convincing fake messages and accounts cheaper](../choosing-a-network/what-could-superintelligence-change.md#how-many-of-the-participants-are-real), open networks need transparent sender-reputation appeals and independent verification routes so abuse prevention does not become a quiet barrier to entry.
+* **Slow changes.** Hundreds of independent providers may take years to agree an update that one firm could make in weeks. A small, stable core with room for optional extensions lets routine improvements go ahead without everyone's consent.
+* **Protection against abuse.** Anyone can run an email server, but large inbox providers can still treat its messages as spam. Filters that stop abuse can also keep out honest newcomers. [Superintelligence could make convincing fake messages and accounts cheaper](../choosing-a-network/what-could-superintelligence-change.md#how-many-of-the-participants-are-real), which would make the filters both more necessary and more powerful. Tell senders why they were blocked and give them an independent appeal.

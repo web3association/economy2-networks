@@ -17,7 +17,7 @@ Suppose the customer knows the bakery's name and wants confirmation that a £2 l
 | One service | Customer → marketplace → bakery | The marketplace can remove the listing or block the customer |
 | A direct connection between two providers | Customer → buying app → bakery's order service → bakery | Either provider can refuse the connection |
 | A federation of independently run services | Customer → local service → bakery's service under common rules → bakery | Each service chooses which others it deals with, subject to any agreed duties |
-| Independent publishing with competing aggregators | Customer → chosen search engine or reader → bakery's own web address → bakery | Whoever controls domain resolution or the dominant search index can hide the bakery |
+| Independent publishing with competing search services | Customer → chosen search service → bakery's own web address → bakery | Whoever controls the web address or the most popular search service can hide the bakery |
 | A jointly maintained market | Customer → chosen app → shared order book → bakery | Those who decide which orders enter the book, or who may use it, can exclude a participant |
 
 A customer could also telephone the bakery. That route needs no common marketplace and may be enough for a regular order. It helps less when the customer is looking for an unfamiliar supplier or depends on the marketplace for a guarantee.

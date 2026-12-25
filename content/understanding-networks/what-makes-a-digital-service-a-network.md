@@ -22,7 +22,7 @@ Suppose the baker accepts an offer and the mill loads the van. Their agreement r
 | Shared facilities | A directory helps find the mills and a service carries orders between them | A new operator takes over the directory |
 | Governance | Someone can admit a mill, change a fee and hear a complaint about exclusion | Members elect a new board or appoint a new reviewer |
 
-The **shared digital infrastructure** is what many participants rely on to carry out their own activities across software, rules, directories and settlement layers. A directory or payment rail that almost every order passes through is part of the market's infrastructure. The baker's private recipe book is outside it.
+The **infrastructure** is what many participants rely on to carry out their own activities. A directory or payment system that almost every order passes through is part of the market's infrastructure. The baker's private recipe book is outside it.
 
 ## Whose network is it?
 
@@ -38,7 +38,7 @@ The valuable connection is between the bakery and the mills. A firm can own the 
 
 The bakery's internet connection carries all these messages. Choosing how to lay a cable raises questions of its own. Here the question is what a supplier or customer can do once connected. A group of friends may have known each other for years. The part that matters here is whether they can keep in touch through different services on terms they accept.
 
-The same distinction applies to payments, computers and storage. Paying with physical cash next door needs no shared digital network; taking digital payments from distant buyers raises a question about who routes, clears and settles the transfer. Buying a computer to run a forecast is an equipment purchase. Hiring capacity from several suppliers raises a question about who can offer work, bid, deliver and get paid. Storing copies in several places raises another. Who can restore the records if the service that arranged the copies closes?
+The same distinction applies to payments, computers and storage. Paying the baker in cash needs no digital network. A payment from a distant buyer raises a question about who passes it on and settles it. Buying a computer to run a forecast is an equipment purchase. Hiring capacity from several suppliers raises a question about who can offer work, bid, deliver and get paid. Storing copies in several places raises another. Who can restore the records if the service that arranged the copies closes?
 
 A service can be worth sharing even when it is small. It can also be worth keeping private. A bakery and a mill with a long relationship might prefer to order by phone and keep their own receipts. A shared market earns its keep if it helps them find alternatives, reduce work or keep trading during a failure by enough to justify the cost and exposure of connecting.
 

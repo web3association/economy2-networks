@@ -22,7 +22,7 @@ Bob has enough money. The parties are entitled to trade. Assume a delay beyond e
 
 The mill could also release the flour on account. If it trusts Bob and has enough money to pay the driver, a promise due tomorrow may solve the whole problem. A mill already short of cash would have to borrow or ask the driver to wait. Include that cost when [choosing who should keep the record](who-should-keep-the-record.md).
 
-The same tension between local autonomy and shared coordination arises outside payments—for instance, when [five cinemas accept one transferable ticket](one-ticket-five-cinemas.md) and two doors lose their connection at once.
+The same question arises outside payments. Five cinemas screen the same performance live. A ticket admits its holder to any one of them. Each can check that the organiser issued the ticket. If two people arrive at different venues with copies, someone must decide which admission uses it up. Restricting each ticket to one venue removes the need to coordinate admissions across venues at the door. The price is the loss of the visitor's last-minute choice. [Try the same ticket at five cinemas](one-ticket-five-cinemas.md) when two doors lose their connection at once.
 
 ## Which arrangement saves the most orders?
 
@@ -50,7 +50,7 @@ Suppose each missed order costs £20 in lost production after allowing for savin
 
 The consortium costs £1,000 more to run than the single provider. It saves 60 more orders worth £1,200. Its £200 advantage disappears if it saves ten fewer orders. Changing systems also has a [one-off cost](../evidence-and-adoption/which-network-should-we-choose.md#when-is-a-better-design-worth-adopting). The open network saves another 30 orders at an extra cost of £2,000. At £66.66 per additional order the saving falls 20p short. At £66.67 it clears the extra cost by 10p.
 
-Remember that this £10,000 figure models a dedicated local open service for comparison. Using an **existing global public ledger** instead replaces most of that fixed £10,000 operating bill with modest per-transfer rail fees—shifting the real cost to fiat conversion spreads, key management, compliance overhead and occasional global congestion spikes. Price those actual components alongside the dedicated consortium quote.
+The £10,000 prices an open service built for this group. An **existing public ledger** could replace most of that fixed bill with a fee for each transfer. It would add the cost of converting to pounds, protecting keys, meeting legal duties and paying more or waiting when the wider network is busy. Price those costs beside the consortium's quote.
 
 ## What if the operators share an identity service?
 
@@ -76,7 +76,7 @@ Suppose a rival must never be able to keep out an eligible trader. None of the t
 
 ## When is a refusal legitimate?
 
-So far every order came from an eligible trader. Somebody has to decide who is eligible. A provider may be right to stop a payment because the account was stolen, a court froze the money or the law forbids dealing with the recipient. It may also refuse because the buyer competes with its owner, holds the wrong opinions or—a widespread real-world cause in rule-of-law economies—because of **commercial de-risking (de-banking)**, where a bank closes a lawful small trader's account without any court order because compliance checks cost more than the account earns, leaving ombudsman appeals that take months. At half past seven Bob may see the same message in every case.
+So far every order came from an eligible trader. Somebody has to decide who is eligible. A provider may be right to stop a payment because the account was stolen, a court froze the money or the law forbids dealing with the recipient. It may also refuse because the buyer competes with its owner, holds the wrong opinions or costs too much to check. When a bank closes a lawful trader's account because the checks cost more than the account earns, it is often called **de-risking** or de-banking. An appeal may take longer than the trader can wait. At half past seven Bob may see the same message in every case.
 
 | Question | Signs of a refusal that can be defended | Signs of an abuse |
 | --- | --- | --- |

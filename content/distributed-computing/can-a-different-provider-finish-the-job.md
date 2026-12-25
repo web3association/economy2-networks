@@ -16,14 +16,14 @@ Suppose a group of bakeries now wants to try thousands of production and deliver
 
 A task that requires every processor to exchange intermediate results constantly may run faster on neighbouring machines. Keep it together and let providers bid for the whole task. A network can let many firms compete to supply one job even if only one machine runs it.
 
-How easily work can move across competing suppliers depends sharply on the **type of workload**:
+How easily a job can move depends on the type of work.
 
-| Workload type | How portable is it mid-run? | Main barrier to open competition |
+| Type of work | How easily can it move part way through? | What limits competition? |
 | --- | --- | --- |
-| Repeatable batch jobs and independent model inference | High: inputs are small and failed runs can restart or split across providers | Verification of results and peak-hour availability |
-| Stateful databases and low-latency online services | Low: cannot simply restart from scratch in 15 minutes without dropping live requests | Continuous state synchronisation and sub-second failover |
-| Data-heavy analytics | Medium to low: moving terabytes between clouds is slow and expensive | **Data gravity** and egress fees tying compute to where data already sits |
-| Tightly coupled frontier superintelligence training | Very low: thousands of specialist processors must exchange gradients over high-bandwidth links | Co-location economies of scale and concentrated ownership of advanced chips and power |
+| Repeatable jobs and separate requests to an AI model | Easily. Inputs are usually small and a failed run can restart elsewhere | Checking results and finding capacity at busy times |
+| Databases and online services that must respond at once | With difficulty. Restarting would interrupt live requests | Keeping a second copy up to date and ready to take over |
+| Analysis of very large datasets | Slowly, because the data has to move too | Transfer time and fees that tie the work to wherever the data is |
+| Training the largest AI models | Rarely. Thousands of processors exchange results constantly over fast links | The savings from keeping them in one place and who owns advanced chips and power |
 
 ## When is it too late to switch?
 
@@ -60,7 +60,7 @@ A broker might save £100 by dropping the arrangement for replacements. Suppose 
 
 The [Worldwide LHC Computing Grid](https://wlcg.web.cern.ch/reporting/) uses annual commitments of computing and storage resources from participating sites and groups. This lets a research community plan shared capacity. [Akash](https://akash.network/docs/learn/core-concepts/providers-leases/) lets providers offer computing resources and customers choose among bids for leases. A commitment to contribute capacity over a year and a lease for a particular machine confer different rights. Neither detail alone tells Bob that his forecast will arrive by five.
 
-Ask which suppliers have independent equipment, power, software licences and staff. A broker can advertise several offers for the same machine. Two cooperatives can both depend on the same cloud. As [demand for superintelligence grows](../choosing-a-network/what-could-superintelligence-change.md), a supplier that owns scarce advanced processors and power connections could restrict them to one broker, collect the savings from better matching and use the income to acquire the remaining machines.
+Ask which suppliers have independent equipment, power, software licences and staff. A broker can advertise several offers for the same machine. Two cooperatives can both depend on the same cloud. A supplier that owns scarce advanced processors and power connections could restrict them to one broker, collect the savings from better matching and use the income to acquire the remaining machines.
 
 Let providers make comparable offers through several routes. Show all charges, when capacity becomes available and who controls it. Give customers a way to take their instructions, permitted inputs and unfinished work directly to another supplier. Where equipment really is scarce, compare a longer purchasing commitment that helps finance new capacity with [competing for the next slot](../choosing-a-network/who-gets-the-next-place.md).
 

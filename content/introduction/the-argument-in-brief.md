@@ -34,7 +34,7 @@ Subscriptions can finance standing capacity. A charge per use can cover extra wo
 
 If fewer people are needed to run a market, a shop might pay a lower fee. The owner could instead keep the saving and use it to buy the rival directory. A customer might gain a cheaper supplier through a purchasing agent while the company supplying the agent acquires influence over every order.
 
-[Trace who can buy more control](../choosing-a-network/can-ownership-pay-for-more-ownership.md). Act on the source of the advantage. A holding charge on coins can curb some low-risk gains from owning them. It reaches little of a compulsory listing fee collected in pounds. An independent directory will help little if the [same agent directs every sale](../choosing-a-network/what-could-superintelligence-change.md) to a preferred shop.
+[Trace who can buy more control](../choosing-a-network/can-ownership-pay-for-more-ownership.md). Act on the source of the advantage. If fees reach coin holders who do no work and bear no risk, send that income to the network's treasury and spend it on work by others. A holding charge on coins can then curb some of the low-risk gains that remain. It reaches little of a compulsory listing fee collected in pounds. An independent directory will help little if the [same agent directs every sale](../choosing-a-network/what-could-superintelligence-change.md) to a preferred shop.
 
 ## 6. Make the next interaction and the last promise work
 

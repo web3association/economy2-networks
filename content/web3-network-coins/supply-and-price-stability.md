@@ -52,7 +52,7 @@ Now view the same rules from the treasury. Under the first rule it can spend 10,
 
 A rule can destroy a fixed amount, a fraction of each balance or part of each fee. A proportional deduction from everyone has a different distributional effect from collecting only from users of a busy service. [Ethereum's base fee](https://eips.ethereum.org/EIPS/eip-1559) illustrates the latter design. It removes a direct incentive for the producer of a block to raise its own receipts by inflating the base fee. The effect on total supply also depends on how many new coins are issued.
 
-The strongest case for destroying a payment can therefore concern who would otherwise receive it. Compare that benefit with sending it to a separately governed budget. Publishing a steady reduction in supply can also make the number of units predictable. It cannot guarantee that holders willing to sell will be available, that borrowing will fall or that the price will rise.
+The strongest case for destroying a payment can therefore concern who would otherwise receive it. Compare that benefit with sending it to a separately governed budget, which removes the same incentive for operators [without increasing every holder's share](../choosing-a-network/can-ownership-pay-for-more-ownership.md#does-destroying-fees-remove-the-passive-gain). Publishing a steady reduction in supply can also make the number of units predictable. It cannot guarantee that holders willing to sell will be available, that borrowing will fall or that the price will rise.
 
 A holder expecting appreciation may wait before selling. A borrower expecting a dearer repayment may ask for lower interest or use another unit. Expectations can already be reflected in the price at which the borrower obtains the coins. Unexpected changes and debts agreed before the policy are especially important.
 
@@ -78,9 +78,11 @@ What matters to the operator is the price at the time of payment. A schedule iss
 
 A forecast that transfers will grow by 10% gives little reason to issue 10% more coins. The same user might rely on a wallet that replenishes its balance after every transaction. [Average inventories can shrink as traffic increases](stable-demand-incentives-and-network-effects/README.md#transaction-demand-is-short-term-demand).
 
-**Burn-and-mint equilibrium**
+**Paying a fixed price by destroying coins**
 
-Several service networks (including wireless and computing markets) pair a fiat-priced tariff with **burn-and-mint equilibrium (BME)**. Users burn enough network coins at the current exchange rate to buy non-transferable usage credits priced in pounds or dollars (say 10p per transfer), while the protocol mints a governed periodic emission to reward verified operators. When real usage fees burned match minted rewards, supply stabilises while users enjoy predictable fiat fees. The design still carries two sharp risks: it relies on reliable price oracles to convert burned coins into credits, and if usage falls below the fixed minting schedule, net supply expands while prices drop—potentially triggering a downward spiral in operator pay unless minting caps or adjusts downwards cleanly.
+Some networks set a price in pounds or dollars and collect it by destroying coins. [Helium's credits](https://docs.helium.com/tokens/data-credit/), for example, have a fixed dollar price, come from destroying the network's coin and cannot be transferred once created. A network can then pay operators by issuing new coins on a separate schedule. This is known as **burn-and-mint equilibrium**.
+
+Customers see a steady price. If the coins destroyed match those issued, the total supply stays level. If use falls below the issuing schedule, supply grows while demand weakens and operators' rewards may buy less. Decide in advance whether issuance falls too. The design also depends on a reliable source for the coin's price. If more coins are destroyed than issued, [holders gain without doing any work](../choosing-a-network/can-ownership-pay-for-more-ownership.md#does-destroying-fees-remove-the-passive-gain).
 
 ## Can holders direct issuance towards useful work?
 

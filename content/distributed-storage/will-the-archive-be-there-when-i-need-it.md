@@ -27,11 +27,13 @@ Suppose two providers each fail to deliver on time on one request in 100. If the
 
 The same reasoning applies to a command that deletes all live copies, a single bill that suspends every account or a common software update that stops every provider reading yesterday's files. Where these failures matter, arrange separate control of a recovery copy, another way to locate it and a route to restore access if the person who usually approves it is unavailable.
 
-Redundancy also need not mean storing three complete copies. Many distributed storage systems use **erasure coding**—splitting an archive into fragments so that any *k* of *n* fragments can rebuild the whole file (for example, 10 of 16 uses 160% storage instead of 300% for three full copies, survives six simultaneous provider losses instead of two and ensures no single host holds a readable file). Erasure coding brings two distinct operational risks: **tail latency** (recovery waits for the *k*-th slowest provider) and **repair-bandwidth cascades** (if a coin crash or shared fault knocks out many providers at once, reading surviving fragments to rebuild replacements can saturate bandwidth before repair finishes). Compare full copies with erasure coding under correlated churn, not just single-drive failure.
+Protection need not mean several complete copies. With **erasure coding** an archive is split into pieces, and any sufficiently large group of them can rebuild it. If any 10 of 16 pieces are enough, the network stores 1.6 times the original instead of three times for three full copies. It can lose any six pieces, against two of the three copies.
+
+There are two costs. Recovery waits for the slowest of the ten pieces it needs. Replacing many lost pieces at once also means reading the survivors, which can overload the remaining providers just when a shared fault or a fall in the coin's price has driven others away. Compare both methods when several providers fail together.
 
 ## Can the bakery finish by 1 pm?
 
-Use a test archive of 180 gigabytes—covering invoices, delivery photographs and order logs across a group of bakeries—counting 1,000 megabytes per gigabyte. Allow 20 minutes for an authorised person to start the transfer and 40 minutes to load the files, check totals and test access afterwards. That leaves three hours for the transfer.
+Use a test archive of 180 gigabytes of invoices, delivery photographs and orders from a group of bakeries, counting 1,000 megabytes per gigabyte. Allow 20 minutes for an authorised person to start the transfer and 40 minutes to load the files, check totals and test access afterwards. That leaves three hours for the transfer.
 
 | Sustained rate to the bakery | Time for 180,000 megabytes | Ready after the other hour of work |
 | --- | ---: | --- |
@@ -39,7 +41,7 @@ Use a test archive of 180 gigabytes—covering invoices, delivery photographs an
 | 20 megabytes a second | 9,000 seconds, or 150 minutes | 12.30 pm |
 | 50 megabytes a second | 3,600 seconds, or 60 minutes | 11 am |
 
-The minimum rate is 180,000 divided by 10,800 seconds, about 16.7 megabytes a second (roughly 135 to 150 megabits a second of real broadband throughput after protocol overhead). Measure what reaches the bakery when other customers are recovering too. Paying two suppliers for 20 megabytes a second each buys no extra speed through a single 15 megabyte a second connection.
+The minimum rate is 180,000 divided by 10,800 seconds, about 16.7 megabytes a second (about 133 megabits a second before any overhead). Measure what reaches the bakery when other customers are recovering too. Paying two suppliers for 20 megabytes a second each buys no extra speed through a single 15 megabyte a second connection.
 
 Remove the largest provider and the account used to manage it. Recover the archive to a clean system. Ask an authorised employee to find Alice's order, compare the two entries and correct an error. Check that a former employee cannot open either record. Then replace the lost copy so that a second failure next week is covered.
 
@@ -51,6 +53,6 @@ Remove the largest provider and the account used to manage it. Recover the archi
 
 **A market of independent providers** can let users spread copies across operators and replace one at a time. Require evidence of independence and name whoever is responsible for the complete recovery. Under [IPFS](https://docs.ipfs.tech/concepts/persistence/), a computer may discard a cached file to make space. An operator can choose to retain it by pinning it. The reason that operator will keep doing so matters as much as the address of the file.
 
-[Filecoin describes rewards linked to evidence of storage](https://docs.filecoin.io/reference/built-in-actors) and [separate arrangements for retrieving data](https://spec.filecoin.io/systems/filecoin_markets/retrieval_market/). That split stems from a core security problem: without unique cryptographic **sealing** (**Proof of Replication**), three apparently independent providers could collude to store one shared physical copy and collect three rewards, while periodic audits (**Proof of Spacetime**) confirm ongoing retention without downloading the whole archive. Sealing deters fake duplication at the direct cost of slow unsealing—so a provider can satisfy every storage proof while the bakery misses its 1 pm recovery deadline. Pay separately for unsealed retrieval capacity or keep an immediately accessible copy where deadlines matter.
+[Filecoin describes rewards linked to evidence of storage](https://docs.filecoin.io/reference/built-in-actors) and [separate arrangements for retrieving data](https://spec.filecoin.io/systems/filecoin_markets/retrieval_market/). Three providers could otherwise share one copy and collect three rewards. [Filecoin's proofs](https://docs.filecoin.io/basics/the-blockchain/proofs) therefore require each provider to encode a unique copy and then show at intervals that it still holds it. Decoding that copy takes time, so a provider can satisfy the storage requirement while the bakery misses its recovery deadline. Pay for retrieval capacity or keep an immediately accessible copy where that deadline matters.
 
 Choose the least costly arrangement that actually meets the requirements for recovery, confidentiality and [eventual removal](can-i-afford-to-move-or-delete-my-records.md). When common failures dominate, spend the next pound on an independent way to recover. When one service already provides that at a lower cost, multiplying suppliers can add work without improving the result.

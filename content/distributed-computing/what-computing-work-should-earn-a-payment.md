@@ -26,7 +26,7 @@ For a specialised machine, a modest reservation payment plus a completion paymen
 
 Start with a calculation any provider can repeat. The bakery specifies the sales totals, software version, permitted rounding difference, deadline and format. It can check a few shops by hand. A reviewer can repeat a disputed calculation using the agreed inputs. If the same program contains a mistake every provider may reproduce it perfectly. Establish who was responsible for choosing the program.
 
-On modern graphics processors used for machine learning and superintelligence workloads, exact repetition hits a technical barrier: **floating-point non-determinism**. Parallel reductions and subtle hardware differences between chip models can introduce tiny rounding discrepancies that compound across iterative training or long model generation, causing two honest machines to produce slightly different outputs. Verification then has to rely on deterministic execution subsets, agreed statistical tolerance bounds or hardware attestation rather than bit-for-bit equality.
+Some calculations cannot be compared so exactly. Graphics processors used for AI can round numbers in slightly different ways, and small differences can build up over a long calculation. Two honest machines may then return different answers. Agree an acceptable margin, use settings that make the calculation repeatable or accept [evidence from the hardware](#is-checking-worth-the-cost) about which program ran.
 
 Now ask the provider to find a cheaper delivery schedule. The bakery can check that every shop receives enough bread, that the vans have room and that the total cost falls below an agreed ceiling. That can be far easier than finding the best possible schedule. Pay for meeting the ceiling, or share a measured saving over an agreed alternative. Letting the supplier choose an expensive comparison would inflate its reward.
 
@@ -36,18 +36,18 @@ A forecast presents a further difficulty. Nobody knows tomorrow's exact demand b
 
 Suppose 100 independent results cost £8 each before checks. Running all 100 again elsewhere at £8 each costs £1,600 in total, more than buying 100 guaranteed results for £12 each. Two different answers also leave someone to settle the disagreement.
 
-Networks do not have to choose only between blind trust and 100% duplication. Compare five verification mechanisms:
+There are several choices between trusting every result and repeating every job.
 
-| Mechanism | Cost on 100 jobs at £8 each | Main strength | Main limit |
+| Method | Cost of 100 jobs at £8 each | Where it works | What limits it |
 | --- | --- | --- | --- |
-| Full redundant re-execution | £1,600 (doubles compute cost) | Simple to audit for deterministic jobs | Uneconomic when compute is expensive; still needs tie-breaking |
-| Output constraint checking | £800 + £100 checks + £50 reviews = £950 | Cheap when checking a result is far easier than finding it | Works only for problems with verifiable constraints (e.g. delivery schedules) |
-| Probabilistic spot-checking with a slashing bond | £800 + 5 random audits (£40) = £840 before bond capital cost | Slashes cost of checking while deterring cheating (a >£160 penalty makes a 5% audit rate unprofitable to cheat) | **Verifier's dilemma** (auditors lose motive to check if providers stay honest), bond capital costs and non-deterministic GPU outputs |
-| Interactive fraud proofs (bisection) | Near £800 when unchallenged; small dispute cost on challenge | Resolves disputes by narrowing a long deterministic run to one disputed step | Requires deterministic execution, challenge windows and active watchers |
-| Zero-knowledge execution proofs (zkVMs) | Tiny verification cost, but 10× to 1,000× proving overhead today | Mathematically proves exact execution without re-running | Economical today only for compact state transitions, not heavy simulations or large models |
-| Trusted Execution Environments (TEEs) | Modest overhead (typically 5%–15%) | Combines remote attestation with encrypted inputs and outputs | Relies on trusting chip manufacturers and remains exposed to hardware side-channel exploits |
+| Repeat every job elsewhere | £1,600 | Calculations that give the same answer every time | Doubles the work and still needs a way to settle disagreements |
+| Check each result against the requirements for £1 and buy five independent reviews at £10 | £800 + £100 + £50 = £950 | Results that are easier to check than to find, such as a delivery schedule | The requirements may miss the mistake that matters |
+| Repeat five jobs chosen at random and require a deposit | £800 + £40 = £840, plus the cost of the deposits | Suppliers who can lose more than £160 for a false result, which removes the gain from skipping an £8 job at a one in 20 chance of being caught | Checkers may stop looking if they never find a fault |
+| Accept each result unless someone challenges it, then narrow the dispute to one step | Close to £800 without a dispute | Calculations that give the same answer every time | Someone must watch, and payment waits until the time for a challenge has passed |
+| Ask for a mathematical proof that the program ran correctly | Checking is cheap. Producing a proof can take [up to a million times longer than the calculation](https://www2.eecs.berkeley.edu/Pubs/TechRpts/2025/EECS-2025-215.html) | Short calculations where certainty is worth the expense | Too costly for most large jobs today |
+| Run the job inside protected hardware that reports which program ran | One test of AI models found an [average slowdown below 9%](https://arxiv.org/html/2409.03992v4) | Private inputs and results that vary slightly between machines | Buyers must trust the manufacturer, and flaws in the hardware can expose the data |
 
-In the constraint-checking row, the £250 saving over the £1,200 guarantee disappears if missed mistakes, delays and unresolved claims cost another £250. Choose checks that can expose the mistake that matters. Repeating a calculation, auditing a random sample, attesting in hardware and checking a schedule for feasibility supply different assurances.
+In the second row, the £250 saving over the £1,200 guarantee disappears if missed mistakes, delays and unresolved claims cost another £250. Choose checks that can expose the mistake that matters. Repeating a calculation and checking a schedule for feasibility supply different assurances.
 
 A buyer could reject good work to avoid paying. Give both parties evidence of the submission, the inputs used and the time of delivery. Limit the time to raise an objection, pay the undisputed amount and let an independent reviewer see only what the dispute requires. Keep sensitive customer details off a public record. Where even a reviewer cannot see the inputs, a trusted managed supplier or work on the customer's own equipment can be the better choice.
 

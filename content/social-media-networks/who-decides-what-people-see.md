@@ -22,7 +22,7 @@ Bob publishes a photograph of a loaf. Alice cannot see it. Before deciding who s
 
 For a public post, try delivering it to an account that explicitly follows the bakery. Then try finding the bakery by name, and finally try a search for bread nearby. Writing down the difference helps distinguish a broken connection, exclusion from a directory and competition for attention. Each requires a different remedy.
 
-## What should an app decide for readers?
+## What should an app decide for me?
 
 A local app might rank bakeries by distance, an allergy group might show only shops that answer ingredient questions and a reader might want every followed post in time order. They can all use the same network. A newcomer can choose a service with sensible defaults without agreeing to those defaults forever.
 
@@ -36,9 +36,11 @@ An app can profitably offer a better selection. It gains a different power if it
 
 Suppose a group floods Alice's replies with abuse. Blocking one account at a time leaves her to do all the work and offers little protection if the group can create new accounts immediately. A host can limit new replies, hold messages from unfamiliar accounts for review or suspend a connection to the source. A smaller community might admit messages only from hosts it knows.
 
-Each approach has a cost. Priority for familiar accounts disadvantages newcomers. A shared service can detect patterns across several hosts, but an erroneous warning can then follow an innocent person everywhere. A local moderator may understand a dispute better and also be involved in it. A large integrated platform has two genuine operational advantages: it observes **global behavioural signals** (IP addresses, device fingerprints, coordinated signup bursts and hash-matching for illegal material) that independent servers and public-only labellers cannot see, and it can fund dedicated legal teams to comply with laws covering child sexual abuse material, terrorism and defamation (such as the UK Online Safety Act and EU Digital Services Act). Volunteer hosts on federated networks face real personal legal liability and moderator burnout when handling those same duties. Its mistakes, however, can be equally comprehensive.
+Each approach has a cost. Priority for familiar accounts disadvantages newcomers. A shared service can detect patterns across several hosts, but an erroneous warning can then follow an innocent person everywhere. A local moderator may understand a dispute better and also be involved in it. A large integrated platform can suspend abusive accounts across its whole service quickly. It can also notice signs that public posts do not show, such as many accounts opened from one device, and pay for legal specialists. Its mistakes can be equally comprehensive.
 
-As [superintelligence lowers the cost of generating convincing synthetic harassment and astroturfing](../choosing-a-network/what-could-superintelligence-change.md#how-many-of-the-participants-are-real), manual blocking falls further behind. Open networks can respond by letting readers run **user-controlled filtering and ranking agents** alongside shared abuse signals—keeping selection accountable to the reader rather than one platform's engagement target.
+Volunteer hosts can have legal duties over illegal material too. The UK's Online Safety Act [adjusts safety duties to the size and risk of a service](https://www.gov.uk/government/publications/online-safety-act-explainer/online-safety-act-explainer), but someone still has to carry them out. Include that work in the cost of an independent host.
+
+[Superintelligence could make fake accounts and convincing abuse much cheaper](../choosing-a-network/what-could-superintelligence-change.md#how-many-of-the-participants-are-real). Blocking them one at a time would fall further behind. An agent chosen by the reader could filter and rank posts with the help of shared warnings, while still answering to the reader.
 
 Give the person receiving messages immediate control over contact. Let hosts act quickly on credible reports and share enough evidence to identify coordinated abuse without circulating private conversations. Give a reason for a restriction where safe, a route to independent review and a date to reconsider any wide restriction. Someone reviewing a host's decision can restore a connection or correct a warning. They should have no power to overturn Alice's own refusal of contact.
 

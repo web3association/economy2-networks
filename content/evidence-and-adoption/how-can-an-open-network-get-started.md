@@ -10,7 +10,7 @@ Find a group that already needs to deal with one another. Identify the missing c
 
 ## Can the first participants afford to wait?
 
-Return to [the mill and five bakeries](../understanding-networks/why-does-a-network-become-more-valuable.md#who-will-move-first) (the earlier 1,000-order-per-bakery scenario rather than the 2,000-order four-year supply contract). Each bakery places 1,000 orders a year. The new provider charges the mill 4p per order instead of 10p. While both accounts are needed the mill pays another £100 a year in staff time. One bakery has joined. A second can save £25 in work at an annual cost of £10, but only if the mill also joins.
+Return to [the mill and five bakeries](../understanding-networks/why-does-a-network-become-more-valuable.md#who-will-move-first). Each bakery places 1,000 orders a year, half as many as in the four-year supply contract. The new provider charges the mill 4p per order instead of 10p. While both accounts are needed the mill pays another £100 a year in staff time. One bakery has joined. A second can save £25 in work at an annual cost of £10, but only if the mill also joins.
 
 Give the mill and the second bakery an agreement that takes effect when both accept. The mill saves 2,000 × 6p less £100, or £20 a year. The bakery saves £15. Now suppose the bakery has to spend £45 once to adapt its till. It expects only two more years at its present premises. Ignore interest for this example.
 
@@ -24,9 +24,17 @@ Coordinating a date solved one problem. Sharing the installation cost solved ano
 
 The £25 is a gain to these two participants. Some of the saving is lost fee income elsewhere. Before contributing public money, count the work saved, extra equipment, consequences for customers left behind and any reduction in the cost of the old service. A grant can decide who pays. It cannot make an extra hour of work disappear.
 
-Also test two forces that change this calculation in practice: **incumbent countermeasures** and **cheaper software integration**. An established provider rarely sits still—it can offer targeted loyalty rebates tied to exclusivity, bundle till hardware or working-capital credit, throttle external bridges or offer to buy the challenger. Conversely, as [superintelligence lowers the cost of adapting tills and running parallel accounts](../choosing-a-network/what-could-superintelligence-change.md#does-cheap-switching-end-the-advantage-of-size), smaller groups can cross the switching threshold sooner whenever access remains open.
+Two forces could change this calculation. The present provider may respond with rebates for staying loyal, till equipment, credit or an offer to buy the challenger. It could also make connecting harder. On the other side, [software that adapts tills and runs two accounts more cheaply](../choosing-a-network/what-could-superintelligence-change.md#does-cheap-switching-end-the-advantage-of-size) would let smaller groups gain from moving sooner, provided access stays open.
 
-Real launches show five distinct cold-start patterns: **regulatory mandates** that force incumbents to connect together (Brazil's Pix, EU SEPA Instant, UK Open Banking); **niche or single-player utility** where a tool pays for itself before network effects arrive (email, or dollar stablecoins in high-inflation corridors); **crisis-driven migration waves** (such as users leaving X for Bluesky); **subsidy-funded surges** that contract when support tapers (ONDC retail orders and Web3 liquidity mining); and **slow voluntary launches** when incumbents keep their existing customers (US FedNow). Match the launch strategy to the actual barrier rather than assuming subsidies alone create durable adoption.
+Launches can overcome a slow start in different ways.
+
+* **A rule can require providers to connect.** Brazil's central bank made large banks join Pix, and the European Union requires euro-area providers to offer instant transfers.
+* **A tool can be useful before others join.** Someone might want a dollar token as savings, whoever else uses it.
+* **A crisis can move many people together.** A sudden change of policy at one social network can send a wave of users to another.
+* **A subsidy can bring early orders.** [Orders on India's open commerce network fell](what-working-networks-deliver.md#could-sellers-reach-buyers-without-surrendering-the-shopfront) after incentives were cut.
+* **Providers can join voluntarily.** Growth may be slow if established firms keep their customers without joining.
+
+Match the approach to whatever is stopping people from joining. [Compare what these launches achieved](what-working-networks-deliver.md#can-competing-providers-reach-most-people-through-one-public-service).
 
 ## Which route gives people a reason to join?
 

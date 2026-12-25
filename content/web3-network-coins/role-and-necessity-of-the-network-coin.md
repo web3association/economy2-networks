@@ -16,7 +16,7 @@ Keep the same operators, rights to join, records and service standards. Pay in e
 
 * A [social network](../social-media-networks/who-pays-to-keep-the-social-network-open.md) can carry a post between independent hosts paid by their customers. If only one dealer supplies a coin required for delivery, that dealer could block a post by refusing to sell. If funding a common directory is the only gap, compare pooled purchases of that service.
 * A [marketplace](../commerce-networks/who-refunds-the-buyer-when-an-order-fails.md) might keep a seller's deposit to cover refunds. If an independent custodian can settle claims under the agreed rules and a second can replace it, a deposit in the buyer's currency avoids needing to sell a volatile asset precisely when an order fails.
-* A payment network that admits competing operators may still depend on one institution to settle their earnings. If that institution can prevent a rival from earning at all, a coin that operators can obtain and spend without it can change who is able to offer a service. This also underpins one of the strongest modern cases for open Web3 rails under [superintelligence](../choosing-a-network/what-could-superintelligence-change.md): **automated software agents** cannot easily open traditional bank accounts, yet need programmable, sub-penny machine-to-machine payments with revocable [spending limits](../governance-and-exit/can-i-stop-every-agent-and-still-buy-directly.md). Even there, test using an existing network's coin or a layer-2 service first before issuing a new coin.
+* A payment network that admits competing operators may still depend on one institution to settle their earnings. If that institution can prevent a rival from earning at all, a coin that operators can obtain and spend without it can change who is able to offer a service. The same reason may apply to [automated agents](../choosing-a-network/what-could-superintelligence-change.md) that cannot open a bank account but need to make many small payments within [limits their owner can withdraw](../governance-and-exit/can-i-stop-every-agent-and-still-buy-directly.md). Test the same option using an existing network's coin first.
 
 **Can independent providers enforce their bargain?**
 
@@ -134,10 +134,12 @@ Take the [£10,000 annual programme](../choosing-a-network/who-pays-and-who-gain
 | --- | ---: | ---: | ---: |
 | Invoice and settle through one bank | £200 | 8 | £10,000 + £200 + £800 = £11,000 |
 | Accept receipts from two independent providers | £500 | 2 | £10,000 + £500 + £200 = £10,700 |
-| Pay directly in an existing token or on a shared layer-2 network (with enshrined fee sponsorship) | £300 | 5 (or 1–2 on an independent L1/L2) | £10,000 + £300 + £500 = £10,800 (or £10,400–£10,500) |
+| Pay directly in an existing token | £300 | 5 | £10,000 + £300 + £500 = £10,800 |
 | Use a native coin with independent buyers | £800 | 1 | £10,000 + £800 + £100 = £10,900 |
 
-For most new services, deploying as a **layer-2 network inheriting consensus security from an existing open ledger**—and settling fees in that base ledger's coin or through protocol-level multi-token paymasters—captures independent operator entry and automatic penalty enforcement without forcing users to hold a brand-new volatile coin. Vary the cost per day of cover and keep every route in the comparison. Divide the extra running cost by the days saved to find where two options tie.
+A service built on an existing open ledger, often called a **layer-2 network**, is another route to price. It can use the underlying ledger to settle payments and enforce penalties without asking users to hold a new coin. Users still depend on that ledger and on [whoever can change the service's rules](../web3-networks/how-web3-networks-operate.md#can-one-service-process-payments-for-many-shops).
+
+Vary the cost per day of cover and keep every route in the comparison. Divide the extra running cost by the days saved to find where two options tie.
 
 * At £20 per day, invoicing costs £10,360 and wins. An existing token costs £100 more to run and saves three days. The two tie at £33⅓ per day.
 * Above £33⅓ the existing token leads until £66⅔. At £50 per day the bank and the pair of providers both cost £10,600. Stopping at that comparison misses the existing token at £10,550.
