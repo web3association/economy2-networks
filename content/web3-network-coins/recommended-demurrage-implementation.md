@@ -4,9 +4,9 @@ description: "Set a predictable charge, protect payment claims and check what le
 
 # Holding charge rates, discounts and safeguards
 
-First remove unjustified rewards and guarantees and [send passive fee and ordering income to the treasury](../choosing-a-network/can-ownership-pay-for-more-ownership.md#does-destroying-fees-remove-the-passive-gain). If owners can still gain a persistent advantage from [withholding coins or acquiring more through ownership alone](../choosing-a-network/can-ownership-pay-for-more-ownership.md), charge for holding them. Set the base rate so that [even the lowest reduced rate stops ownership compounding](#set-the-rate-and-the-fees-together), and go no higher than that requires. Include balances used for staking, collateral and fees even if customers pay in other money.
+First remove unjustified rewards and guarantees and [send passive fee and ordering income to the treasury](../choosing-a-network/can-ownership-pay-for-more-ownership.md#does-destroying-fees-remove-the-passive-gain). If owners can still gain a persistent advantage from [withholding coins or acquiring more through ownership alone](../choosing-a-network/can-ownership-pay-for-more-ownership.md), charge for holding them. Set the standard rate so that [even the lowest reduced rate stops ownership compounding](#set-the-rate-and-the-fees-together), and go no higher than that requires. Include balances used for staking, collateral and fees even if customers pay in other money.
 
-Credit receipts to a treasury and count each balance once, including where an intermediary holds the coins. Keep decisions about the [coin supply](the-case-for-demurrage.md#would-issuing-coins-achieve-as-much), the price of scarce processing time and payments for useful work separate. Plan the base and reduced rates together and publish what each reduction costs.
+Credit receipts to a treasury and count each balance once, including where an intermediary holds the coins. Keep decisions about the [coin supply](the-case-for-demurrage.md#would-issuing-coins-achieve-as-much), the price of scarce processing time and payments for useful work separate. Plan the standard and reduced rates together and publish what each reduction costs.
 
 For a service that only needs funding, [compare subscriptions, fees and issuance](../choosing-a-network/who-pays-and-who-gains-control.md) on the same terms. A [voluntary comparison](how-to-pilot-review-and-stop-a-holding-charge.md) can show which service people would buy. It cannot determine a common rule for keeping money. The rates below illustrate the calculations.
 
@@ -35,29 +35,29 @@ A computing supplier's deposit poses a different question. Suppose it must keep 
 Two limits apply. Work out both on the same opening balances.
 
 * **The floor** applies to the lowest rate anyone can obtain once every reduction and linked loan is counted. It is the best low-risk return an owner can keep after tax and after paying for work, losses and access, less the growth in the total supply of coins. At that rate the coins stop paying for a larger share. Where the owner can also spend at once and gains power by holding indefinitely, go slightly above it so that a small cost remains.
-* **The ceiling** applies to the base rate. It is the most people can afford on the balances they have to keep for wages, stock and emergencies.
+* **The ceiling** applies to the standard rate. It is the most people can afford on the balances they have to keep for wages, stock and emergencies.
 
-**Set the lowest reduced rate at the floor. Then set the base rate above it by the reduction needed to attract useful services.** This is the **lowest effective rate** that can both reward activity and stop ownership compounding. If nobody receives a reduction, the base rate is the floor itself.
+**Set the lowest reduced rate at the floor. Then set the standard rate above it by the reduction needed to attract useful services.** This is the **lowest effective rate** that can both reward activity and stop ownership compounding. If nobody receives a reduction, the standard rate is the floor itself.
 
 Take a 4% low-risk return on a steady supply and a two-point reduction for a useful service. The owner starts with a tenth of the coins and reinvests everything. The treasury spends what it collects on work by others.
 
-| Base rate | Reduced rate | Provider's share after twenty years | Share if left idle at the base rate |
+| Standard rate | Reduced rate | Provider's share after twenty years | Share if left idle at the standard rate |
 | ---: | ---: | ---: | ---: |
 | 5% | 3% | 12.20% | 3.58% |
 | 6% | 4% | 10.00% | 2.90% |
 | 7% | 5% | 8.18% | 2.34% |
 
-The incentive is the same two points in every row. At 5% the base rate is too low, because the reduction hands back part of the advantage. At 6% the provider is better off than an idle holder and still gains no share. At 7% the provider's share falls, which may suit a coin whose indefinite retention confers power.
+The incentive is the same two points in every row. At 5% the standard rate is too low, because the reduction hands back part of the advantage. At 6% the provider is better off than an idle holder and still gains no share. At 7% the provider's share falls, which may suit a coin whose indefinite retention confers power.
 
-A higher base rate also falls on people who hold coins for wages or emergencies and cannot supply the service, so shrink the passive return before raising it. Suppose sending fees to the treasury cuts that return to 0.5%. The same two-point incentive now needs a base rate of only 2.5%.
+A higher standard rate also falls on people who hold coins for wages or emergencies and cannot supply the service, so shrink the passive return before raising it. Suppose sending fees to the treasury cuts that return to 0.5%. The same two-point incentive now needs a standard rate of only 2.5%.
 
-If the base rate would exceed the ceiling, reduce the protected return or the reduction until the two fit. If the floor alone is above the ceiling, no rate can do both jobs until the return falls. If no protected return is left, the floor is zero and only the power to withhold coins could justify a charge. A temporary bond genuinely at risk belongs outside this test. Price that commitment against competing offers.
+If the standard rate would exceed the ceiling, reduce the protected return or the reduction until the two fit. If the floor alone is above the ceiling, no rate can do both jobs until the return falls. If no protected return is left, the floor is zero and only the power to withhold coins could justify a charge. A temporary bond genuinely at risk belongs outside this test. Price that commitment against competing offers.
 
 Supply matters because the aim is to stop ownership alone from increasing a share. Suppose an owner has 10,000 of 100,000 coins, staking pays 4% after costs and the network issues 3,000 more coins to other people during the year. With no charge the owner ends with 10,400 of 103,000, about 10.10%. A 1% charge on the opening balance leaves 10,300, exactly 10%. A 4% charge leaves 10,000, about 9.71%, so it takes more than the advantage. A shrinking supply works the other way. If the network destroys 4% of its coins and pays no reward, only a 4% charge keeps the owner's share from rising.
 
 Suppose a shop needs 1,000 coins throughout a year and can afford ten coins for holding them. Under a simple annual assessment the limit is 1%. A guaranteed passive reward of 2% on the same opening balance would still leave ten coins of gain. The floor is 2% and the ceiling 1%, so no uniform rate both eliminates that gain and stays within the limit. Remove or reprice the guarantee before charging every shop more. If repricing cuts the reward to 0.6%, a 0.6% charge ends the gain and costs the shop six coins.
 
-The floor can move once a charge is announced. Suppose every coin is staked, users pay £4,000 a year in fees to the holders of 100,000 coins and buyers insist on 4% after the charge. A 4% charge takes the price from £1 to 50p. The same fees now buy 8,000 coins, an 8% reward. Raising the charge to 8% takes the price to about 33.3p, a further fall of a third, and the reward to 12%. Each rise in the charge is matched by a rise in the reward, so a higher base rate cannot solve this on its own. Equivalent issuance would do no better. Send those fees to the treasury first and set the rate on the advantage that remains. Check it again after the [price of the coin responds](../choosing-a-network/can-ownership-pay-for-more-ownership.md#what-can-a-holding-charge-not-stop).
+The floor can move once a charge is announced. Suppose every coin is staked, users pay £4,000 a year in fees to the holders of 100,000 coins and buyers insist on 4% after the charge. A 4% charge takes the price from £1 to 50p. The same fees now buy 8,000 coins, an 8% reward. Raising the charge to 8% takes the price to about 33.3p, a further fall of a third, and the reward to 12%. Each rise in the charge is matched by a rise in the reward, so a higher standard rate cannot solve this on its own. Equivalent issuance would do no better. Send those fees to the treasury first and set the rate on the advantage that remains. Check it again after the [price of the coin responds](../choosing-a-network/can-ownership-pay-for-more-ownership.md#what-can-a-holding-charge-not-stop).
 
 Now remove the reward. At a 1% effective rate an untouched holding retains about 90.44% of its units after ten years. Compare a slower decline with the cost of maintaining ordinary reserves. If the service costs nothing to run, the choice still exists. The network must decide how much persistence to allow and what to do with the receipts. Neither a universal rate nor the response of holders follows from this arithmetic.
 
@@ -86,9 +86,9 @@ Set a ceiling, dates for review, the notice period and the approvals needed to c
 
 For an optional trial, keep the rate fixed until expiry and seek fresh consent for any extension. For a common rule protect agreed terms and allow time for people to change arrangements. A surplus can support lower service fees or an authorised distribution independent of balances. A larger budget alone cannot justify a higher rate.
 
-## Base and reduced rates
+## Standard and reduced rates
 
-Rewarding useful activity by charging less is one of the main strengths of demurrage. The network needs no new coins to do it, and a base rate [set with the reduction in mind](#set-the-rate-and-the-fees-together) still stops ownership compounding.
+Rewarding useful activity by charging less is one of the main strengths of demurrage. The network needs no new coins to do it, and a standard rate [set with the reduction in mind](#set-the-rate-and-the-fees-together) still stops ownership compounding.
 
 Open a category where the evidence shows a shortage that an incentive can address. Possible candidates include independent participation in validation, executable exchange quotes, [loans that reach another user](stable-demand-incentives-and-network-effects/financial-liquidity-incentive-options.md#single-asset-lending-and-borrowing) or collateral that guarantees a useful commitment. Require the service from anyone seeking the reduction, regardless of organisation or account type.
 
@@ -110,13 +110,13 @@ Limit the total subsidy. If dealers qualify on 300,000 coins instead of 200,000,
 
 When Alice lends Bob 1,000 coins, Bob receives coins and Alice receives a claim. The treasury charges the actual coins once, first while Bob holds them and then while others do. The terms of Alice's claim determine what Bob owes. A reduction in the claim transfers nothing to the treasury.
 
-Bob pays an oven maker immediately. In this example the base rate is 5% for a year. Bob pledges a separate 1,000 coins of his own. Assume the pledge independently earns a 3% rate. Alice and Bob agree to a debt that also falls by 3% over the year. Use simple annual rates with settlement at year end.
+Bob pays an oven maker immediately. In this example the standard rate is 5% for a year. Bob pledges a separate 1,000 coins of his own. Assume the pledge independently earns a 3% rate. Alice and Bob agree to a debt that also falls by 3% over the year. Use simple annual rates with settlement at year end.
 
 | Item | Opening amount | Change over a year | Final result |
 | --- | ---: | ---: | --- |
 | Alice's claim against Bob | 1,000 | −30 by agreement | Bob owes Alice 970 |
 | Bob's pledged coins | 1,000 | −30 to the treasury | 970 available to settle the debt |
-| Coins the oven maker keeps at the base rate | 1,000 | −50 to the treasury | 950 available to spend |
+| Coins the oven maker keeps at the standard rate | 1,000 | −50 to the treasury | 950 available to spend |
 
 After repayment Alice has 970 coins, the oven maker has 950 and the treasury has 80. That accounts for all 2,000 opening coins. Counting the 30 written off Alice's claim as a further treasury receipt would overstate the proceeds. In a voluntary trial, if the oven maker chooses an ordinary account immediately, it keeps 1,000. The treasury then collects only the 30 on Bob's pledge. The loan contract is unchanged.
 
@@ -136,7 +136,7 @@ Return to the original 970 repayment. A volunteer with access to an ordinary acc
 
 Now compare a loan with leaving the coin altogether. Suppose Alice could sell 1,000 coins for £1,000, keep the pounds at no cost and buy back at £1 per coin in a year. With those prices certain she would recover 1,000 outside the network. Conversion costs above £30 for the round trip would reverse the comparison with a certain repayment of 970. If the future price is uncertain, include that risk. A charge on coins alone gives no reason to assume lenders will accept a falling claim.
 
-For loans with identical security and timing, a borrower could choose the cheapest offer first, breaking ties by time of arrival. This can favour fast providers. A periodic auction could divide equal offers proportionally at the cost of making borrowers wait. If Alice and Carol each offer 1,000 and only Alice lends, Carol's waiting balance pays the base rate and falls to 950. Offering more coins than anyone can borrow is a weak reason for a discount. Check refused applications as well as offers. Demand for credit without collateral can coexist with no demand for borrowing against a full pledge.
+For loans with identical security and timing, a borrower could choose the cheapest offer first, breaking ties by time of arrival. This can favour fast providers. A periodic auction could divide equal offers proportionally at the cost of making borrowers wait. If Alice and Carol each offer 1,000 and only Alice lends, Carol's waiting balance pays the standard rate and falls to 950. Offering more coins than anyone can borrow is a weak reason for a discount. Check refused applications as well as offers. Demand for credit without collateral can coexist with no demand for borrowing against a full pledge.
 
 Purchasing power can rise during the year. A debt and matching pledge of 970 still cancel in coins. A person holding 950 after the charge needs an increase in purchasing power of 1,000 ÷ 950 − 1, about 5.26%, to buy the original basket. To decide when to buy the oven, Bob must also compare the future oven price with the income he could earn from earlier baking.
 

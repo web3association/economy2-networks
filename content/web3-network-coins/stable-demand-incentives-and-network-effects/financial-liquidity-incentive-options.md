@@ -6,7 +6,7 @@ description: "Which exchange, lending and collateral arrangements could justify 
 
 Suppose an operator needs to sell 1,000 network coins every Friday to pay wages. A trading pool, a stock of assets users can exchange at prices set by a rule, advertises 20,000 coins. Can it deliver a better price for those sales, week after week, than a dealer paid directly to quote? What changes when the largest provider withdraws?
 
-A discount on a recurring holding charge, or demurrage, rewards a service without creating new coins. Set the base rate high enough that [the discounted rate still stops ownership compounding](../recommended-demurrage-implementation.md#set-the-rate-and-the-fees-together). The discount also gives up income, so the service has to be worth it. Start with [the case for collecting the charge at all](../who-pays-under-holding-charges-and-transaction-fees.md). For an agreed charge, compare the uniform rate, a targeted reduction and direct payment for the same improvement.
+A discount on a recurring holding charge, or demurrage, rewards a service without creating new coins. Set the standard rate high enough that [the discounted rate still stops ownership compounding](../recommended-demurrage-implementation.md#set-the-rate-and-the-fees-together). The discount also gives up income, so the service has to be worth it. Start with [the case for collecting the charge at all](../who-pays-under-holding-charges-and-transaction-fees.md). For an agreed charge, compare the uniform rate, a targeted reduction and direct payment for the same improvement.
 
 ## Financial liquidity objectives
 
@@ -18,7 +18,7 @@ Count the additional capacity available at the specified price and time. A nomin
 
 For illustration take a 5% annual rate and a reduced 2% rate on 20,000 actual coins held in a qualifying market throughout the year. With one collection date and £1 per coin, receipts fall from £1,000 to £400. The £600 difference is the cost of the concession to the budget. Participants might also earn fees, bear operational risks and lose money on the other asset.
 
-That calculation assumes all 20,000 coins would otherwise have paid the full rate. In a voluntary scheme, if only 15,000 would have stayed, receipts instead fall from £750 to £400. The £350 difference could beat a £400 contract for the same result. A movement of coins between tariffs can leave the total available to trade unchanged. [Check both participation and the budget](../recommended-demurrage-implementation.md#base-and-reduced-rates).
+That calculation assumes all 20,000 coins would otherwise have paid the full rate. In a voluntary scheme, if only 15,000 would have stayed, receipts instead fall from £750 to £400. The £350 difference could beat a £400 contract for the same result. A movement of coins between tariffs can leave the total available to trade unchanged. [Check both participation and the budget](../recommended-demurrage-implementation.md#standard-and-reduced-rates).
 
 Return to full participation. Suppose 900 out of 1,000 weekly orders already go through at the required price and time. A £400 annual contract with a dealer and the £600 discount would each bring completions to 960. If those extra orders are worth 15p each, the gain over 50 weeks is 60 × 50 × £0.15 = £450. Pay the dealer. If each is worth 10p, the gain falls to £300 and neither offer pays for itself. This treats the subsidy as a cost to the programme and the additional trades as its objective. To judge the net gain to society, count what dealers actually give up to provide the service and what other work the budget could have bought.
 
@@ -96,7 +96,7 @@ There is no reason to assume that both services deserve the same discount. A lar
 
 Imagine the same 1,000 coins are lent back to a related party and offered again. After nine cycles the records could show 10,000 offered and 9,000 borrowed. This assumes the rules permit each new claim to support the next loan. A requirement for separate unencumbered collateral can prevent that sequence.
 
-If every loan and matching debt falls by the same amount, the gains and losses on the internal claims cancel. The last 1,000 real coins waiting to be lent still pay the base rate. Paying for gross loans or the share of offers borrowed would instead reward the appearance of demand.
+If every loan and matching debt falls by the same amount, the gains and losses on the internal claims cancel. The last 1,000 real coins waiting to be lent still pay the standard rate. Paying for gross loans or the share of offers borrowed would instead reward the appearance of demand.
 
 There is a second test. Suppose a related party already has a separate 1,000 coins and automatically qualifies for a 3% collateral rate by taking the loan. That real balance loses 30 instead of 50. The group saves 20 even if every internal loan and debt cancels exactly. Require independent evidence of extra service for the collateral reduction, including any [additional discount for locking](../recommended-demurrage-implementation.md#qualification-rules). If that cannot be established, withhold the discount.
 

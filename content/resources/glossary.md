@@ -78,6 +78,7 @@ A bakery can change its app while keeping the same host, sell through several se
 | Prompt injection | Hiding instructions in material an automated agent reads so that it acts against the person it works for. |
 | Protocol | Rules that participants follow to exchange messages and act on them. A public specification allows people to inspect the rules. |
 | Redemption | Obtaining what an issuer promises in return for a claim. Selling the claim to another holder is a separate transaction. |
+| Reduced rate | A lower holding charge for a balance committed to a useful service. The lowest one still has to stop a passive owner's share growing. |
 | Relay | A service that passes messages or updates between participants, such as changes to posts from different hosts. |
 | Replication | Keeping additional copies. Copies under the same control can fail together. |
 | Reservation | An amount or place set aside while an instruction can still take effect. A late reply alone cannot safely release it. |
@@ -92,6 +93,7 @@ A bakery can change its app while keeping the same host, sell through several se
 | Smart contract | A program that applies agreed rules to recorded inputs. Its result depends on the inputs and any power to change it. |
 | Spread | The gap between the price a dealer will pay to buy an asset and the price at which it will sell. |
 | Staking | Committing assets to participate in running or securing a network. |
+| Standard rate | The holding charge on balances that receive no reduction. It sits above the lowest reduced rate by the incentive a useful service needs. |
 | Switching cost | Time, expense or lost benefit incurred when changing provider. Having to re-establish a reputation can cost more than transferring files. |
 | Token | An asset, unit or claim recorded using an existing network. |
 | Treasury | Assets held and spent under collective rules to fund agreed work. |

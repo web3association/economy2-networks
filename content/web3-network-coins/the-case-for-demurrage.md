@@ -8,11 +8,11 @@ If an owner can keep acquiring more of the network at little risk simply by owni
 
 First remove automatic bonuses, underpriced guarantees and restrictions that serve no useful purpose. Send passive income from fees and transaction ordering to the treasury and spend it on work by others, because [destroying it still enriches holders](../choosing-a-network/can-ownership-pay-for-more-ownership.md#does-destroying-fees-remove-the-passive-gain). For a coin used only to secure the service, these changes may remove the advantage altogether.
 
-Where a lasting advantage survives and charging can curb it fairly, **use predictable demurrage**. Charge for the amount held and the time it is held. Set the base rate high enough that [even the lowest reduced rate stops ownership compounding](recommended-demurrage-implementation.md#set-the-rate-and-the-fees-together), then use the reduction to reward useful services. Charge no more than that requires, protect everyday and emergency reserves and pay separately for work, exposure to loss and time without access.
+Where a lasting advantage survives and charging can curb it fairly, **use predictable demurrage**. Charge for the amount held and the time it is held. Set the standard rate high enough that [even the lowest reduced rate stops ownership compounding](recommended-demurrage-implementation.md#set-the-rate-and-the-fees-together), then use the reduction to reward useful services. Charge no more than that requires, protect everyday and emergency reserves and pay separately for work, exposure to loss and time without access.
 
 A charge leaves the network free to expand, hold or shrink the supply. [Issuing new coins to the treasury](#would-issuing-coins-achieve-as-much) instead commits it to expanding at least as fast as the passive return, and it can reward useful activity only by paying out more coins. Reserve it for an existing network that cannot yet upgrade the contracts it depends on.
 
-Consider [a family earning 4% after costs](../choosing-a-network/can-ownership-pay-for-more-ownership.md#what-does-the-owner-keep) from other users' fees. A 5% charge reduced to 3% still lets it acquire more at 1% a year. Raise the base rate to 6% and the same two-point reduction leaves it paying 4%. Supplying the service still pays better than leaving the coins idle, but the family's share no longer grows if the total supply is steady. If the supply grows, [a lower charge is enough](recommended-demurrage-implementation.md#set-the-rate-and-the-fees-together). If the family can also spend at once with negligible risk and use its permanent holding to dictate terms, aim for a small net cost. Check [combined loans and stakes](recommended-demurrage-implementation.md#can-two-losses-leave-a-gain) before concluding that the effective cost is positive.
+Consider [a family earning 4% after costs](../choosing-a-network/can-ownership-pay-for-more-ownership.md#what-does-the-owner-keep) from other users' fees. A 5% charge reduced to 3% still lets it acquire more at 1% a year. Raise the standard rate to 6% and the same two-point reduction leaves it paying 4%. Supplying the service still pays better than leaving the coins idle, but the family's share no longer grows if the total supply is steady. If the supply grows, [a lower charge is enough](recommended-demurrage-implementation.md#set-the-rate-and-the-fees-together). If the family can also spend at once with negligible risk and use its permanent holding to dictate terms, aim for a small net cost. Check [combined loans and stakes](recommended-demurrage-implementation.md#can-two-losses-leave-a-gain) before concluding that the effective cost is positive.
 
 A deposit that an operator can actually lose and a balance guaranteed on demand can warrant different terms. If reducing the required deposit and accepting other assets remove the dependence, check whether any protected return survives. If neither advantage remains, consider zero even if a deduction would raise useful income.
 
@@ -59,29 +59,6 @@ The limit of this argument is important. A lender parts with the coins. Charging
 
 The charge also leaves a wealthy holder free to top up. At a 4% return and a 5% charge, 10,000 coins lose 100 a year. At £1 a coin, £100 earned elsewhere puts them back. If the price falls when the charge is announced, a new buyer may face no net cost or even gain share as before. [Follow what a holding charge cannot stop](../choosing-a-network/can-ownership-pay-for-more-ownership.md#what-can-a-holding-charge-not-stop). Where a large share confers power, limit votes directly, open entry and [review purchases of rivals](../choosing-a-network/who-should-own-the-network.md#how-can-control-of-infrastructure-be-limited). Judge the charge on the extra power that ownership of this particular coin would otherwise buy.
 
-## Can different prices for different services cover the bill?
-
-Suppose a network has promised £10,000 a year of work. It expects 100,000 transfers. People making small payments will pay up to 5p each. At 10p, assume 30,000 of those payments disappear. A fee that would have covered the bill on paper now raises £7,000. Charging 5p and keeping all the payments raises £5,000. These are hypothetical responses, chosen to expose the decision.
-
-First try two prices for different levels of service. Let 30,000 small orders pay 5p for ordinary processing and the other 70,000 pay an average 12.15p for a guaranteed deadline. The first group provides £1,500. The rest need to cover £8,500 ÷ 70,000, just over 12.14p each. At 12.15p they provide £8,505. That leaves only £5 for any extra cost of the guarantee. At 13p for the second group, receipts reach £10,600 and the operator could spend up to £600 more to deliver the guarantee.
-
-At 12.15p, losing 10,000 of the more expensive orders cuts receipts to £1,500 + £7,290 = £8,790. If those 10,000 orders switch to the cheaper service, they add £500 back, leaving £9,290. If the lower tariff depends on the size of a payment, two small payments at 5p each can cost less than one larger payment at 12.15p and use two places. Check demand for the guarantee, the cost of monitoring and the effect on [scarce capacity](../choosing-a-network/who-gets-the-next-place.md) before relying on either rule.
-
-There is also a simpler way to vary the bill where the network can see each payment amount. A fee of 0.1% on £10 million of payments raises £10,000 even if users split payments, provided the network carries forward fractions of a penny. A £2 order costs 0.2p and a £10,000 order costs £10. A large customer able to settle elsewhere for 10p has a strong reason to leave. A cap can retain the customer at the cost of losing the expected income. The network may see only a single settlement between two businesses covering thousands of orders. Recalculate on the value it can actually charge and allow for the extra work if customers split orders.
-
-## What else could pay for a 5p tariff?
-
-If everyone needs the same 5p tariff, compare four ways to cover the remaining £5,000.
-
-| Additional source | What has to be true? | Strongest objection |
-| --- | --- | --- |
-| 100 subscriptions at £50 | Members value guaranteed access enough to commit | If only 60 join, receipts fall £2,000 short |
-| A customer or sponsor buys £5,000 of standby capacity | The purchase leaves enough capacity for other users | Renewal may depend on a veto over who can trade |
-| A 0.5% annual charge on a million coins | The full balance qualifies and receipts realise £1 a coin | Discounts, lower sale prices or collection costs can reopen the gap |
-| Issue new coins to operators | Buyers will pay enough for the issue and dilution is acceptable | Supply changes may affect existing commitments or confidence |
-
-If 100 members will sign without demanding special privileges, subscriptions can preserve the 5p tariff and avoid changing every wallet and contract. If only 60 sign, ask whether the remaining £2,000 justifies a smaller, 0.2% charge on the full stock or whether another customer can buy the remaining capacity. Recalculate the bill if selling that capacity costs more to deliver.
-
 ## Would issuing coins achieve as much?
 
 No. It can copy what a charge does to shares of ownership, but it dictates how fast the supply must grow and has no charge to reduce for people who supply a useful service.
@@ -113,7 +90,7 @@ Changing a charge can move prices as well, because people may want to hold fewer
 
 **What happens to incentives?**
 
-A charge can reward useful activity by taking less. Suppose the base rate is 6%, holders who supply a useful service pay 4% and half of all coins qualify. Ignore fees for this comparison. The network creates no coins to pay for the incentive.
+A charge can reward useful activity by taking less. Suppose the standard rate is 6%, holders who supply a useful service pay 4% and half of all coins qualify. Ignore fees for this comparison. The network creates no coins to pay for the incentive.
 
 To give everyone the same shares by issuing coins, the supply has to grow by about 6.38% and qualifying holders have to receive new coins worth about 2.13% of their balances. The network is now paying out new coins in proportion to what people own. Set that reward too high and ownership compounds again. A reduction has a natural limit, because the most it can do is cancel the charge. It can never add coins to a balance.
 
@@ -127,9 +104,32 @@ A new network can design for all three from the start. Contracts can read the cu
 
 Issue coins for this purpose only as a stopgap on an existing network, where essential contracts cannot be upgraded or [allowed to run off](#what-changes-after-launch) in time and nobody was promised a fixed supply. Publish the plan for the upgrade and the date when a charge will replace the issue.
 
-Separate settings for the base rate, the reductions and the supply give the network more control. They also give more power to whoever sets them, so publish a ceiling, a notice period and [the approvals needed for a change](recommended-demurrage-implementation.md#who-controls-the-proceeds).
+Separate settings for the standard rate, the reductions and the supply give the network more control. They also give more power to whoever sets them, so publish a ceiling, a notice period and [the approvals needed for a change](recommended-demurrage-implementation.md#who-controls-the-proceeds).
 
 If existing promises rule out a charge and new coins alike, compare benefits from reducing service scope, pooling maintenance with another network or negotiating a separate voluntary service. There is no authority to charge people merely because other funding fell short.
+
+## Can different prices for different services cover the bill?
+
+Suppose a network has promised £10,000 a year of work. It expects 100,000 transfers. People making small payments will pay up to 5p each. At 10p, assume 30,000 of those payments disappear. A fee that would have covered the bill on paper now raises £7,000. Charging 5p and keeping all the payments raises £5,000. These are hypothetical responses, chosen to expose the decision.
+
+First try two prices for different levels of service. Let 30,000 small orders pay 5p for ordinary processing and the other 70,000 pay an average 12.15p for a guaranteed deadline. The first group provides £1,500. The rest need to cover £8,500 ÷ 70,000, just over 12.14p each. At 12.15p they provide £8,505. That leaves only £5 for any extra cost of the guarantee. At 13p for the second group, receipts reach £10,600 and the operator could spend up to £600 more to deliver the guarantee.
+
+At 12.15p, losing 10,000 of the more expensive orders cuts receipts to £1,500 + £7,290 = £8,790. If those 10,000 orders switch to the cheaper service, they add £500 back, leaving £9,290. If the lower tariff depends on the size of a payment, two small payments at 5p each can cost less than one larger payment at 12.15p and use two places. Check demand for the guarantee, the cost of monitoring and the effect on [scarce capacity](../choosing-a-network/who-gets-the-next-place.md) before relying on either rule.
+
+There is also a simpler way to vary the bill where the network can see each payment amount. A fee of 0.1% on £10 million of payments raises £10,000 even if users split payments, provided the network carries forward fractions of a penny. A £2 order costs 0.2p and a £10,000 order costs £10. A large customer able to settle elsewhere for 10p has a strong reason to leave. A cap can retain the customer at the cost of losing the expected income. The network may see only a single settlement between two businesses covering thousands of orders. Recalculate on the value it can actually charge and allow for the extra work if customers split orders.
+
+## What else could pay for a 5p tariff?
+
+If everyone needs the same 5p tariff, compare four ways to cover the remaining £5,000.
+
+| Additional source | What has to be true? | Strongest objection |
+| --- | --- | --- |
+| 100 subscriptions at £50 | Members value guaranteed access enough to commit | If only 60 join, receipts fall £2,000 short |
+| A customer or sponsor buys £5,000 of standby capacity | The purchase leaves enough capacity for other users | Renewal may depend on a veto over who can trade |
+| A 0.5% annual charge on a million coins | The full balance qualifies and receipts realise £1 a coin | Discounts, lower sale prices or collection costs can reopen the gap |
+| Issue new coins to operators | Buyers will pay enough for the issue and dilution is acceptable | Supply changes may affect existing commitments or confidence |
+
+If 100 members will sign without demanding special privileges, subscriptions can preserve the 5p tariff and avoid changing every wallet and contract. If only 60 sign, ask whether the remaining £2,000 justifies a smaller, 0.2% charge on the full stock or whether another customer can buy the remaining capacity. Recalculate the bill if selling that capacity costs more to deliver.
 
 ## Can a voluntary charge pay for itself?
 
