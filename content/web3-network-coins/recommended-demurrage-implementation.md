@@ -4,9 +4,9 @@ description: "Set a predictable charge, protect payment claims and check what le
 
 # Holding charge rates, discounts and safeguards
 
-First remove unjustified rewards and guarantees and [send passive fee and ordering income to the treasury](../choosing-a-network/can-ownership-pay-for-more-ownership.md#does-destroying-fees-remove-the-passive-gain). If owners can still gain a persistent advantage from [withholding coins or acquiring more through ownership alone](../choosing-a-network/can-ownership-pay-for-more-ownership.md), use the [lowest predictable rate](#set-the-rate-and-the-fees-together) that can fairly curb it, or [issue the equivalent to the treasury](the-case-for-demurrage.md#would-issuing-coins-achieve-as-much). Include balances used for staking, collateral and fees even if customers pay in other money.
+First remove unjustified rewards and guarantees and [send passive fee and ordering income to the treasury](../choosing-a-network/can-ownership-pay-for-more-ownership.md#does-destroying-fees-remove-the-passive-gain). If owners can still gain a persistent advantage from [withholding coins or acquiring more through ownership alone](../choosing-a-network/can-ownership-pay-for-more-ownership.md), charge for holding them. Set the base rate so that [even the lowest reduced rate stops ownership compounding](#set-the-rate-and-the-fees-together), and go no higher than that requires. Include balances used for staking, collateral and fees even if customers pay in other money.
 
-Credit receipts to a treasury and count each balance once, including where an intermediary holds the coins. Keep issuance, the price of scarce processing time and payments for useful work separate. Start with a uniform rate so that anyone can check what an exception costs.
+Credit receipts to a treasury and count each balance once, including where an intermediary holds the coins. Keep decisions about the [coin supply](the-case-for-demurrage.md#would-issuing-coins-achieve-as-much), the price of scarce processing time and payments for useful work separate. Plan the base and reduced rates together and publish what each reduction costs.
 
 For a service that only needs funding, [compare subscriptions, fees and issuance](../choosing-a-network/who-pays-and-who-gains-control.md) on the same terms. A [voluntary comparison](how-to-pilot-review-and-stop-a-holding-charge.md) can show which service people would buy. It cannot determine a common rule for keeping money. The rates below illustrate the calculations.
 
@@ -32,18 +32,32 @@ A computing supplier's deposit poses a different question. Suppose it must keep 
 
 ## Set the rate and the fees together
 
-The **lowest effective rate** lies between two limits. Work out both on the same opening balances.
+Two limits apply. Work out both on the same opening balances.
 
-* **The floor** is the best low-risk return an owner can keep after tax and after paying for work, losses and access, less the growth in the total supply of coins. Count every discount and linked loan. At that rate the coins stop paying for a larger share. Where the owner can also spend at once and gains power by holding indefinitely, go slightly above it so that a small cost remains.
-* **The ceiling** is the most people can afford on the balances they have to keep for wages, stock and emergencies.
+* **The floor** applies to the lowest rate anyone can obtain once every reduction and linked loan is counted. It is the best low-risk return an owner can keep after tax and after paying for work, losses and access, less the growth in the total supply of coins. At that rate the coins stop paying for a larger share. Where the owner can also spend at once and gains power by holding indefinitely, go slightly above it so that a small cost remains.
+* **The ceiling** applies to the base rate. It is the most people can afford on the balances they have to keep for wages, stock and emergencies.
 
-If the floor is below the ceiling, charge at the floor and no more. If the floor is above the ceiling, no rate can do both jobs. Reduce the protected return until the two meet. If no protected return is left, the floor is zero and only the power to withhold coins could justify a charge. A temporary bond genuinely at risk belongs outside this test. Price that commitment against competing offers.
+**Set the lowest reduced rate at the floor. Then set the base rate above it by the reduction needed to attract useful services.** This is the **lowest effective rate** that can both reward activity and stop ownership compounding. If nobody receives a reduction, the base rate is the floor itself.
+
+Take a 4% low-risk return on a steady supply and a two-point reduction for a useful service. The owner starts with a tenth of the coins and reinvests everything. The treasury spends what it collects on work by others.
+
+| Base rate | Reduced rate | Provider's share after twenty years | Share if left idle at the base rate |
+| ---: | ---: | ---: | ---: |
+| 5% | 3% | 12.20% | 3.58% |
+| 6% | 4% | 10.00% | 2.90% |
+| 7% | 5% | 8.18% | 2.34% |
+
+The incentive is the same two points in every row. At 5% the base rate is too low, because the reduction hands back part of the advantage. At 6% the provider is better off than an idle holder and still gains no share. At 7% the provider's share falls, which may suit a coin whose indefinite retention confers power.
+
+A higher base rate also falls on people who hold coins for wages or emergencies and cannot supply the service, so shrink the passive return before raising it. Suppose sending fees to the treasury cuts that return to 0.5%. The same two-point incentive now needs a base rate of only 2.5%.
+
+If the base rate would exceed the ceiling, reduce the protected return or the reduction until the two fit. If the floor alone is above the ceiling, no rate can do both jobs until the return falls. If no protected return is left, the floor is zero and only the power to withhold coins could justify a charge. A temporary bond genuinely at risk belongs outside this test. Price that commitment against competing offers.
 
 Supply matters because the aim is to stop ownership alone from increasing a share. Suppose an owner has 10,000 of 100,000 coins, staking pays 4% after costs and the network issues 3,000 more coins to other people during the year. With no charge the owner ends with 10,400 of 103,000, about 10.10%. A 1% charge on the opening balance leaves 10,300, exactly 10%. A 4% charge leaves 10,000, about 9.71%, so it takes more than the advantage. A shrinking supply works the other way. If the network destroys 4% of its coins and pays no reward, only a 4% charge keeps the owner's share from rising.
 
 Suppose a shop needs 1,000 coins throughout a year and can afford ten coins for holding them. Under a simple annual assessment the limit is 1%. A guaranteed passive reward of 2% on the same opening balance would still leave ten coins of gain. The floor is 2% and the ceiling 1%, so no uniform rate both eliminates that gain and stays within the limit. Remove or reprice the guarantee before charging every shop more. If repricing cuts the reward to 0.6%, a 0.6% charge ends the gain and costs the shop six coins.
 
-The floor can move once a charge is announced. Suppose every coin is staked, users pay £4,000 a year in fees to the holders of 100,000 coins and buyers insist on 4% after the charge. A 4% charge takes the price from £1 to 50p. The same fees now buy 8,000 coins, an 8% reward. Raising the charge to 8% takes the price to about 33.3p, a further fall of a third, and the reward to 12%. Each rise in the charge is matched by a rise in the reward. Equivalent issuance would do no better. Send those fees to the treasury first and set the rate on the advantage that remains. Check it again after the [price of the coin responds](../choosing-a-network/can-ownership-pay-for-more-ownership.md#what-can-a-holding-charge-not-stop).
+The floor can move once a charge is announced. Suppose every coin is staked, users pay £4,000 a year in fees to the holders of 100,000 coins and buyers insist on 4% after the charge. A 4% charge takes the price from £1 to 50p. The same fees now buy 8,000 coins, an 8% reward. Raising the charge to 8% takes the price to about 33.3p, a further fall of a third, and the reward to 12%. Each rise in the charge is matched by a rise in the reward, so a higher base rate cannot solve this on its own. Equivalent issuance would do no better. Send those fees to the treasury first and set the rate on the advantage that remains. Check it again after the [price of the coin responds](../choosing-a-network/can-ownership-pay-for-more-ownership.md#what-can-a-holding-charge-not-stop).
 
 Now remove the reward. At a 1% effective rate an untouched holding retains about 90.44% of its units after ten years. Compare a slower decline with the cost of maintaining ordinary reserves. If the service costs nothing to run, the choice still exists. The network must decide how much persistence to allow and what to do with the receipts. Neither a universal rate nor the response of holders follows from this arithmetic.
 
@@ -74,7 +88,9 @@ For an optional trial, keep the rate fixed until expiry and seek fresh consent f
 
 ## Base and reduced rates
 
-Begin with one base rate. Only open a new category if the evidence shows a shortage that an incentive can address. Possible candidates include independent participation in validation, executable exchange quotes, [loans that reach another user](stable-demand-incentives-and-network-effects/financial-liquidity-incentive-options.md#single-asset-lending-and-borrowing) or collateral that guarantees a useful commitment. Require the service from anyone seeking the reduction, regardless of organisation or account type.
+Rewarding useful activity by charging less is one of the main strengths of demurrage. The network needs no new coins to do it, and a base rate [set with the reduction in mind](#set-the-rate-and-the-fees-together) still stops ownership compounding.
+
+Open a category where the evidence shows a shortage that an incentive can address. Possible candidates include independent participation in validation, executable exchange quotes, [loans that reach another user](stable-demand-incentives-and-network-effects/financial-liquidity-incentive-options.md#single-asset-lending-and-borrowing) or collateral that guarantees a useful commitment. Require the service from anyone seeking the reduction, regardless of organisation or account type.
 
 Suppose the network pays for £10,000 of work with a simple 1% annual charge on one million coins worth £1 each. It is considering a reduction to 0.2% on average balances of 200,000 coins held by dealers for one year. Annual receipts fall by 200,000 × 0.8% = 1,600 coins. At £1 each the £10,000 programme is now £1,600 short. A lower rate can buy useful service but someone must replace that money or accept less other work.
 
@@ -88,7 +104,7 @@ There is a closer comparison. Charge all dealers 1% and pay each qualifying deal
 
 The relevant output may be the number of remote traders able to get a firm quote by eight. Measure that result as well. More inventory can leave the same people unserved.
 
-Limit the total subsidy. If dealers qualify on 300,000 coins instead of 200,000, the network gives up an extra 100,000 × 0.8% = 800 coins. One option is a positive minimum rate with a cap on the amount eligible. Decide how to share it when applications exceed the cap. Even a positive minimum can leave [a passive surplus](../choosing-a-network/can-ownership-pay-for-more-ownership.md#what-does-the-owner-keep). Require two things of every concession, including a full waiver. It must buy verifiable additional service more cheaply than the best available alternative, allowing for lost income, and the combined terms must prevent a lasting low-risk return to ownership alone. Test a direct payment against both conditions too. If the service is essential but the discount fails, change the contract and pay for the work and exposure separately. Protect access to ordinary balances for people unwilling to lend or take market risks.
+Limit the total subsidy. If dealers qualify on 300,000 coins instead of 200,000, the network gives up an extra 100,000 × 0.8% = 800 coins. Set a minimum rate and cap the amount eligible. Decide how to share the reduction when applications exceed the cap. A minimum that is positive but below [the floor](#set-the-rate-and-the-fees-together) can still leave [a passive surplus](../choosing-a-network/can-ownership-pay-for-more-ownership.md#what-does-the-owner-keep). Require two things of every concession. It must buy verifiable additional service more cheaply than the best available alternative, allowing for lost income, and the combined terms must prevent a lasting low-risk return to ownership alone. A full waiver meets the second only where the floor is zero. Test a direct payment against both conditions too. If the service is essential but the discount fails, change the contract and pay for the work and exposure separately. Protect access to ordinary balances for people unwilling to lend or take market risks.
 
 ## How lent coins are charged
 
@@ -170,7 +186,7 @@ A position may genuinely serve two purposes. An exchange might quote firm prices
 
 ## When to change course
 
-Publish usable receipts, reserves, service failures and withdrawals alongside changes in ownership, voting and contracting. Check what suppliers earn after losses, fees and time without access. Dealers who earn substantial trading fees may keep supplying the market without a reduction. If the discount buys no additional service or restores the advantage from ownership, let it expire. If a low-risk surplus persists without discounts, revisit guarantees, access and the rate together. Raising everyone else's bill to preserve a reward concentrated in one market could make the distribution worse.
+Publish usable receipts, reserves, service failures and withdrawals alongside changes in ownership, voting and contracting. Check what suppliers earn after losses, fees and time without access. Dealers who earn substantial trading fees may keep supplying the market without a reduction. If a discount buys no additional service, let it expire. If it restores the advantage from ownership, raise the reduced rate to the floor. If a low-risk surplus persists without discounts, revisit guarantees, access and the rate together. Raising everyone else's bill to preserve a reward concentrated in one market could make the distribution worse.
 
 Keep an ordinary payment route working through any change. If a supplier cannot honour withdrawals, secure the reserves and transfer the claims before offering further business. If no rate leaves both payments affordable and the coin useful as money, compare using a separate settlement asset. Where the problem is one poorly designed discount, withdraw that benefit on the agreed terms and retest access.
 

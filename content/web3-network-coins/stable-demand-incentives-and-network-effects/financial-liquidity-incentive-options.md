@@ -6,7 +6,7 @@ description: "Which exchange, lending and collateral arrangements could justify 
 
 Suppose an operator needs to sell 1,000 network coins every Friday to pay wages. A trading pool, a stock of assets users can exchange at prices set by a rule, advertises 20,000 coins. Can it deliver a better price for those sales, week after week, than a dealer paid directly to quote? What changes when the largest provider withdraws?
 
-A discount on a recurring holding charge, or demurrage, gives up income in return for a service. Start with [the case for collecting the charge at all](../who-pays-under-holding-charges-and-transaction-fees.md). For an agreed charge, compare the uniform rate, a targeted reduction and direct payment for the same improvement.
+A discount on a recurring holding charge, or demurrage, rewards a service without creating new coins. Set the base rate high enough that [the discounted rate still stops ownership compounding](../recommended-demurrage-implementation.md#set-the-rate-and-the-fees-together). The discount also gives up income, so the service has to be worth it. Start with [the case for collecting the charge at all](../who-pays-under-holding-charges-and-transaction-fees.md). For an agreed charge, compare the uniform rate, a targeted reduction and direct payment for the same improvement.
 
 ## Financial liquidity objectives
 

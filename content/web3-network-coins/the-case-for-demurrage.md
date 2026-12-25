@@ -8,9 +8,11 @@ If an owner can keep acquiring more of the network at little risk simply by owni
 
 First remove automatic bonuses, underpriced guarantees and restrictions that serve no useful purpose. Send passive income from fees and transaction ordering to the treasury and spend it on work by others, because [destroying it still enriches holders](../choosing-a-network/can-ownership-pay-for-more-ownership.md#does-destroying-fees-remove-the-passive-gain). For a coin used only to secure the service, these changes may remove the advantage altogether.
 
-Where a lasting advantage survives and charging can curb it fairly, **use predictable demurrage** or issue the equivalent to the treasury. Charge for the amount held and the time it is held. Choose the [lowest effective rate](recommended-demurrage-implementation.md#set-the-rate-and-the-fees-together), protect everyday and emergency reserves and pay separately for work, exposure to loss and time without access. [Equivalent issuance](#would-issuing-coins-achieve-as-much) leaves every holder with the same share as a charge. It suits contracts that depend on exact balances. A charge suits a coin whose fixed supply people rely on, such as shared money.
+Where a lasting advantage survives and charging can curb it fairly, **use predictable demurrage**. Charge for the amount held and the time it is held. Set the base rate high enough that [even the lowest reduced rate stops ownership compounding](recommended-demurrage-implementation.md#set-the-rate-and-the-fees-together), then use the reduction to reward useful services. Charge no more than that requires, protect everyday and emergency reserves and pay separately for work, exposure to loss and time without access.
 
-Consider [a family earning 4% after costs](../choosing-a-network/can-ownership-pay-for-more-ownership.md#what-does-the-owner-keep) from other users' fees. A 5% charge reduced to 3% still lets it acquire more at 1% a year. At 4% the advantage of compounding disappears if the total supply is steady. If the supply grows, [a lower charge is enough](recommended-demurrage-implementation.md#set-the-rate-and-the-fees-together). If the family can also spend at once with negligible risk and use its permanent holding to dictate terms, aim for a small net cost. Check [combined loans and stakes](recommended-demurrage-implementation.md#can-two-losses-leave-a-gain) before concluding that the effective cost is positive.
+A charge leaves the network free to expand, hold or shrink the supply. [Issuing new coins to the treasury](#would-issuing-coins-achieve-as-much) instead commits it to expanding at least as fast as the passive return, and it can reward useful activity only by paying out more coins. Reserve it for an existing network that cannot yet upgrade the contracts it depends on.
+
+Consider [a family earning 4% after costs](../choosing-a-network/can-ownership-pay-for-more-ownership.md#what-does-the-owner-keep) from other users' fees. A 5% charge reduced to 3% still lets it acquire more at 1% a year. Raise the base rate to 6% and the same two-point reduction leaves it paying 4%. Supplying the service still pays better than leaving the coins idle, but the family's share no longer grows if the total supply is steady. If the supply grows, [a lower charge is enough](recommended-demurrage-implementation.md#set-the-rate-and-the-fees-together). If the family can also spend at once with negligible risk and use its permanent holding to dictate terms, aim for a small net cost. Check [combined loans and stakes](recommended-demurrage-implementation.md#can-two-losses-leave-a-gain) before concluding that the effective cost is positive.
 
 A deposit that an operator can actually lose and a balance guaranteed on demand can warrant different terms. If reducing the required deposit and accepting other assets remove the dependence, check whether any protected return survives. If neither advantage remains, consider zero even if a deduction would raise useful income.
 
@@ -51,7 +53,7 @@ Suppose all 400 coins of the [family's annual return](../choosing-a-network/can-
 
 Now suppose several independent services pay for useful commitments. One pays for stake, another for guaranteed access to coins and a third for collateral. Owners can move between them, combine them or negotiate privately. A ceiling on the visible staking reward can leave the same owner earning a lending fee or a discount on the next pledge. Policing every loan would require information about customers' other dealings. A limit per account can be sidestepped by using several accounts. A limit per person requires a way to establish common ownership and can force a payroll account to split a genuine payment.
 
-A common charge has a practical advantage where the network can already account for how long each coin is held. It applies as coins move between uses without requiring a judgement about every owner's identity or motive. Someone who gives up ten coins by keeping a balance can still gain from a useful commitment that reduces the loss to five. This preserves a reason to supply the service while limiting what the owner can reinvest. Compare [the cost of collection](demurrage-implementation-approaches.md) with the cost of checking each concession and enforcing alternatives.
+A common charge has a practical advantage where the network can already account for how long each coin is held. It applies as coins move between uses without requiring a judgement about every owner's identity or motive. Someone who gives up ten coins by keeping a balance can still gain from a useful commitment that reduces the loss to five. The network can reward that service while still limiting what the owner can reinvest. Compare [the cost of collection](demurrage-implementation-approaches.md) with the cost of checking each concession and enforcing alternatives.
 
 The limit of this argument is important. A lender parts with the coins. Charging the buyer who receives them may leave the lender's claim untouched. A fully protected claim on an intermediary could let an owner keep the return while other customers pay the bill. Follow [who bears the charge after renegotiation](recommended-demurrage-implementation.md#how-lent-coins-are-charged). Require providers claiming discounts or guarantees to show how they pass through charges and losses. If the surplus survives only in one protected contract, fix that contract. If every feasible general rate makes ordinary reserves unaffordable before it reaches owners, choose different guarantees, collateral or a different asset.
 
@@ -82,18 +84,52 @@ If 100 members will sign without demanding special privileges, subscriptions can
 
 ## Would issuing coins achieve as much?
 
+No. It can copy what a charge does to shares of ownership, but it dictates how fast the supply must grow and has no charge to reduce for people who supply a useful service.
+
+**What issuance can copy**
+
 On a single date, deducting 0.5% from every balance transfers 5,000 of one million coins to operators. Could the network give them the same share by issuing new coins? The original one million must represent 99.5% of the enlarged stock. The issue is therefore 1,000,000 × 0.005 ÷ 0.995, about 5,025.13 new coins. If total market value holds at £1 million, the new unit price is £0.995 and that issue buys £5,000. The original owners retain 99.5% either way if none receives an operator payment. [An obligation denominated in a fixed number of coins](can-a-coin-keep-the-service-running.md#could-issuing-coins-do-the-same-job) can make the difference decisive.
 
 The match can be repeated. Give a holder 100,000 of the original coins. With a 0.5% annual deduction and no other receipts, the holder has 100,000 × 0.995 × 0.995 = 99,002.5 after two years, or 9.90025% of the million. With issuance, divide total supply by 0.995 each year. The original 100,000 coins now represent exactly the same 9.90025%. Each round must treat earlier recipients on the same terms as other holders, and the new issue must go to the same recipients as the deductions would have.
 
-Suppose prices, obligations, voting thresholds and orders can all be expressed as shares of the stock. Under those conditions the two systems can reproduce the same trades as well as the same holdings. Charging a percentage gives no separate reason to expect faster spending or wider ownership than equivalent issuance. A difference has to come from something else, such as fixed debt, exempt balances, the cost of changing contracts or how people respond to a visible deduction. Test that difference directly. Wallets that manage balances automatically may respond to both in the same way.
+Suppose every price, wage, debt, voting threshold and order adjusted in step with the supply. The two systems could then reproduce the same trades as well as the same holdings, and the charge would give no separate reason to expect faster spending or wider ownership. Getting there means rewriting every agreement as a share of the stock. At that point issuance is a charge recorded in different units. Ordinary prices, wages and debts do not adjust that way, so the choice matters.
 
-The practical choice depends on which commitments each one disturbs. A deduction changes the balance in every exchange pool, loan, escrow and bridge, so contracts written for fixed balances have to be adapted. Issuance leaves those balances alone. It breaks any promise of a fixed supply and leaves someone owed a fixed number of coins with a smaller share of the stock.
+**What happens to the supply?**
 
-* **Prefer issuance** where the coin pays fees, secures the network or backs loans, many contracts depend on exact balances and nobody relies on a fixed supply.
-* **Prefer a charge** where a fixed supply or a steady unit of account has value of its own, as it can for shared money, and people accept the terms from the outset.
+Return to the family with a tenth of the coins and a 4% return from other users' fees. Its share stays at 10% when the charge it pays and the growth in total supply add up to that 4%.
 
-If neither promise can change, compare benefits from reducing service scope, pooling maintenance with another network or negotiating a separate voluntary service. There is no authority to charge people merely because other funding fell short.
+| What the network wants the supply to do | Charge the family must pay | Would issuing coins alone hold its share? |
+| --- | ---: | --- |
+| Shrink by 2% a year | 6% | No |
+| Stay level | 4% | No |
+| Grow by 2% a year | 2% | No, its share would still grow |
+| Grow by 4% a year | 0% | Yes |
+
+These figures apply to opening balances. Any new coins go to the treasury, which spends what it receives on work by others, apart from any coins it destroys to shrink the supply.
+
+A charge works with every row. Issuance works only where the supply grows at least as fast as the passive return, as in the last. At 4% a year the supply more than doubles in twenty years. If output and the demand for coins stay the same, prices more than double too, and a fixed wage of 100 coins ends up buying what about 46 coins buy today. If the passive return rose to 8%, the supply would have to grow by 8% a year, whatever prices were doing.
+
+Changing a charge can move prices as well, because people may want to hold fewer coins. The network can then expand or contract the supply in response. A network relying on issuance has already committed to expanding, and contracting would give the advantage back to passive owners. If the economy needs more coins, issue them for that reason and [count the growth when setting the charge](recommended-demurrage-implementation.md#set-the-rate-and-the-fees-together).
+
+**What happens to incentives?**
+
+A charge can reward useful activity by taking less. Suppose the base rate is 6%, holders who supply a useful service pay 4% and half of all coins qualify. Ignore fees for this comparison. The network creates no coins to pay for the incentive.
+
+To give everyone the same shares by issuing coins, the supply has to grow by about 6.38% and qualifying holders have to receive new coins worth about 2.13% of their balances. The network is now paying out new coins in proportion to what people own. Set that reward too high and ownership compounds again. A reduction has a natural limit, because the most it can do is cancel the charge. It can never add coins to a balance.
+
+Under either system the treasury can also buy a service directly. Only a charge offers the choice between paying for it and charging less.
+
+**When might a network still issue coins?**
+
+Issuance has three practical attractions. It leaves every balance alone, so exchange pools, loans, escrows and bridges written for fixed amounts keep working. It needs no collection. It also dilutes lenders who are owed a fixed number of coins, whom a charge misses until [loans are repriced](recommended-demurrage-implementation.md#how-lent-coins-are-charged).
+
+A new network can design for all three from the start. Contracts can read the current balance, the ledger can [apply the charge automatically](demurrage-implementation-approaches.md#when-is-the-charge-due) and loans can state who bears it. An existing network has to upgrade first. That is a cost of changing over. It gives no lasting reason to keep the weaker design.
+
+Issue coins for this purpose only as a stopgap on an existing network, where essential contracts cannot be upgraded or [allowed to run off](#what-changes-after-launch) in time and nobody was promised a fixed supply. Publish the plan for the upgrade and the date when a charge will replace the issue.
+
+Separate settings for the base rate, the reductions and the supply give the network more control. They also give more power to whoever sets them, so publish a ceiling, a notice period and [the approvals needed for a change](recommended-demurrage-implementation.md#who-controls-the-proceeds).
+
+If existing promises rule out a charge and new coins alike, compare benefits from reducing service scope, pooling maintenance with another network or negotiating a separate voluntary service. There is no authority to charge people merely because other funding fell short.
 
 ## Can a voluntary charge pay for itself?
 
@@ -177,7 +213,9 @@ Cheaper access, greater liquidity, less concentrated power and continuing demand
 
 ## What would defeat the case?
 
-Keep a cheaper subscription where it secures the same service and the ownership problem is resolved independently. If a charge would fall mainly on captive users and make a few dealers indispensable, change the terms, use a different asset or leave the rate at zero. Allow for the [equivalence with issuance](#would-issuing-coins-achieve-as-much) where every obligation adjusts. Prefer a direct charge for shared money when the stock needs to stay fixed or follow a separate rule. It lets the network decide how many units people need without tying that decision to what owners should pay for keeping them.
+Keep a cheaper subscription where it secures the same service and the ownership problem is resolved independently. If a charge would fall mainly on captive users and make a few dealers indispensable, change the terms, use a different asset or leave the rate at zero.
+
+The work of upgrading existing contracts does not defeat the case. It affects how and when to introduce the charge. [Issuing coins](#would-issuing-coins-achieve-as-much) can bridge the gap where that is unavoidable, but it ties how many coins exist to what owners should pay for keeping them. A charge lets the network decide the two separately.
 
 That case assumes that the network can recognise who owns the balance and let them spend it. [Reconsider using the coin as money](../governance-and-exit/can-an-open-network-survive-a-loss-of-trust.md) if the same disputed record controls spending, withdrawal and the vote to put things right. [Suspend the charge](recommended-demurrage-implementation.md#when-to-change-course) on contested balances in the meantime.
 

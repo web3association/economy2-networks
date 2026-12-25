@@ -60,7 +60,7 @@ Swiss bank reserves have different rules and uses from an open network coin. The
 
 **Yields, reserves and supply**
 
-Advertised staking, exchange and lending returns can include payment for labour, losses borne in bad periods or new issuance that dilutes everyone else. Compare net returns after defaults, interrupted access, equipment and the cost of capital. A long run without loss provides limited information about a rare large failure. If a group compounds its share through a discount, compare narrowing that discount with changing how suppliers are selected. Raising the standard rate can hurt the participants least able to qualify.
+Advertised staking, exchange and lending returns can include payment for labour, losses borne in bad periods or new issuance that dilutes everyone else. Compare net returns after defaults, interrupted access, equipment and the cost of capital. A long run without loss provides limited information about a rare large failure. If a group compounds its share through a discount, the reduced rate is below [the return it has to offset](recommended-demurrage-implementation.md#set-the-rate-and-the-fees-together). Cut the passive return, narrow the discount or raise both rates together. Raising the standard rate can hurt the participants least able to qualify, so check what they can afford and whether changing how suppliers are selected would work better.
 
 A treasury can acquire a large share by spending less than it collects. Set aside a specified amount for commitments and interruption. If collections keep exceeding useful expenditure, reduce the charge or seek fresh authority. If both the reserve and the income are in the same coin, a price fall can undermine both at once. Match essential reserves to the bills they must pay and check who controls access to them.
 
@@ -88,7 +88,9 @@ Swapping one coin for another can create a taxable gain or loss under [UK](https
 
 An escrow holding the exact price of a future delivery can become underfunded without anyone making a withdrawal. A lender may lose its collateral margin. A pool can display a quote based on inventory it no longer possesses. [Uniswap's guidance for version 3](https://developers.uniswap.org/docs/protocols/v3/concepts/unsupported-tokens) describes a related problem when a token reduces outstanding balances through a negative rebase. A pool can be created and swaps can work, yet liquidity providers bear the loss when their position becomes active. Passing a transfer test alone misses this failure.
 
-Inventory each existing promise before changing terms. Require a funded top-up, a new agreement allocating the charge or a route to finish under the original terms. A contract that cannot change or close safely is a reason to leave its terms intact. An exemption open to new deposits could become a permanent way round the charge. An exemption confined to the original balance can close as claims settle. If a contract mixes old and new deposits without recording the difference, test the new rule in a separate consenting arrangement first.
+A new network can avoid the problem by requiring contracts to read the current balance from the start. For an existing network it is upgrade work that affects how and when to introduce a charge.
+
+Inventory each existing promise before changing terms. Require a funded top-up, a new agreement allocating the charge or a route to finish under the original terms. A contract that cannot change or close safely is a reason to leave its terms intact while new balances move to the charge. An exemption open to new deposits could become a permanent way round the charge. An exemption confined to the original balance can close as claims settle. If a contract mixes old and new deposits without recording the difference, test the new rule in a separate consenting arrangement first.
 
 **Rounding and delayed settlement**
 

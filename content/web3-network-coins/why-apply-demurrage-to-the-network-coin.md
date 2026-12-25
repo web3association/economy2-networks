@@ -19,7 +19,7 @@ Six propositions deserve separate tests.
 | Proposed gain | What would count as success? | What else could achieve it? |
 | --- | --- | --- |
 | Ownership alone stops financing greater ownership | After costs, debt and discounts a passive holder has no lasting low-risk surplus to reinvest in coins or infrastructure | End automatic rewards, remove cheap guarantees or open access to competing suppliers |
-| An idle holding carries a continuing cost | Keeping the next coin incurs a predictable charge even after discounts and linked rewards | Equivalent dilution where commitments can all adjust with supply |
+| An idle holding carries a continuing cost | Keeping the next coin incurs a predictable charge even after discounts and linked rewards | New coins issued to the treasury, if the supply can keep growing faster than the passive return |
 | Coins are easier to obtain | More people can obtain the amount needed at an affordable price before a deadline | Smaller coin requirements, sponsored fees or competing suppliers |
 | Control becomes less concentrated | Independent parties can enter, challenge a rule and keep operating | Open contracting, limits on delegated authority or a different voting rule |
 | Continuing work gets paid for | The service can meet bills through quiet periods without excluding small users | Subscriptions, fees, committed sponsors or issuance |

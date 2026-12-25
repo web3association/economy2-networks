@@ -48,6 +48,8 @@ Destroying coins proportionately leaves every share intact. The treasury gets no
 
 Now view the same rules from the treasury. Under the first rule it can spend 10,000 coins at £1. Under an exactly matched issue it can spend about 10,101.01 coins at 99p. Both buy £10,000 of work at the assumed prices. A borrower who set aside 1,000 coins for a bill of 1,000 coins is ten short after a deduction, but still has all 1,000 after issuance. If the contract instead adjusts the debt proportionally with the balance, the lender bears that reduction. Check [which agreements change](recommended-demurrage-implementation.md#how-lent-coins-are-charged) before treating the rules as interchangeable.
 
+The rules also differ in how much control they leave. A charge that transfers coins does not fix the supply, so the network can still expand or contract it to keep prices steady. Using new coins to stop ownership compounding commits the supply to growing [at least as fast as the passive return](the-case-for-demurrage.md#would-issuing-coins-achieve-as-much), even when steady prices call for less. Introducing or raising a charge may itself reduce how many coins people want to hold. The network can respond by adjusting the supply in either direction.
+
 ## Contractionary supply
 
 A rule can destroy a fixed amount, a fraction of each balance or part of each fee. A proportional deduction from everyone has a different distributional effect from collecting only from users of a busy service. [Ethereum's base fee](https://eips.ethereum.org/EIPS/eip-1559) illustrates the latter design. It removes a direct incentive for the producer of a block to raise its own receipts by inflating the base fee. The effect on total supply also depends on how many new coins are issued.
@@ -66,7 +68,7 @@ Keeping supply fixed during [a trial of a holding charge](how-to-pilot-review-an
 
 ## Expansionary supply
 
-Issuing coins can pay new operators when existing holders would refuse to supply them. It can also fund maintenance without a charge on every transaction or a deduction from a contract balance. If all newly issued coins go to existing holders simply in proportion to their balances, their relative holdings do not change and no extra work is required to earn the issue.
+Issuing coins can pay new operators when existing holders would refuse to supply them. It can also fund maintenance without a charge on every transaction or a deduction from a contract balance. A holding charge can pay for the same work from existing coins. New coins have a stronger case where people need more of them in use. If all newly issued coins go to existing holders simply in proportion to their balances, their relative holdings do not change and no extra work is required to earn the issue.
 
 A small regular issue limits uncertainty about how many coins others will receive. Does it slow appreciation? Starting with a million coins at £1, suppose total quoted value rises to £1.2 million under either rule. With a fixed supply the price becomes £1.20. With a 10% expansion it becomes £1.2 million ÷ 1.1 million, about £1.09. That conclusion depends on holding total value constant across the two cases. If the extra coins fund a service that raises total value above £1.32 million, the second price exceeds £1.20. If confidence falls it may be lower than £1.
 
@@ -166,6 +168,8 @@ Suppose weekly earnings fall from 100 coins to 90 as the week's usual shopping f
 
 ## Selecting a starting policy
 
-For a new processing or security coin with a funded service and no evidence of a shortage, start by comparing a fixed total with a published issuance schedule that pays for the same work. Prefer the fixed total where direct fees or contracted payments work well and new issuance would mainly create discretionary patronage. Prefer scheduled issuance where it opens entry to independent suppliers at an acceptable cost to existing holders and comparisons with simpler funding support it.
+Decide how many coins there should be separately from what owners should pay for keeping them. Where ownership would otherwise compound, [use a holding charge](the-case-for-demurrage.md) and [allow for any growth in supply](recommended-demurrage-implementation.md#set-the-rate-and-the-fees-together) when setting its rate.
+
+For a new processing or security coin with a funded service and no evidence of a shortage, start by comparing a fixed total with a published issuance schedule that pays for the same work. Prefer the fixed total where direct fees, contracted payments or a holding charge work well and new issuance would mainly create discretionary patronage. Prefer scheduled issuance where people need more coins in use or where it opens entry to independent suppliers that those sources cannot pay. Its cost to existing holders should be acceptable and comparisons with simpler funding should support it.
 
 Consider elastic supply only after documenting a persistent failure, the target, who will bear contraction and why less intrusive protection cannot meet the need. Set a review date and a way to stop further changes without repudiating obligations already due. Revisit the choice as [launch funding runs out or use declines](network-development-phases.md).

@@ -37,7 +37,7 @@ Rewards based on transaction counts can pay the same person to move coins back a
 
 A recurring percentage deduction on balances is also called demurrage or a holding charge. Some related topics call it a network coin tax. Here it is a network rule that leaves open who approves it, who gets the proceeds and whether any public authority has a claim on them.
 
-Two other tools are easy to confuse with it. A storage fee, sometimes called **state rent**, charges for the space an account takes up on the ledger whatever its balance. [Issuing coins to the treasury](the-case-for-demurrage.md#would-issuing-coins-achieve-as-much) can move the same share of ownership without changing the number of coins in anyone's account.
+Two other tools are easy to confuse with it. A storage fee, sometimes called **state rent**, charges for the space an account takes up on the ledger whatever its balance. [Issuing coins to the treasury](the-case-for-demurrage.md#would-issuing-coins-achieve-as-much) can move the same share of ownership without changing the number of coins in anyone's account. It forces the supply to grow and can reward useful activity only by paying holders more new coins.
 
 **Proportional treatment**
 
@@ -89,7 +89,7 @@ One way to do this at scale is to keep a running total for all accounts on the s
 
 Reconcile the example at year end. With no further payments the two accounts have 970 and the treasury has 30. If the treasury pays out its first six months' receipts immediately to another charged account, the balance subject to the next deduction returns to 1,000. The second collection is again about 15.11. Using unrounded amounts, annual receipts are now 2 × 1,000 × (1 − √0.97), about 30.23. Spending receipts as soon as they arise would bring them close to 1,000 × (−ln 0.97), about 30.46. The supplier also pays on what it received. Account for these payments, changes of rate and rounding before treating the treasury credit as spendable. A discrepancy of less than one small unit per wallet can still add up across millions of wallets.
 
-A single running total works while everyone faces the same rule. Each discount needs a total of its own. Changes of rate, paused accounts and ledgers that record separate coins instead of balances need extra handling too. Include that work when comparing a charge with equivalent issuance.
+A single running total works while everyone faces the same rule. Each discount needs a total of its own. Changes of rate, paused accounts and ledgers that record separate coins instead of balances need extra handling too. Build and test that work before launch.
 
 **Removing collected coins from supply**
 
